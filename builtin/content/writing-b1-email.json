@@ -1,0 +1,59 @@
+{
+  "id": "writing-b1-email",
+  "title": "写作：一封投诉邮件",
+  "subtitle": "按要点写一封 120 词的邮件，练习语气控制与信息完整度",
+  "level": "B1",
+  "topic": "写作",
+  "skills": [
+    "writing"
+  ],
+  "station": "cet6",
+  "estimatedMinutes": 20,
+  "passages": [
+    {
+      "id": "p1",
+      "kind": "article",
+      "title": "Task",
+      "blocks": [
+        {
+          "text": "You ordered a desk lamp online. When it arrived, the base was cracked and the lamp would not stand upright. You have already contacted the shop once by phone, but nobody called you back."
+        },
+        {
+          "text": "Write an email to the shop. In your email: describe what is wrong with the lamp; mention that you have contacted them before; say what you want them to do. Write about 120 words. Do not write any addresses."
+        },
+        {
+          "text": "写作提示：投诉邮件的核心是把事实、诉求、期限三件事说清，同时保持礼貌。避免全篇指责，用 I would like / I would appreciate it if 这类句式既能表明立场又不失分寸。"
+        }
+      ],
+      "translation": [
+        "你在网上订购了一盏台灯。到货时底座有裂痕，台灯立不起来。你已经打过一次电话联系商家，但没有人回电。",
+        "写一封邮件给商家。邮件中要：说明台灯的问题；提到你此前已联系过他们；说明你希望他们怎么做。约 120 词。不要写任何地址。"
+      ],
+      "questionIds": [
+        "w1"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1",
+      "kind": "short",
+      "stem": "Write your email in about 120 words.",
+      "answer": "Dear Sir or Madam,\n\nI am writing about a desk lamp I ordered from your website last week (order number 48213). When the parcel arrived, I found that the base of the lamp was cracked. Because of the damage, the lamp cannot stand upright, so it is not safe to use.\n\nI called your customer service line three days ago and explained the problem. The person I spoke to promised that someone would call me back, but I have not heard from you since.\n\nI would like you to send me a replacement lamp, or to give me a full refund if a replacement is not available. I would appreciate it if you could reply within five working days.\n\nThank you for your help.\n\nYours faithfully,\nLi Ming",
+      "explain": "评分要点：\n1. 三个内容点是否齐全——描述损坏（底座裂、不能直立）、提过此前联系（打电话、没人回电）、明确诉求（换货或退款）。\n2. 是否给出可执行的期限（五个工作日），这是投诉邮件里最容易漏的一项。\n3. 语气：用 I would like / I would appreciate it if 表达要求，避免 You must / You should have 这类指责令。\n4. 格式：有称呼与结尾敬语；正式投诉用 Yours faithfully（不知对方姓名时）。\n5. 篇幅 100–140 词均可接受，明显超长会扣分。",
+      "difficulty": 3,
+      "skill": "writing",
+      "tags": [
+        "邮件",
+        "投诉"
+      ]
+    }
+  ],
+  "meta": {
+    "author": "LexiVerse X",
+    "license": "原创内容，随本程序授权使用",
+    "version": "1.0",
+    "createdAt": "2026-11-13T00:00:00.000Z",
+    "provenance": "题目与参考范文为程序作者原创写作。"
+  }
+}

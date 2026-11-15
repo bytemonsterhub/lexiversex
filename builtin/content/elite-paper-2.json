@@ -1,0 +1,413 @@
+{
+  "id": "elite-paper-2",
+  "title": "精练苍穹 · 卷二 · 破晓",
+  "subtitle": "议论文写作 / 电话沟通 / 选词填空 / 长篇阅读 / 段落翻译 / 语法，难度较卷一提升一档",
+  "level": "B2",
+  "topic": "综合成套卷",
+  "skills": ["writing", "listening", "vocab", "reading", "translation", "grammar"],
+  "station": "elite",
+  "series": "精练苍穹",
+  "estimatedMinutes": 50,
+  "passages": [
+    {
+      "id": "e2-p1",
+      "kind": "article",
+      "title": "Part I · Writing（30 minutes）",
+      "blocks": [
+        {
+          "text": "Directions: Some students take part-time jobs while studying; others believe work and study cannot be combined well. Write an essay of 140–160 words to state your view. You should support your argument with reasons and examples."
+        }
+      ],
+      "questionIds": ["e2w1"]
+    },
+    {
+      "id": "e2-p2",
+      "kind": "dialog",
+      "title": "Part II · Listening Comprehension",
+      "blocks": [
+        { "speaker": "Receptionist", "text": "Good afternoon, Harlow Building. How can I help?" },
+        { "speaker": "Student", "text": "Hello. I'm calling about the internship interview on Thursday. I was told to confirm my slot." },
+        { "speaker": "Receptionist", "text": "Certainly. Could I have your name?" },
+        { "speaker": "Student", "text": "Marco Reyes. I applied for the marketing assistant position." },
+        { "speaker": "Receptionist", "text": "Here you are. Thursday at ten past two with Ms Cheng. The interview lasts forty minutes." },
+        { "speaker": "Student", "text": "I'm afraid I have a lecture at that time. Is there anything later in the day?" },
+        { "speaker": "Receptionist", "text": "We could offer four o'clock, but that is the last slot. Shall I move you?" },
+        { "speaker": "Student", "text": "Yes, please. And where exactly is the office?" },
+        { "speaker": "Receptionist", "text": "Fourth floor of this building. You'll need to sign in at reception, and bring your student card — the email alone isn't enough." },
+        { "speaker": "Student", "text": "Should I bring a portfolio?" },
+        { "speaker": "Receptionist", "text": "It isn't required, but Ms Cheng does like to see examples of written work. Two or three pieces is plenty." },
+        { "speaker": "Student", "text": "I'll bring a few, then. Anything else?" },
+        { "speaker": "Receptionist", "text": "Just arrive ten minutes early. If you're more than fifteen minutes late, we have to reschedule." }
+      ],
+      "translation": [
+        "下午好，哈洛大楼。有什么可以帮您？",
+        "你好。我想问一下周四的实习面试。有人让我来确认时间。",
+        "好的。请问您的姓名？",
+        "马可·雷耶斯。我申请的是市场助理岗位。",
+        "找到了。周四两点十分，郑女士面试。面试持续四十分钟。",
+        "那个时间我有课。当天晚一点还有空档吗？",
+        "可以安排四点，但那是最后一个名额。需要我帮您改吗？",
+        "麻烦改一下。办公室具体在哪里？",
+        "本楼四层。需要在接待处登记，并带上学生证——只有邮件通知是不够的。",
+        "需要带作品集吗？",
+        "并非硬性要求，但郑女士确实希望看到一些文字作品。两三篇就够了。",
+        "那我带几篇。还有别的吗？",
+        "提前十分钟到就好。如果迟到超过十五分钟，我们只能另约时间。"
+      ],
+      "questionIds": ["e2l1", "e2l2", "e2l3", "e2l4", "e2l5"]
+    },
+    {
+      "id": "e2-p3",
+      "kind": "cloze",
+      "title": "Part III · 选词填空（从词库中为 5 个空选出最恰当的词）",
+      "blocks": [
+        {
+          "text": "词库：A) barrier　B) considerably　C) current　D) estimate　E) fiercely　F) network　G) reluctant　H) separated　I) share　J) shift"
+        },
+        {
+          "text": "City planners once assumed that if you built enough bike lanes, cyclists would simply appear. The evidence has turned out to be messier. Studies in several European cities (1) ______ that cycling trips rise by about a third only where the lanes form a connected (2) ______ , rather than a collection of isolated stretches. A painted line beside fast traffic, it seems, is not enough: riders are (3) ______ to use a route that feels unsafe, however short it may be. The most effective designs keep bicycles physically (4) ______ from cars, even at the cost of parking space. That is why the argument is less about transport than about whom the street belongs to — and why it is argued so (5) ______ ."
+        }
+      ],
+      "translation": [
+        "城市规划者曾经以为，只要修够自行车道，骑车的人自然就会出现。事实要复杂得多。对若干欧洲城市的研究估计，只有在车道连成一张互通的网络、而不是一段段孤立的路段时，骑行量才会上升约三分之一。看来，在快速车流旁画一条白线并不够：只要一条路线让人觉得不安全，无论它多短，骑车人都不愿走。最有效的设计总是让自行车在物理上与汽车分隔开，哪怕要牺牲停车位。这也正是为什么这场争论与其说是交通问题，不如说关乎街道属于谁——以及为什么它被争得如此激烈。"
+      ],
+      "questionIds": ["e2c1", "e2c2", "e2c3", "e2c4", "e2c5"]
+    },
+    {
+      "id": "e2-p4",
+      "kind": "article",
+      "title": "Part IV · Reading Comprehension（Passage One）",
+      "blocks": [
+        {
+          "text": "Every few minutes, something in the room asks for your attention. A message slides onto the screen, a phone lights up, a badge appears. None of these interruptions is important on its own, and that is precisely the problem: each one is too small to refuse, yet together they make sustained thought almost impossible."
+        },
+        {
+          "text": "The economist Herbert Simon saw this coming in 1971, long before the smartphone. \"A wealth of information,\" he wrote, \"creates a poverty of attention.\" His point was mechanical rather than moral. Attention is a fixed resource; information is not. When the supply of the second grows without limit, the price of the first rises, and whoever can capture attention is in a position to sell it."
+        },
+        {
+          "text": "What followed was not a conspiracy but a set of ordinary business decisions. If a service is free, it must be paid for by advertising; if it is paid for by advertising, it must be looked at; if it must be looked at, it must interrupt. The logic is hard to escape from the inside, which is why so many engineers who build these products impose strict limits on their own use of them."
+        },
+        {
+          "text": "The remedy, then, is unlikely to be personal discipline alone. Researchers who study attention suggest that the useful question is not \"how do I concentrate better?\" but \"what in my environment keeps asking?\" A phone left in another room works better than an app that blocks it; a scheduled hour with no meetings beats a resolution to check email less often. Design, in other words, outperforms willpower — which is an oddly hopeful conclusion, because design is something we can actually change."
+        }
+      ],
+      "translation": [
+        "每隔几分钟，房间里总有东西在索要你的注意力。一条消息滑到屏幕上，手机亮起，一个红点冒出来。这些打断单看都不重要，而这恰恰是问题所在：每一个都小到不值得拒绝，合起来却让持续的思考几乎不可能。",
+        "经济学家赫伯特·西蒙在 1971 年就预见到了这一点，那时离智能手机还很远。「信息的富足，」他写道，「造成注意力的贫乏。」他的论点无关道德，而是机制性的。注意力是固定资源，信息不是。当后者的供给无限增长，前者的价格就会上升，谁能抓住注意力，谁就有资格把它卖出去。",
+        "接下来的并不是阴谋，而是一连串寻常的商业决策。如果一项服务免费，它就得靠广告付费；如果靠广告付费，它就得被看见；如果必须被看见，它就必须打断你。这套逻辑从内部很难摆脱，这也正是为什么许多开发这些产品的工程师对自己使用它们设了严格的限制。",
+        "因此，解药不大可能只是个人自律。研究注意力的学者建议，有用的问题不是「我怎样更专注」，而是「我的环境里有什么在不停索要」。把手机放到另一个房间，比装一个屏蔽软件有效；排出一小时不开会，胜过下决心少看邮件。换句话说，设计比意志力更管用——这个结论有点出人意料地乐观，因为设计恰恰是我们能改的东西。"
+      ],
+      "questionIds": ["e2r1", "e2r2", "e2r3", "e2r4"]
+    },
+    {
+      "id": "e2-p5",
+      "kind": "article",
+      "title": "Part V · Translation（30 minutes）",
+      "blocks": [
+        { "text": "Directions: Translate the following paragraph into English. 把译文直接写在下面的答题框里。" },
+        {
+          "text": "在城南的一条老巷里，六十七岁的周师傅还在做竹编。他十四岁跟着父亲学这门手艺，一坐下来就是一整天。如今塑料制品便宜又耐用，愿意买竹篮的人越来越少，他的徒弟也只剩下一个。有人劝他把作坊改成茶馆，生意会好得多。他摇摇头说，手艺一旦停下来，就再也接不上了。"
+        }
+      ],
+      "questionIds": ["e2t1"]
+    },
+    {
+      "id": "e2-p6",
+      "kind": "article",
+      "title": "Part VI · Grammar and Expression",
+      "blocks": [
+        {
+          "text": "下面四题互相独立，分别考非限定性定语从句、否定词置于句首的倒装、情态动词表推测、以及 whatever 引导的让步状语从句。"
+        }
+      ],
+      "questionIds": ["e2g1", "e2g2", "e2g3", "e2g4"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "e2w1",
+      "kind": "short",
+      "stem": "Write the essay in 140–160 words.",
+      "answer": "Whether students should take part-time jobs is often argued as if the answer were the same for everyone. It is not; it depends on what the job costs the student in time and energy.\n\nA well-chosen job teaches things a classroom rarely does. Serving customers for eight hours a week forces you to explain, apologise and stay calm, and it makes the value of an hour painfully concrete. Students who work modest hours often report better planning, simply because they no longer have whole afternoons to waste.\n\nBut the benefit disappears when the hours creep upwards. Twenty hours a week on top of a full timetable leaves no room for the slow, unplanned reading that serious study requires, and the first thing to go is usually sleep.\n\nThe conclusion, then, is not that work is good or bad, but that it has a dose. A job of under ten hours, close to home and predictable in its schedule, is usually an asset. Anything beyond that starts to be paid for in the currency of attention.",
+      "explain": "评分要点（按 15 分制自评）：① 立场是否明确且前后一致——本文主张「取决于剂量」而非简单支持或反对，属于高分立场；② 论证是否有层次——先用具体例子支撑好处，再转向反面，最后给出条件化结论；③ 衔接手段——however / but / the conclusion, then 等；④ 语言准确——注意 whether… or 结构、a well-chosen job 这类复合形容词、以及 report better planning 的搭配。字数偏离 140–160 超过十词扣 2 分。",
+      "difficulty": 4,
+      "skill": "writing",
+      "tags": ["议论文", "观点论证"]
+    },
+    {
+      "id": "e2l1",
+      "kind": "single",
+      "stem": "Why is the student calling?",
+      "options": [
+        { "key": "A", "text": "To change the time of his interview" },
+        { "key": "B", "text": "To apply for an internship" },
+        { "key": "C", "text": "To ask about his exam results" },
+        { "key": "D", "text": "To complain about a lecturer" }
+      ],
+      "answer": "A",
+      "explain": "他先说要确认面试时间，随后因有课把两点十分改到四点，所以这通电话的实际结果是改期。B 是「已经申请过」，不是本次通话的目的，属于时态与事实层面的干扰。",
+      "difficulty": 2,
+      "skill": "listening",
+      "tags": ["目的", "主旨"]
+    },
+    {
+      "id": "e2l2",
+      "kind": "single",
+      "stem": "Why does the student want a different time?",
+      "options": [
+        { "key": "A", "text": "He will be out of town" },
+        { "key": "B", "text": "He has a lecture at that time" },
+        { "key": "C", "text": "He needs more time to prepare" },
+        { "key": "D", "text": "He wants to meet a different interviewer" }
+      ],
+      "answer": "B",
+      "explain": "原话 I'm afraid I have a lecture at that time。其余选项在对话中都没有依据。",
+      "difficulty": 1,
+      "skill": "listening",
+      "tags": ["细节", "因果"]
+    },
+    {
+      "id": "e2l3",
+      "kind": "single",
+      "stem": "What must the student bring with him?",
+      "options": [
+        { "key": "A", "text": "A printed copy of the email" },
+        { "key": "B", "text": "Two or three pieces of written work" },
+        { "key": "C", "text": "His student card" },
+        { "key": "D", "text": "A letter of recommendation" }
+      ],
+      "answer": "C",
+      "explain": "接待员明确说 bring your student card — the email alone isn't enough，也就是说邮件打印件恰恰不能替代学生证。作品集是「不是必需但建议」，因此不能算 must。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": ["细节", "must 与建议的区分"]
+    },
+    {
+      "id": "e2l4",
+      "kind": "single",
+      "stem": "What does the receptionist say about the portfolio?",
+      "options": [
+        { "key": "A", "text": "It is strictly required" },
+        { "key": "B", "text": "It must be submitted online first" },
+        { "key": "C", "text": "It should contain at least ten pieces" },
+        { "key": "D", "text": "It is optional but recommended" }
+      ],
+      "answer": "D",
+      "explain": "It isn't required, but Ms Cheng does like to see examples of written work. Two or three pieces is plenty.——不强制，但建议带，两三篇足够。C 的「至少十篇」与原文相反。",
+      "difficulty": 2,
+      "skill": "listening",
+      "tags": ["转折", "细节"]
+    },
+    {
+      "id": "e2l5",
+      "kind": "single",
+      "stem": "What happens if the student arrives more than fifteen minutes late?",
+      "options": [
+        { "key": "A", "text": "He will be seen last" },
+        { "key": "B", "text": "The interview has to be rescheduled" },
+        { "key": "C", "text": "He will lose the offer" },
+        { "key": "D", "text": "He must wait in reception" }
+      ],
+      "answer": "B",
+      "explain": "原文 If you're more than fifteen minutes late, we have to reschedule——迟到超过十五分钟就要另约。C 的「直接失去机会」是过度推断，原文只说改期。",
+      "difficulty": 2,
+      "skill": "listening",
+      "tags": ["条件", "避免过度推断"]
+    },
+    {
+      "id": "e2c1",
+      "kind": "blank",
+      "stem": "空 1：Studies in several European cities ______ that cycling trips rise by about a third…",
+      "answer": "estimate",
+      "explain": "主语是 studies（研究），后接 that 宾语从句，需要表示「估计／估算」的动词原形，estimate 合适。share 是「分享」，shift 是「转移」，都不能带出这种结论句。",
+      "difficulty": 2,
+      "skill": "vocab",
+      "tags": ["选词填空", "动词"]
+    },
+    {
+      "id": "e2c2",
+      "kind": "blank",
+      "stem": "空 2：…only where the lanes form a connected ______ , rather than a collection of isolated stretches.",
+      "answer": "network",
+      "explain": "与后面的 a collection of isolated stretches（一段段孤立路段）形成对照，需要一个表示「连成一体」的名词，network（网络）正对。barrier（障碍）语义相反。",
+      "difficulty": 2,
+      "skill": "vocab",
+      "tags": ["选词填空", "名词", "对照关系"]
+    },
+    {
+      "id": "e2c3",
+      "kind": "blank",
+      "stem": "空 3：…riders are ______ to use a route that feels unsafe, however short it may be.",
+      "answer": "reluctant",
+      "explain": "be reluctant to do sth（不愿意做某事）是固定搭配，且与「觉得不安全」的语境一致。separated 是「被分隔」，放在这里语法与语义都不通。",
+      "difficulty": 2,
+      "skill": "vocab",
+      "tags": ["选词填空", "形容词", "固定搭配"]
+    },
+    {
+      "id": "e2c4",
+      "kind": "blank",
+      "stem": "空 4：The most effective designs keep bicycles physically ______ from cars…",
+      "answer": "separated",
+      "explain": "keep sth separated from sth（使……与……分开）是 keep + 宾语 + 过去分词 的复合结构，select 类词不能充当。此空前有 physically，进一步提示这是「物理隔离」。",
+      "difficulty": 3,
+      "skill": "vocab",
+      "tags": ["选词填空", "过去分词", "keep 复合结构"]
+    },
+    {
+      "id": "e2c5",
+      "kind": "blank",
+      "stem": "空 5：…and why it is argued so ______ .",
+      "answer": "fiercely",
+      "explain": "修饰动词 argued 需要副词，且要与前文「争论的其实是街道属于谁」这种对立情绪相配，fiercely（激烈地）最贴切。considerably 表程度「相当大地」，与 argued 搭配生硬。",
+      "difficulty": 3,
+      "skill": "vocab",
+      "tags": ["选词填空", "副词"]
+    },
+    {
+      "id": "e2r1",
+      "kind": "single",
+      "stem": "What does the author say about the interruptions in the first paragraph?",
+      "options": [
+        { "key": "A", "text": "Each of them is important in its own way" },
+        { "key": "B", "text": "They are individually too small to refuse" },
+        { "key": "C", "text": "They come mainly from colleagues" },
+        { "key": "D", "text": "They are easy to switch off" }
+      ],
+      "answer": "B",
+      "explain": "原文 each one is too small to refuse, yet together they make sustained thought almost impossible——单看小到不值得拒绝，这正是它们难以抵挡的原因。A 与 None of these interruptions is important 直接矛盾。",
+      "difficulty": 2,
+      "skill": "reading",
+      "tags": ["细节", "转折结构"]
+    },
+    {
+      "id": "e2r2",
+      "kind": "single",
+      "stem": "What did Herbert Simon mean by \"a wealth of information creates a poverty of attention\"?",
+      "options": [
+        { "key": "A", "text": "Information is becoming more expensive" },
+        { "key": "B", "text": "Attention is limited while information is not" },
+        { "key": "C", "text": "Poor people read less than rich people" },
+        { "key": "D", "text": "Advertising reduces the amount of information" }
+      ],
+      "answer": "B",
+      "explain": "第二段自己作了解释：Attention is a fixed resource; information is not.——注意力是固定资源，信息不是。所谓「注意力贫乏」是供给关系的结果，不是穷人读得少。",
+      "difficulty": 2,
+      "skill": "reading",
+      "tags": ["句意理解", "指代"]
+    },
+    {
+      "id": "e2r3",
+      "kind": "single",
+      "stem": "According to the passage, why do free services interrupt their users?",
+      "options": [
+        { "key": "A", "text": "Engineers enjoy designing interruptions" },
+        { "key": "B", "text": "Advertising revenue depends on being seen" },
+        { "key": "C", "text": "Users have asked for frequent reminders" },
+        { "key": "D", "text": "It reduces the cost of bandwidth" }
+      ],
+      "answer": "B",
+      "explain": "第三段是一串推理链：免费服务靠广告付费 → 靠广告就得被看见 → 要被看见就必须打断。作者还特意说 This was not a conspiracy，所以 A 的「工程师喜欢」被排除。",
+      "difficulty": 2,
+      "skill": "reading",
+      "tags": ["因果链", "细节"]
+    },
+    {
+      "id": "e2r4",
+      "kind": "single",
+      "stem": "What is the author's main recommendation?",
+      "options": [
+        { "key": "A", "text": "Try harder to concentrate through willpower" },
+        { "key": "B", "text": "Change the environment rather than rely on discipline" },
+        { "key": "C", "text": "Delete all social media accounts" },
+        { "key": "D", "text": "Read more printed books" }
+      ],
+      "answer": "B",
+      "explain": "末段说 the remedy is unlikely to be personal discipline alone，并给出「把手机放到另一个房间」「排出一小时不开会」两个改变环境的例子，结论是 Design outperforms willpower。",
+      "difficulty": 2,
+      "skill": "reading",
+      "tags": ["作者主张", "段落主旨"]
+    },
+    {
+      "id": "e2t1",
+      "kind": "short",
+      "stem": "把上面这段中文译成英文。",
+      "answer": "In an old alley in the south of the city, sixty-seven-year-old Master Zhou is still weaving bamboo. He began learning the craft from his father at fourteen, and once he sits down he stays at it all day. These days plastic goods are cheap and hard-wearing, fewer and fewer people are willing to buy bamboo baskets, and he has only one apprentice left. Some have suggested that he turn the workshop into a teahouse, where business would be much better. He shakes his head and says that once a craft is set aside, it can never be picked up again.",
+      "explain": "对照要点：①「竹编」译为 bamboo weaving 或 to weave bamboo，不要逐字译成 bamboo knitting；②「一坐下来就是一整天」宜用 once he sits down he stays at it all day 这类意译，避免中式直译；③「便宜又耐用」用 cheap and hard-wearing / durable；④「徒弟也只剩下一个」注意 only one apprentice left 的后置结构；⑤「劝他……」用 advise / suggest + that 从句，从句动词用原形；⑥「接不上了」不能直译，用 can never be picked up again。",
+      "difficulty": 4,
+      "skill": "translation",
+      "tags": ["段落翻译", "意译"]
+    },
+    {
+      "id": "e2g1",
+      "kind": "single",
+      "stem": "The book, ______ was published in 1998, is still widely cited.",
+      "options": [
+        { "key": "A", "text": "that" },
+        { "key": "B", "text": "which" },
+        { "key": "C", "text": "what" },
+        { "key": "D", "text": "where" }
+      ],
+      "answer": "B",
+      "explain": "逗号隔开的是非限定性定语从句，先行词 the book 在从句中作主语，只能用 which。that 不能引导非限定性定语从句，这是最常考的一条硬规则。",
+      "difficulty": 2,
+      "skill": "grammar",
+      "tags": ["定语从句", "非限定性"]
+    },
+    {
+      "id": "e2g2",
+      "kind": "single",
+      "stem": "Not until the results were announced ______ how serious the problem was.",
+      "options": [
+        { "key": "A", "text": "we realised" },
+        { "key": "B", "text": "did we realise" },
+        { "key": "C", "text": "we did realise" },
+        { "key": "D", "text": "realised we" }
+      ],
+      "answer": "B",
+      "explain": "否定词 Not until 置于句首，主句必须部分倒装：助动词 did 提前，实义动词还原为原形 realise。C 看似「加了 did」，但没有倒装，仍是错误。",
+      "difficulty": 3,
+      "skill": "grammar",
+      "tags": ["倒装", "否定词提前"]
+    },
+    {
+      "id": "e2g3",
+      "kind": "single",
+      "stem": "The lights are off, so she ______ have left already.",
+      "options": [
+        { "key": "A", "text": "can't" },
+        { "key": "B", "text": "must" },
+        { "key": "C", "text": "shouldn't" },
+        { "key": "D", "text": "needn't" }
+      ],
+      "answer": "B",
+      "explain": "灯已灭是推断的依据，语气是「肯定已经走了」，用 must have done 表对过去的肯定推测。can't have done 表「不可能已经……」，与 so 引出的结论相反；needn't have done 是「本来不必」。",
+      "difficulty": 3,
+      "skill": "grammar",
+      "tags": ["情态动词", "推测"]
+    },
+    {
+      "id": "e2g4",
+      "kind": "single",
+      "stem": "______ happens, keep the door locked.",
+      "options": [
+        { "key": "A", "text": "Whatever" },
+        { "key": "B", "text": "However" },
+        { "key": "C", "text": "Whoever" },
+        { "key": "D", "text": "Whichever" }
+      ],
+      "answer": "A",
+      "explain": "从句中 happens 缺少主语，需要能作主语的 whatever（无论什么）。however 只能修饰形容词或副词；whoever 指人；whichever 需要有限定范围，此处没有。",
+      "difficulty": 2,
+      "skill": "grammar",
+      "tags": ["让步状语从句", "whatever"]
+    }
+  ],
+  "meta": {
+    "author": "LexiVerse X",
+    "license": "原创内容，随本程序授权使用",
+    "version": "1.0",
+    "createdAt": "2026-11-20T00:00:00.000Z",
+    "provenance": "语料、题目与解析均由程序作者原创撰写，未改编自任何已出版试题。阅读文章观点引用赫伯特·西蒙 1971 年关于注意力的公开论述，属公共领域的观点引用，行文为原创。"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "translation-b2-chunks",
+  "title": "翻译：五个长句拆分",
+  "subtitle": "中译英，重点处理中文的流水句与英语的从句结构差异",
+  "level": "B2",
+  "topic": "翻译",
+  "skills": [
+    "translation"
+  ],
+  "station": "postgrad",
+  "estimatedMinutes": 15,
+  "passages": [],
+  "questions": [
+    {
+      "id": "t1",
+      "kind": "short",
+      "stem": "把下面这句话译成英文：\n\n这座图书馆建于上世纪三十年代，经过两次大修，如今仍是市民最爱去的地方之一。",
+      "answer": "Built in the 1930s and renovated twice, the library is still one of the citizens' favourite places to visit.",
+      "explain": "中文三个分句共用主语「这座图书馆」。英文用一个主句 + 过去分词短语作状语最自然：Built in the 1930s and renovated twice（时间与经历）→ 主句 the library is still…。\n若写成 This library was built in the 1930s. It was renovated twice. Now it is… 语法没错，但失去了长句的紧凑感。",
+      "difficulty": 3,
+      "skill": "translation",
+      "tags": [
+        "分词短语",
+        "合译"
+      ]
+    },
+    {
+      "id": "t2",
+      "kind": "short",
+      "stem": "把下面这句话译成英文：\n\n他之所以没来，是因为那天下午临时有个会，走不开。",
+      "answer": "The reason he did not come was that a meeting came up that afternoon and he could not get away.",
+      "explain": "「之所以…是因为…」用 The reason … was that … 承接最稳，注意 that 不能换成 because（The reason is because 属口语且被多数考试判为不规范）。\n「临时有个会」译为 a meeting came up，比 there was a meeting 更能体现「临时」；「走不开」用 could not get away。",
+      "difficulty": 4,
+      "skill": "translation",
+      "tags": [
+        "原因从句",
+        "习惯表达"
+      ]
+    },
+    {
+      "id": "t3",
+      "kind": "short",
+      "stem": "把下面这句话译成英文：\n\n随着手机支付的普及，越来越多的人出门不再带现金，这在十年前是难以想象的。",
+      "answer": "With the growing popularity of mobile payment, more and more people no longer carry cash when they go out, which was hard to imagine ten years ago.",
+      "explain": "「随着…」用 With + 名词短语，比 As mobile payment becomes popular 更简洁；也可用 As 从句，两者都对。\n「这在十年前是难以想象的」用 which 引导非限制性定语从句指代前面整件事，注意逗号不能省，否则会变成限制性从句，语义走偏。",
+      "difficulty": 4,
+      "skill": "translation",
+      "tags": [
+        "with 复合结构",
+        "非限制性定语从句"
+      ]
+    },
+    {
+      "id": "t4",
+      "kind": "short",
+      "stem": "把下面这句话译成英文：\n\n尽管雨下得很大，比赛还是照常进行，只是观众比平时少了一半。",
+      "answer": "Although it was raining heavily, the match went ahead as planned, except that the audience was half the usual size.",
+      "explain": "「尽管…还是…」用 Although / Even though 引导让步从句，主句不再加 but（中文的「虽然…但是…」在英文里只能留一个）。\n「照常进行」可用 went ahead as planned / went on as scheduled；「只是…」用 except that 引导，比 but 更贴近原文的「除这一点外」。",
+      "difficulty": 3,
+      "skill": "translation",
+      "tags": [
+        "让步从句",
+        "except that"
+      ]
+    },
+    {
+      "id": "t5",
+      "kind": "short",
+      "stem": "把下面这句话译成英文：\n\n老师建议我们先把问题弄清楚，再动手写方案，否则很容易白费功夫。",
+      "answer": "The teacher suggested that we should clarify the problem first before writing a proposal, otherwise we might waste our effort.",
+      "explain": "suggest 后的宾语从句用 (should) + 动词原形，这是虚拟语气的固定要求，写成 suggested us to clarify 是常见错误。\n「否则」用 otherwise / or else 都可以；「白费功夫」用 waste our effort 或 do the work for nothing。",
+      "difficulty": 4,
+      "skill": "translation",
+      "tags": [
+        "虚拟语气",
+        "suggest that"
+      ]
+    }
+  ],
+  "meta": {
+    "author": "LexiVerse X",
+    "license": "原创内容，随本程序授权使用",
+    "version": "1.0",
+    "createdAt": "2026-11-13T00:00:00.000Z",
+    "provenance": "题目与参考译文为程序作者原创编写。"
+  }
+}

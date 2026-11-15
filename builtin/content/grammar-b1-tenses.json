@@ -1,0 +1,264 @@
+{
+  "id": "grammar-b1-tenses",
+  "title": "时态专项：八个高频陷阱",
+  "subtitle": "用完成时、过去完成时和进行时的边界判断，把最容易混的时态一次理清",
+  "level": "B1",
+  "topic": "语法",
+  "skills": [
+    "grammar"
+  ],
+  "station": "cet4",
+  "estimatedMinutes": 10,
+  "passages": [],
+  "questions": [
+    {
+      "id": "g1",
+      "kind": "single",
+      "stem": "I ______ in this city since 2018, and I still find new streets every month.",
+      "options": [
+        {
+          "key": "A",
+          "text": "live"
+        },
+        {
+          "key": "B",
+          "text": "lived"
+        },
+        {
+          "key": "C",
+          "text": "have lived"
+        },
+        {
+          "key": "D",
+          "text": "am living"
+        }
+      ],
+      "answer": "C",
+      "explain": "since + 时间点，且动作持续到现在（\"still find\"），用现在完成时 have lived。一般现在时不能表示从过去延续至今的持续状态。",
+      "difficulty": 2,
+      "skill": "grammar",
+      "tags": [
+        "现在完成时"
+      ]
+    },
+    {
+      "id": "g2",
+      "kind": "single",
+      "stem": "By the time we arrived at the cinema, the film ______ for ten minutes.",
+      "options": [
+        {
+          "key": "A",
+          "text": "has started"
+        },
+        {
+          "key": "B",
+          "text": "had been on"
+        },
+        {
+          "key": "C",
+          "text": "was starting"
+        },
+        {
+          "key": "D",
+          "text": "starts"
+        }
+      ],
+      "answer": "B",
+      "explain": "By the time + 过去时，主句要用过去完成时；且 for ten minutes 要求延续性，start 是瞬间动词不能与 for 连用，故用 had been on。",
+      "difficulty": 4,
+      "skill": "grammar",
+      "tags": [
+        "过去完成时",
+        "瞬间动词"
+      ]
+    },
+    {
+      "id": "g3",
+      "kind": "single",
+      "stem": "Don't call him at seven — he ______ dinner with his family then.",
+      "options": [
+        {
+          "key": "A",
+          "text": "has"
+        },
+        {
+          "key": "B",
+          "text": "has had"
+        },
+        {
+          "key": "C",
+          "text": "will be having"
+        },
+        {
+          "key": "D",
+          "text": "had"
+        }
+      ],
+      "answer": "C",
+      "explain": "at seven 指将来某一时刻，强调那时正在进行，用将来进行时 will be having。",
+      "difficulty": 3,
+      "skill": "grammar",
+      "tags": [
+        "将来进行时"
+      ]
+    },
+    {
+      "id": "g4",
+      "kind": "single",
+      "stem": "She ______ three cups of coffee today, so she probably won't sleep well.",
+      "options": [
+        {
+          "key": "A",
+          "text": "drinks"
+        },
+        {
+          "key": "B",
+          "text": "drank"
+        },
+        {
+          "key": "C",
+          "text": "has drunk"
+        },
+        {
+          "key": "D",
+          "text": "is drinking"
+        }
+      ],
+      "answer": "C",
+      "explain": "today 表示截至现在的一段时间，且结果影响现在（probably won't sleep well），用现在完成时 has drunk。若用一般过去时需有明确的过去时间点。",
+      "difficulty": 3,
+      "skill": "grammar",
+      "tags": [
+        "现在完成时"
+      ]
+    },
+    {
+      "id": "g5",
+      "kind": "single",
+      "stem": "When I was a child, we ______ to the beach every summer.",
+      "options": [
+        {
+          "key": "A",
+          "text": "used to go"
+        },
+        {
+          "key": "B",
+          "text": "are used to going"
+        },
+        {
+          "key": "C",
+          "text": "use to go"
+        },
+        {
+          "key": "D",
+          "text": "were used to go"
+        }
+      ],
+      "answer": "A",
+      "explain": "表示过去的习惯用 used to + 动词原形。be used to doing 意为\"习惯于\"，be used to do 意为\"被用来做\"，均不合语境。",
+      "difficulty": 2,
+      "skill": "grammar",
+      "tags": [
+        "used to"
+      ]
+    },
+    {
+      "id": "g6",
+      "kind": "single",
+      "stem": "This is the first time I ______ such a strange question.",
+      "options": [
+        {
+          "key": "A",
+          "text": "hear"
+        },
+        {
+          "key": "B",
+          "text": "heard"
+        },
+        {
+          "key": "C",
+          "text": "have heard"
+        },
+        {
+          "key": "D",
+          "text": "am hearing"
+        }
+      ],
+      "answer": "C",
+      "explain": "This is the first time + 现在完成时，是固定搭配。若为 It was the first time，则用过去完成时 had heard。",
+      "difficulty": 3,
+      "skill": "grammar",
+      "tags": [
+        "固定搭配"
+      ]
+    },
+    {
+      "id": "g7",
+      "kind": "single",
+      "stem": "The bridge ______ when the earthquake hit the town.",
+      "options": [
+        {
+          "key": "A",
+          "text": "was built"
+        },
+        {
+          "key": "B",
+          "text": "was being built"
+        },
+        {
+          "key": "C",
+          "text": "has been built"
+        },
+        {
+          "key": "D",
+          "text": "built"
+        }
+      ],
+      "answer": "B",
+      "explain": "地震发生时桥\"正在被建\"，过去进行时的被动语态 was being built。A 项表示已建成，与\"地震来袭\"的时点冲突。",
+      "difficulty": 4,
+      "skill": "grammar",
+      "tags": [
+        "被动语态",
+        "过去进行时"
+      ]
+    },
+    {
+      "id": "g8",
+      "kind": "single",
+      "stem": "I ______ the report by Friday, so we can discuss it on Monday.",
+      "options": [
+        {
+          "key": "A",
+          "text": "finish"
+        },
+        {
+          "key": "B",
+          "text": "will have finished"
+        },
+        {
+          "key": "C",
+          "text": "have finished"
+        },
+        {
+          "key": "D",
+          "text": "am finishing"
+        }
+      ],
+      "answer": "B",
+      "explain": "by Friday 表示\"到周五之前完成\"，强调将来某时之前已完成的动作，用将来完成时 will have finished。",
+      "difficulty": 4,
+      "skill": "grammar",
+      "tags": [
+        "将来完成时"
+      ]
+    }
+  ],
+  "meta": {
+    "author": "LexiVerse X",
+    "license": "原创内容，随本程序授权使用",
+    "version": "1.0",
+    "createdAt": "2026-11-13T00:00:00.000Z",
+    "provenance": "题目为程序作者原创编写。"
+  }
+}

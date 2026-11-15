@@ -1,0 +1,319 @@
+{
+  "id": "postgrad-reading-1",
+  "title": "考研阅读 · 三篇社科评论",
+  "subtitle": "注意力经济 / 城市韧性 / 科学信任",
+  "level": "C1",
+  "topic": "社科评论",
+  "skills": ["reading"],
+  "station": "postgrad",
+  "series": "考研阅读",
+  "estimatedMinutes": 45,
+  "passages": [
+    {
+      "id": "p1",
+      "kind": "article",
+      "title": "Text 1 · The Attention Economy's Hidden Bill",
+      "blocks": [
+        {
+          "text": "For most of human history, information was scarce and attention was abundant. A reader in a medieval scriptorium might spend a year with a single manuscript. The economics of the digital age have inverted this relationship. Information is now effectively free, and the resource that commands a price is the fraction of our day we are willing to give away."
+        },
+        {
+          "text": "The consequences are rarely framed as costs. When a platform designs an interface to interrupt us, it does not send an invoice. Instead the bill arrives in diffuse ways: a diminished capacity to follow an argument to its end, a habit of reaching for a phone in the space of a single thought, a growing intolerance for the mild boredom that used to precede genuine insight."
+        },
+        {
+          "text": "Psychologists call the underlying mechanism \"attention residue\". When a person switches tasks, part of their mind remains fastened to the abandoned activity. The residue is small for a single switch and trivial for a dozen; repeated across a working day, however, it becomes a permanent tax on concentration. Workers who describe themselves as permanently busy often report fewer completed projects than colleagues with lighter calendars, not because they are less capable but because their hours are shredded into fragments too short to support demanding work."
+        },
+        {
+          "text": "There is a tempting response, which is to blame individual discipline. If people simply deleted the applications, the argument runs, the problem would disappear. This view mistakes a structural incentive for a personal failing. The platforms are not neutral utilities; they are engineered to capture time, staffed by teams whose performance is measured in minutes engaged. Asking users to resist unaided is like asking pedestrians to outrun a current."
+        },
+        {
+          "text": "A more honest approach begins by pricing the externality. Some organisations have started to treat uninterrupted time as a resource worth protecting explicitly, scheduling quiet blocks with the same seriousness as meetings. Schools that have restricted phone use during lessons report not only better test scores but, more revealingly, an initial period of visible discomfort followed by a recovery of ordinary conversation."
+        },
+        {
+          "text": "None of this requires nostalgia for an analogue past. Deep attention is not a moral virtue; it is a practical capability, and like any capability it degrades without use. The question is not whether we should enjoy the convenience of instant information, but whether we can keep the slower faculties that make the information worth having."
+        }
+      ],
+      "questionIds": ["postgrad-reading-1-q1", "postgrad-reading-1-q2", "postgrad-reading-1-q3", "postgrad-reading-1-q4", "postgrad-reading-1-q5"]
+    },
+    {
+      "id": "p2",
+      "kind": "article",
+      "title": "Text 2 · Why Cities Fail Slowly",
+      "blocks": [
+        {
+          "text": "Disasters are usually described as sudden. In cities they rarely are. A bridge that collapses in an instant has been failing for decades, its decline recorded in inspection reports that nobody reads and budget requests that nobody funds. The collapse is merely the moment when a long, quiet process becomes visible."
+        },
+        {
+          "text": "This is the central difficulty of urban resilience. The systems that keep a city alive — water mains, drainage, power grids, the roads that carry emergency vehicles — are designed to be invisible. Success looks like nothing happening. That makes them politically unattractive: a mayor who spends a term replacing pipes that have not yet burst has little to show for it, while a mayor who opens a new stadium has a photograph."
+        },
+        {
+          "text": "Economists describe the resulting pattern as the neglect of deferred maintenance. The savings from postponing repairs are immediate and attributable; the costs are distant and diffuse. Each individual decision to delay is defensible, and the accumulation of defensible decisions is a catastrophe. Engineers sometimes call this the \"normalisation of deviance\": once a marginal risk has been accepted without consequence, the acceptable margin shifts, and then shifts again."
+        },
+        {
+          "text": "The politics are further complicated by geography. The neighbourhoods most exposed to flooding or heat are frequently the ones with the least capacity to complain. Their residents spend more of their income on housing and less on political access. Resilience, in practice, is often distributed according to voice rather than need, which means that the cities most likely to suffer are those with the widest inequalities."
+        },
+        {
+          "text": "Some cities have tried to make the invisible visible. Asset registers that publish the age and condition of every pipe, drainage model that show which streets will flood first under a given rainfall, and independent audits that survive changes of administration all share one feature: they convert a private judgment into a public record. That record can be argued with, which is exactly the point. A city that can see its own slow failures is a city that can still decide what to do about them."
+        }
+      ],
+      "questionIds": ["postgrad-reading-1-q6", "postgrad-reading-1-q7", "postgrad-reading-1-q8", "postgrad-reading-1-q9", "postgrad-reading-1-q10"]
+    },
+    {
+      "id": "p3",
+      "kind": "article",
+      "title": "Text 3 · The Credibility Gap",
+      "blocks": [
+        {
+          "text": "Surveys of public trust in science are frequently reported as though they measured a single quantity. They do not. A person may trust their doctor completely, distrust nutrition advice in newspapers, and regard climate science as a political instrument. These are not contradictions; they are different judgements about different institutions, formed from different experiences."
+        },
+        {
+          "text": "The usual remedy proposed for low trust is more explanation. If the public understood the evidence, the reasoning goes, they would accept the conclusion. This assumes that resistance to scientific claims is fundamentally a problem of comprehension. In many cases it is a problem of authorship: people reject findings that appear to have been produced without them, by institutions that will not be held accountable if the findings turn out to be wrong."
+        },
+        {
+          "text": "Consider the language of certainty. Scientific writing is built on hedges — probable, consistent with, under these conditions. These words are not weaknesses; they are the honest expression of what the evidence supports. But in public argument, hedges are read as evasions. A politician who says \"the science is settled\" and a scientist who says \"the evidence strongly suggests\" may intend the same thing, yet only the first sounds like conviction. The result is a perverse incentive: those who overstate their confidence are rewarded with influence, while those who describe uncertainty accurately are dismissed as confused."
+        },
+        {
+          "text": "There is also a structural asymmetry in how errors are treated. A single retraction travels faster than a decade of accumulated results. This is not irrational on the part of the public; it is a reasonable heuristic for detecting incompetence in most walks of life. Institutions that wish to be trusted must therefore treat transparency not as a public-relations exercise but as a design requirement — publishing data, registering methods in advance, and making the correction of error as visible as the original claim."
+        },
+        {
+          "text": "None of this will produce uniform agreement, and it should not. The goal of good science communication is not to make people defer to experts; it is to make the reasoning behind expert judgement inspectable by those who have to live with its consequences. Trust of that kind is slower to build and harder to fake, which is precisely why it is worth having."
+        }
+      ],
+      "questionIds": ["postgrad-reading-1-q11", "postgrad-reading-1-q12", "postgrad-reading-1-q13", "postgrad-reading-1-q14", "postgrad-reading-1-q15"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "postgrad-reading-1-q1",
+      "kind": "single",
+      "stem": "According to the first paragraph, the digital age has changed the relationship between information and attention by",
+      "options": [
+        { "key": "A", "text": "making both of them equally scarce." },
+        { "key": "B", "text": "reversing which of the two is the scarce resource." },
+        { "key": "C", "text": "reducing the amount of information people can absorb." },
+        { "key": "D", "text": "eliminating the cost of producing manuscripts." }
+      ],
+      "answer": "B",
+      "explain": "第一段说历史上信息稀缺、注意力充裕，数字时代「inverted this relationship」——把两者的稀缺关系颠倒了。",
+      "difficulty": 3,
+      "skill": "reading"
+    },
+    {
+      "id": "postgrad-reading-1-q2",
+      "kind": "single",
+      "stem": "The phrase \"attention residue\" (Paragraph 3) refers to",
+      "options": [
+        { "key": "A", "text": "the mental effort required to begin a new task." },
+        { "key": "B", "text": "the part of the mind that stays attached to a task already left." },
+        { "key": "C", "text": "the physical fatigue caused by long working hours." },
+        { "key": "D", "text": "the habit of checking a phone between tasks." }
+      ],
+      "answer": "B",
+      "explain": "原文定义很明确：切换任务时「part of their mind remains fastened to the abandoned activity」。",
+      "difficulty": 3,
+      "skill": "reading"
+    },
+    {
+      "id": "postgrad-reading-1-q3",
+      "kind": "single",
+      "stem": "Busy workers complete fewer demanding projects mainly because",
+      "options": [
+        { "key": "A", "text": "they lack the ability of their less busy colleagues." },
+        { "key": "B", "text": "their working time is broken into pieces too short for deep work." },
+        { "key": "C", "text": "they are assigned more tasks than they can refuse." },
+        { "key": "D", "text": "they spend too much time in meetings." }
+      ],
+      "answer": "B",
+      "explain": "原文：not because they are less capable but because their hours are shredded into fragments too short to support demanding work，并明确排除了能力因素（A 错）。",
+      "difficulty": 4,
+      "skill": "reading"
+    },
+    {
+      "id": "postgrad-reading-1-q4",
+      "kind": "single",
+      "stem": "The author's attitude towards the \"blame individual discipline\" response is",
+      "options": [
+        { "key": "A", "text": "sympathetic, since self-control is genuinely difficult." },
+        { "key": "B", "text": "dismissive, because it confuses a structural incentive with personal failure." },
+        { "key": "C", "text": "neutral, as both explanations remain untested." },
+        { "key": "D", "text": "approving, provided users are given better tools." }
+      ],
+      "answer": "B",
+      "explain": "第四段先承认这个说法「tempting」，随即否定：This view mistakes a structural incentive for a personal failing，并用「让行人跑赢水流」的比喻说明个人无法对抗结构性力量。",
+      "difficulty": 4,
+      "skill": "reading"
+    },
+    {
+      "id": "postgrad-reading-1-q5",
+      "kind": "single",
+      "stem": "The last paragraph suggests that deep attention should be regarded as",
+      "options": [
+        { "key": "A", "text": "a moral quality that some people naturally possess." },
+        { "key": "B", "text": "a skill that weakens when it is not exercised." },
+        { "key": "C", "text": "a nostalgic ideal no longer relevant to modern life." },
+        { "key": "D", "text": "a luxury available only to those who avoid technology." }
+      ],
+      "answer": "B",
+      "explain": "末段明确说 deep attention「is not a moral virtue; it is a practical capability, and like any capability it degrades without use」，直接否定了 A，对应 B。",
+      "difficulty": 4,
+      "skill": "reading"
+    },
+    {
+      "id": "postgrad-reading-1-q6",
+      "kind": "single",
+      "stem": "The author opens by arguing that urban disasters are",
+      "options": [
+        { "key": "A", "text": "genuinely sudden and therefore hard to predict." },
+        { "key": "B", "text": "the visible end of a long process of quiet decline." },
+        { "key": "C", "text": "caused mainly by failures in inspection technology." },
+        { "key": "D", "text": "less common than the public believes." }
+      ],
+      "answer": "B",
+      "explain": "首段：In cities they rarely are [sudden]... 桥梁瞬间坍塌其实是「decades」的衰退，「collapse is merely the moment when a long, quiet process becomes visible」。",
+      "difficulty": 3,
+      "skill": "reading"
+    },
+    {
+      "id": "postgrad-reading-1-q7",
+      "kind": "single",
+      "stem": "Infrastructure is politically unattractive to maintain because",
+      "options": [
+        { "key": "A", "text": "maintenance costs far more than new construction." },
+        { "key": "B", "text": "successful maintenance produces nothing visible to show voters." },
+        { "key": "C", "text": "engineers refuse to take responsibility for old systems." },
+        { "key": "D", "text": "the public does not understand how pipes and grids work." }
+      ],
+      "answer": "B",
+      "explain": "第二段：「Success looks like nothing happening. That makes them politically unattractive」，并对比了新体育场能带来照片、换管道却无可展示。",
+      "difficulty": 3,
+      "skill": "reading"
+    },
+    {
+      "id": "postgrad-reading-1-q8",
+      "kind": "single",
+      "stem": "The \"normalisation of deviance\" (Paragraph 3) describes a process in which",
+      "options": [
+        { "key": "A", "text": "engineers deliberately ignore safety regulations." },
+        { "key": "B", "text": "each tolerated risk makes the next, larger risk seem acceptable." },
+        { "key": "C", "text": "the public gradually loses confidence in technical experts." },
+        { "key": "D", "text": "maintenance budgets are cut abruptly during a crisis." }
+      ],
+      "answer": "B",
+      "explain": "原文：once a marginal risk has been accepted without consequence, the acceptable margin shifts, and then shifts again —— 每一次被容忍的风险都会让下一次更大风险显得可接受。",
+      "difficulty": 4,
+      "skill": "reading"
+    },
+    {
+      "id": "postgrad-reading-1-q9",
+      "kind": "single",
+      "stem": "It can be inferred from Paragraph 4 that resilience measures are often allocated according to",
+      "options": [
+        { "key": "A", "text": "the actual level of exposure to natural hazards." },
+        { "key": "B", "text": "the political influence of the residents affected." },
+        { "key": "C", "text": "the total value of property in each district." },
+        { "key": "D", "text": "the recommendations of independent engineers." }
+      ],
+      "answer": "B",
+      "explain": "第四段：resilience「is often distributed according to voice rather than need」，且受影响最深的社区「least capacity to complain」——即按发声能力（政治影响力）分配，而非按实际需要。",
+      "difficulty": 4,
+      "skill": "reading"
+    },
+    {
+      "id": "postgrad-reading-1-q10",
+      "kind": "single",
+      "stem": "The measures mentioned in the last paragraph share the feature of",
+      "options": [
+        { "key": "A", "text": "reducing the cost of urban maintenance." },
+        { "key": "B", "text": "turning private technical judgements into records open to argument." },
+        { "key": "C", "text": "transferring responsibility from mayors to engineers." },
+        { "key": "D", "text": "predicting the exact date of future failures." }
+      ],
+      "answer": "B",
+      "explain": "末段：它们「share one feature: they convert a private judgment into a public record. That record can be argued with」。",
+      "difficulty": 4,
+      "skill": "reading"
+    },
+    {
+      "id": "postgrad-reading-1-q11",
+      "kind": "single",
+      "stem": "The first paragraph implies that survey findings about trust in science are often misinterpreted because",
+      "options": [
+        { "key": "A", "text": "respondents deliberately give false answers." },
+        { "key": "B", "text": "trust varies across institutions rather than forming one single attitude." },
+        { "key": "C", "text": "the samples used in such surveys are too small." },
+        { "key": "D", "text": "scientists refuse to take part in the surveys." }
+      ],
+      "answer": "B",
+      "explain": "首段：它们「frequently reported as though they measured a single quantity. They do not」，随后列举一个人对不同机构的不同判断不算矛盾。",
+      "difficulty": 4,
+      "skill": "reading"
+    },
+    {
+      "id": "postgrad-reading-1-q12",
+      "kind": "single",
+      "stem": "The author argues that resistance to scientific claims is often a problem of",
+      "options": [
+        { "key": "A", "text": "comprehension, which better explanation would solve." },
+        { "key": "B", "text": "authorship, since people feel excluded from producing the findings." },
+        { "key": "C", "text": "education, which determines how evidence is read." },
+        { "key": "D", "text": "language, because scientific terms are rarely translated." }
+      ],
+      "answer": "B",
+      "explain": "第二段明确否定了「更多解释」的思路（那假设是理解问题），指出「In many cases it is a problem of authorship: people reject findings that appear to have been produced without them」。",
+      "difficulty": 4,
+      "skill": "reading"
+    },
+    {
+      "id": "postgrad-reading-1-q13",
+      "kind": "single",
+      "stem": "The \"perverse incentive\" in Paragraph 3 means that",
+      "options": [
+        { "key": "A", "text": "scientists are rewarded for describing uncertainty accurately." },
+        { "key": "B", "text": "those who overstate certainty gain influence over those who describe it honestly." },
+        { "key": "C", "text": "politicians are punished for simplifying scientific findings." },
+        { "key": "D", "text": "the public prefers hedged language once it is explained." }
+      ],
+      "answer": "B",
+      "explain": "原文：those who overstate their confidence are rewarded with influence, while those who describe uncertainty accurately are dismissed as confused —— 夸大确定性的人获得影响力，如实描述不确定性的人被当成糊涂。",
+      "difficulty": 4,
+      "skill": "reading"
+    },
+    {
+      "id": "postgrad-reading-1-q14",
+      "kind": "single",
+      "stem": "The author treats the public's focus on retractions as",
+      "options": [
+        { "key": "A", "text": "an irrational overreaction that institutions should ignore." },
+        { "key": "B", "text": "a reasonable rule of thumb that institutions must design for." },
+        { "key": "C", "text": "evidence that peer review has fundamentally failed." },
+        { "key": "D", "text": "a problem created entirely by journalists." }
+      ],
+      "answer": "B",
+      "explain": "第四段：「This is not irrational on the part of the public; it is a reasonable heuristic」，因此机构应把透明度当「design requirement」。",
+      "difficulty": 4,
+      "skill": "reading"
+    },
+    {
+      "id": "postgrad-reading-1-q15",
+      "kind": "single",
+      "stem": "The author's primary purpose in the passage is to",
+      "options": [
+        { "key": "A", "text": "defend scientists against unfair public criticism." },
+        { "key": "B", "text": "propose that trust be rebuilt by making expert reasoning open to inspection." },
+        { "key": "C", "text": "argue that public distrust of science cannot be resolved." },
+        { "key": "D", "text": "compare trust in medicine with trust in climate science." }
+      ],
+      "answer": "B",
+      "explain": "末段点题：「The goal of good science communication is not to make people defer to experts; it is to make the reasoning behind expert judgement inspectable」，即通过让推理可被检验来重建信任。",
+      "difficulty": 4,
+      "skill": "reading"
+    }
+  ],
+  "meta": {
+    "author": "语穹原创",
+    "license": "原创内容",
+    "version": "1.0",
+    "createdAt": "2026-11-13T00:00:00.000Z",
+    "provenance": "三篇英文文章与全部题目均为本项目原创撰写，未使用任何受版权保护的真题、外刊或教材原文。文章体裁与设问方式对齐考研英语（一）阅读 Part A 的常见风格：社科评论、长难句、推断题与态度题。"
+  }
+}

@@ -1,0 +1,106 @@
+/**
+ * 设计 token。
+ *
+ * 用 CSS 自定义属性而不是 SCSS 变量：换肤时只切 data-theme 一个属性，
+ * 不需要重新编译样式；组件里也不用手动 @use 变量表。
+ *
+ * 视觉方向：墨与琥珀 —— 纸本阅读的温度 + 数据仪表盘的克制。
+ * 与旧项目的深空星穹视觉刻意区分，避免任何视觉延续。
+ */
+
+:root {
+  --font-serif: 'Noto Serif SC', 'Source Serif 4', Georgia, 'Songti SC', serif;
+  --font-sans: 'Inter', 'Noto Sans SC', -apple-system, 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+
+  --radius-xs: 6px;
+  --radius-sm: 9px;
+  --radius-md: 13px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --dur-fast: 140ms;
+  --dur-base: 220ms;
+  --dur-slow: 380ms;
+
+  --titlebar-h: 42px;
+  --sidebar-w: 224px;
+}
+
+/* ---- 深色：默认，长时间阅读不刺眼 ---- */
+[data-theme='dark'] {
+  --bg-0: #0e1016;
+  --bg-1: #14171f;
+  --bg-2: #1a1e28;
+  --bg-3: #222836;
+  --bg-inset: #0a0c11;
+
+  --line: #262d3c;
+  --line-strong: #333c4f;
+
+  --text-1: #eef0f6;
+  --text-2: #a6adbf;
+  --text-3: #6d758a;
+
+  --accent: #7b95ff;
+  --accent-deep: #5a76e8;
+  --accent-soft: rgba(123, 149, 255, 0.14);
+  --accent-line: rgba(123, 149, 255, 0.34);
+
+  --amber: #f0a94c;
+  --amber-soft: rgba(240, 169, 76, 0.14);
+  --amber-line: rgba(240, 169, 76, 0.32);
+
+  --good: #4cc38a;
+  --good-soft: rgba(76, 195, 138, 0.13);
+  --bad: #f2686b;
+  --bad-soft: rgba(242, 104, 107, 0.13);
+  --bad-line: rgba(242, 104, 107, 0.34);
+
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.38);
+  --shadow-2: 0 10px 34px rgba(0, 0, 0, 0.46);
+  --shadow-3: 0 26px 70px rgba(0, 0, 0, 0.55);
+
+  --grid-line: rgba(255, 255, 255, 0.028);
+  --glow: rgba(123, 149, 255, 0.1);
+}
+
+/* ---- 浅色：纸感，白天阅读 ---- */
+[data-theme='light'] {
+  --bg-0: #f6f4ef;
+  --bg-1: #fdfcfa;
+  --bg-2: #ffffff;
+  --bg-3: #f0ede6;
+  --bg-inset: #ebe7de;
+
+  --line: #e2ddd2;
+  --line-strong: #cfc8b9;
+
+  --text-1: #191c23;
+  --text-2: #4e5462;
+  --text-3: #767b88;
+
+  --accent: #4a63d8;
+  --accent-deep: #3b52bb;
+  --accent-soft: rgba(74, 99, 216, 0.1);
+  --accent-line: rgba(74, 99, 216, 0.28);
+
+  --amber: #c07a15;
+  --amber-soft: rgba(192, 122, 21, 0.11);
+  --amber-line: rgba(192, 122, 21, 0.26);
+
+  --good: #1f9c63;
+  --good-soft: rgba(31, 156, 99, 0.11);
+  --bad: #c9433f;
+  --bad-soft: rgba(201, 67, 63, 0.1);
+  --bad-line: rgba(201, 67, 63, 0.26);
+
+  --shadow-1: 0 1px 2px rgba(60, 50, 30, 0.07);
+  --shadow-2: 0 10px 30px rgba(60, 50, 30, 0.1);
+  --shadow-3: 0 26px 70px rgba(60, 50, 30, 0.14);
+
+  --grid-line: rgba(60, 50, 30, 0.035);
+  --glow: rgba(74, 99, 216, 0.06);
+}

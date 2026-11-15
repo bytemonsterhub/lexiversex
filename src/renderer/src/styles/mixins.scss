@@ -1,0 +1,72 @@
+// 只放 mixin 与函数，不产生任何 CSS 输出（本文件由 electron.vite.config.ts 注入到每个 SCSS 块顶部）。
+
+@mixin respond($bp) {
+  @if $bp == narrow {
+    @media (max-width: 1180px) {
+      @content;
+    }
+  } @else if $bp == mid {
+    @media (max-width: 1420px) {
+      @content;
+    }
+  } @else if $bp == tall {
+    @media (max-height: 780px) {
+      @content;
+    }
+  }
+}
+
+@mixin surface($level: 1) {
+  background: var(--bg-#{$level + 0});
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-1);
+}
+
+@mixin card($pad: 22px) {
+  padding: $pad;
+  background: var(--bg-1);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-1);
+}
+
+@mixin pressable {
+  transition:
+    transform var(--dur-fast) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out);
+
+  &:active {
+    transform: scale(0.985);
+  }
+}
+
+@mixin focus-ring {
+  outline: none;
+  &:focus-visible {
+    box-shadow: 0 0 0 3px var(--accent-soft);
+    border-color: var(--accent-line);
+  }
+}
+
+@mixin ellipsis($lines: 1) {
+  @if $lines == 1 {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  } @else {
+    display: -webkit-box;
+    -webkit-line-clamp: $lines;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+@mixin hide-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

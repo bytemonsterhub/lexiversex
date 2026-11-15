@@ -1,0 +1,1167 @@
+{
+  "id": "listen-daily-2",
+  "title": "听力 · 日常场景八段",
+  "subtitle": "校园之外：吃饭、问路、租房、天气与环保",
+  "level": "B1",
+  "topic": "听力",
+  "skills": [
+    "listening"
+  ],
+  "station": "cet4",
+  "estimatedMinutes": 22,
+  "passages": [
+    {
+      "id": "l1",
+      "kind": "dialog",
+      "title": "Long conversation 1: Talking about the weather",
+      "blocks": [
+        {
+          "speaker": "Akinyi",
+          "text": "The weather is getting so cold. I really hate it!"
+        },
+        {
+          "speaker": "Jana",
+          "text": "I do too. I miss the fall already. September was really lovely here. I wish we could have that weather all year."
+        },
+        {
+          "speaker": "Lee",
+          "text": "Don’t say that. I don’t want the Earth to get any warmer. One of my classes yesterday got me freaked out about global warming."
+        },
+        {
+          "speaker": "Jana",
+          "text": "More freaked out than usual?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "I think we’re all concerned about global warming. What was different about yesterday’s class?"
+        },
+        {
+          "speaker": "Lee",
+          "text": "We started studying the melting permafrost in the Arctic."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "The Earth has to get a lot warmer for the permafrost to melt, right?"
+        },
+        {
+          "speaker": "Lee",
+          "text": "No, and the scariest part is the feedback loop."
+        },
+        {
+          "speaker": "Jana",
+          "text": "The feedback loop? What’s that?"
+        },
+        {
+          "speaker": "Lee",
+          "text": "Well, there’s carbon frozen in the permafrost, right? And when the permafrost melts, microbes release carbon dioxide and methane. This leads to more climate change."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "What’s the loop part?"
+        },
+        {
+          "speaker": "Lee",
+          "text": "We all know that carbon dioxide and methane cause global temperatures to rise."
+        },
+        {
+          "speaker": "Jana",
+          "text": "And if the temperature rises, then more permafrost melts."
+        },
+        {
+          "speaker": "Lee",
+          "text": "Exactly. And when more permafrost melts, more carbon dioxide and methane is released. That causes global temperatures to rise even more. And the cycle continues."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "That is one scary cycle. What can we do to stop it?"
+        },
+        {
+          "speaker": "Lee",
+          "text": "Reduce our carbon dioxide emissions. For most people this means using less energy, using cleaner energy like solar and wind, and driving less."
+        }
+      ],
+      "audio": "weather.mp3",
+      "questionIds": [
+        "l1-q1",
+        "l1-q2",
+        "l1-q3"
+      ]
+    },
+    {
+      "id": "l2",
+      "kind": "dialog",
+      "title": "Long conversation 2: Healthy eating",
+      "blocks": [
+        {
+          "speaker": "Ajay",
+          "text": "Lucía, as an athlete, how do you stay fit and healthy?"
+        },
+        {
+          "speaker": "Jana",
+          "text": "I’d like to know too! I’ve heard so many people talking about the dreaded freshman 15."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "Me too. And the all-nighters that I’ve pulled haven’t helped. I get hungry when I stay up all night studying."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Well, I can relate to that. I often snack when I study. The key is to choose healthy foods. I try to snack on vegetables a lot."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "But where do you buy them? You can’t buy produce in vending machines."
+        },
+        {
+          "speaker": "Jana",
+          "text": "I get vegetables from the salad bar in the dining hall. Healthy eating isn’t such a problem for me. My problem is staying motivated to exercise. How do you do it?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Well, I have my teammates. We help one another stay motivated."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "So I should get a running partner. Hey Jana, do you want to run with me tomorrow morning?"
+        }
+      ],
+      "audio": "healthy-eating.mp3",
+      "questionIds": [
+        "l2-q1",
+        "l2-q2",
+        "l2-q3"
+      ]
+    },
+    {
+      "id": "l3",
+      "kind": "dialog",
+      "title": "Long conversation 3: At an Ethiopian restaurant",
+      "blocks": [
+        {
+          "speaker": "Ajay",
+          "text": "This food is so much better than the food in the dining hall!"
+        },
+        {
+          "speaker": "Kayla",
+          "text": "Of course it is. My grandmother cooks all of the food, and it’s the best Ethiopian food in the city. I’m biased, of course!"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Well, I tend to agree with you. This is the best meal I’ve had in a long time."
+        },
+        {
+          "speaker": "Kayla",
+          "text": "Of course."
+        },
+        {
+          "speaker": "Jana",
+          "text": "Agreed! I didn’t think I’d come all the way to the U.S. to have amazing Ethiopian food."
+        },
+        {
+          "speaker": "Kayla",
+          "text": "Welcome to the U.S.! Because the country is so multicultural, there are fantastic restaurants serving delicious dishes from all over the globe."
+        },
+        {
+          "speaker": "Jana",
+          "text": "Even from my country?"
+        },
+        {
+          "speaker": "Kayla",
+          "text": "Most likely. This is a large, cosmopolitan city. There are people from all over the world, and some of those people own restaurants."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "How about next week we try a different restaurant? One that serves food from one of our home countries?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Sounds good. But first, I would like dessert. Kayla, what do you have?"
+        }
+      ],
+      "audio": "lets-go-restaurant.mp3",
+      "questionIds": [
+        "l3-q1",
+        "l3-q2",
+        "l3-q3"
+      ]
+    },
+    {
+      "id": "l4",
+      "kind": "dialog",
+      "title": "Long conversation 4: The filter straw",
+      "blocks": [
+        {
+          "speaker": "Peter",
+          "text": "Is that a straw?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Yes. Isn’t it great? This is a solution to water scarcity."
+        },
+        {
+          "speaker": "Peter",
+          "text": "You’re starting to sound a bit like Lee. Are you studying water scarcity in a class? And how is a straw the solution?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "I’m studying the business model of one company that creates these filter straws. Believe it or not, this straw is a portable water purifier."
+        },
+        {
+          "speaker": "Peter",
+          "text": "Is there really a large need for a water purifier to be portable?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Definitely. We all know that clean and safe water is essential to healthy living. But lack of clean water can affect the education of many children in the world."
+        },
+        {
+          "speaker": "Peter",
+          "text": "Really? How?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Well, for example, students might get sick from drinking unsafe water and miss school."
+        },
+        {
+          "speaker": "Peter",
+          "text": "And if students can carry filter straws, then they can always drink safe water?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Exactly. The straws have iodine, charcoal and filters – these combine to reduce harmful particles and remove bacteria. And they last up to a year!"
+        },
+        {
+          "speaker": "Peter",
+          "text": "Wow. That seems like a great solution for people without access to clean and safe drinking water."
+        }
+      ],
+      "audio": "drinking-water.mp3",
+      "questionIds": [
+        "l4-q1",
+        "l4-q2",
+        "l4-q3"
+      ]
+    },
+    {
+      "id": "l5",
+      "kind": "dialog",
+      "title": "Long conversation 5: Win a car",
+      "blocks": [
+        {
+          "speaker": "Jana",
+          "text": "Lee, I have a class soon on the other side of campus. Why did you drag me all the way over here to the parking lot of one of the environmental science buildings?"
+        },
+        {
+          "speaker": "Lee",
+          "text": "It won’t take long, and you’re gonna love it. Close your eyes. Ready? Check it out!"
+        },
+        {
+          "speaker": "Jana",
+          "text": "Is that what I think it is? For real?"
+        },
+        {
+          "speaker": "Lee",
+          "text": "Yup. Isn’t it great? The best electric car on the market! Energy efficiency and beautiful engineering in one car. I thought you’d appreciate that."
+        },
+        {
+          "speaker": "Jana",
+          "text": "I totally do. I’d love to have one. But why does your class have this car here?"
+        },
+        {
+          "speaker": "Lee",
+          "text": "Well, energy efficiency is one of the easiest ways to combat climate change, right? But that alone doesn’t seem to get people’s attention. Even though energy efficiency reduces energy costs, people still need a little nudge to start making changes."
+        },
+        {
+          "speaker": "Jana",
+          "text": "I think this car will get people’s attention."
+        },
+        {
+          "speaker": "Lee",
+          "text": "Exactly. Our entire department is holding an event to get people more interested in ways to be more energy-efficient. And an alum donated the car as a raffle prize!"
+        },
+        {
+          "speaker": "Jana",
+          "text": "When is that event? I’m definitely going to come and buy a raffle ticket!"
+        }
+      ],
+      "audio": "want-win-car.mp3",
+      "questionIds": [
+        "l5-q1",
+        "l5-q2",
+        "l5-q3"
+      ]
+    },
+    {
+      "id": "l6",
+      "kind": "dialog",
+      "title": "Long conversation 6: How do I get to …?",
+      "blocks": [
+        {
+          "speaker": "Jana",
+          "text": "Excuse me. Do you know how to get to the Campus Center?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Yes, I do. Go straight on this path. At the big brick building, take a left. Walk on that path for about a minute. The Campus Center is on the right. It’s a big white building."
+        },
+        {
+          "speaker": "Jana",
+          "text": "Great! Thank you so much. Do you also know where the Burton Conference Hall is? It’s located somewhere inside the Campus Center."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "I’m not exactly sure. But my roommate and I are heading there now. Do you want to come with us?"
+        },
+        {
+          "speaker": "Jana",
+          "text": "That would be great!"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "By the way, I’m Lucía, and this is my roommate Akinyi. We’re exchange students for the fall semester."
+        },
+        {
+          "speaker": "Jana",
+          "text": "I am too! My name is Jana. It’s nice to meet you both."
+        }
+      ],
+      "audio": "how-do-i-get-to.mp3",
+      "questionIds": [
+        "l6-q1",
+        "l6-q2",
+        "l6-q3"
+      ]
+    },
+    {
+      "id": "l7",
+      "kind": "dialog",
+      "title": "Long conversation 7: Winter activities",
+      "blocks": [
+        {
+          "speaker": "Akinyi",
+          "text": "This weather is crazy! I’m not used to such cold weather."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "Neither am I. But the snow is kind of pretty."
+        },
+        {
+          "speaker": "Lee",
+          "text": "My favorite place now may be the fireplace in the student center."
+        },
+        {
+          "speaker": "Peter",
+          "text": "That’s your favorite place for afternoon naps!"
+        },
+        {
+          "speaker": "Jana",
+          "text": "I’ve definitely seen that happen more than once."
+        },
+        {
+          "speaker": "Lee",
+          "text": "The chairs are cozy. But maybe I should get outside more."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "Yes, let’s all go ice skating or snowboarding!"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "I’ve never done either of those things before, so I’d love to go."
+        },
+        {
+          "speaker": "Peter",
+          "text": "It would be easy to go sledding. There’s a great hill behind the student center."
+        },
+        {
+          "speaker": "Jana",
+          "text": "And, Lee, you could watch from your cozy chair in the student center."
+        }
+      ],
+      "audio": "winter-activities.mp3",
+      "questionIds": [
+        "l7-q1",
+        "l7-q2",
+        "l7-q3"
+      ]
+    },
+    {
+      "id": "l8",
+      "kind": "dialog",
+      "title": "Long conversation 8: Holiday season in the U.S.",
+      "blocks": [
+        {
+          "speaker": "Ajay",
+          "text": "How’s the studying going, Lucía?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "I can’t wait for finals to be over! In another week, I’ll be flying back home. What are you doing over the winter break?"
+        },
+        {
+          "speaker": "Ajay",
+          "text": "Alan invited Lee and me to stay with his family. Home-cooked food for three holiday meals!"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Three holidays?"
+        },
+        {
+          "speaker": "Ajay",
+          "text": "Alan’s dad is Jewish, and his mom is Christian, so they celebrate both Hanukkah and Christmas. And his mom is a professional chef, so she goes all out for both holiday meals."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "And what’s the third holiday?"
+        },
+        {
+          "speaker": "Ajay",
+          "text": "New Year’s Day. They have all their family over, and Alan’s mom cooks again. Alan has raved about his mom’s cooking all semester, so Lee and I can’t wait."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Holiday meals cooked by a professional chef. I want to hear all about it later. I’ve never had a traditional Hanukkah meal."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "Neither have I. I’m looking forward to it."
+        }
+      ],
+      "audio": "holidays-in-u-s.mp3",
+      "questionIds": [
+        "l8-q1",
+        "l8-q2",
+        "l8-q3"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "l1-q1",
+      "kind": "single",
+      "stem": "What made Lee worried in his class yesterday?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A lecture about the melting permafrost and global warming."
+        },
+        {
+          "key": "B",
+          "text": "A report about the coldest winter in decades."
+        },
+        {
+          "key": "C",
+          "text": "A discussion about the price of heating."
+        },
+        {
+          "key": "D",
+          "text": "A film about animals in the Arctic."
+        }
+      ],
+      "answer": "A",
+      "explain": "Lee 说 “One of my classes yesterday got me freaked out about global warming”，随后说明课上在讲北极永久冻土融化。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l1-q2",
+      "kind": "single",
+      "stem": "How does the feedback loop work according to the conversation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Warmer weather makes people use more energy, which raises temperatures."
+        },
+        {
+          "key": "B",
+          "text": "Melting permafrost releases gases that raise temperatures, which melts more permafrost."
+        },
+        {
+          "key": "C",
+          "text": "More rain leads to more plants, which absorb less carbon dioxide."
+        },
+        {
+          "key": "D",
+          "text": "Cold weather slows down microbes, so less carbon is released."
+        }
+      ],
+      "answer": "B",
+      "explain": "四人一起把循环补完整：冻土融化 → 微生物释放二氧化碳和甲烷 → 气温上升 → 更多冻土融化，如此反复。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l1-q3",
+      "kind": "single",
+      "stem": "What does Lee suggest as a way to slow the cycle?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Moving to a colder country."
+        },
+        {
+          "key": "B",
+          "text": "Stopping all scientific research on the Arctic."
+        },
+        {
+          "key": "C",
+          "text": "Reducing carbon dioxide emissions by using less and cleaner energy."
+        },
+        {
+          "key": "D",
+          "text": "Waiting for the government to solve the problem."
+        }
+      ],
+      "answer": "C",
+      "explain": "Lee 说 “Reduce our carbon dioxide emissions”，具体是少用能源、改用太阳能风能、少开车。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l2-q1",
+      "kind": "single",
+      "stem": "What is the “freshman 15” that Jana mentions?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fifteen minutes of exercise every freshman must do."
+        },
+        {
+          "key": "B",
+          "text": "The fifteen meals served in the dining hall each week."
+        },
+        {
+          "key": "C",
+          "text": "The weight first-year students are said to gain."
+        },
+        {
+          "key": "D",
+          "text": "A fifteen-day orientation programme."
+        }
+      ],
+      "answer": "C",
+      "explain": "“freshman 15” 是英语里形容大一新生容易长胖的说法，Jana 用 “the dreaded freshman 15” 表达担心。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l2-q2",
+      "kind": "single",
+      "stem": "Why does Ajay say he often gets hungry?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He skips breakfast every morning."
+        },
+        {
+          "key": "B",
+          "text": "He stays up all night studying."
+        },
+        {
+          "key": "C",
+          "text": "He trains with the school team."
+        },
+        {
+          "key": "D",
+          "text": "He does not like the food in the dining hall."
+        }
+      ],
+      "answer": "B",
+      "explain": "Ajay 说 “I get hungry when I stay up all night studying”，熬夜学习让他更容易饿。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l2-q3",
+      "kind": "single",
+      "stem": "What does Lucía say keeps her motivated to exercise?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A phone app that counts her steps."
+        },
+        {
+          "key": "B",
+          "text": "Her teammates, who encourage one another."
+        },
+        {
+          "key": "C",
+          "text": "A weekly race against her classmates."
+        },
+        {
+          "key": "D",
+          "text": "Her coach, who checks on her every day."
+        }
+      ],
+      "answer": "B",
+      "explain": "Lucía 说 “I have my teammates. We help one another stay motivated”，所以 Ajay 才想到要找跑步伙伴。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l3-q1",
+      "kind": "single",
+      "stem": "Who cooked the food they are eating?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kayla herself."
+        },
+        {
+          "key": "B",
+          "text": "A professional chef at the restaurant."
+        },
+        {
+          "key": "C",
+          "text": "Kayla’s grandmother."
+        },
+        {
+          "key": "D",
+          "text": "Ajay’s host family."
+        }
+      ],
+      "answer": "C",
+      "explain": "Kayla 说 “My grandmother cooks all of the food, and it’s the best Ethiopian food in the city”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l3-q2",
+      "kind": "single",
+      "stem": "Why does Kayla say she is “biased”?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She has not tried other Ethiopian restaurants."
+        },
+        {
+          "key": "B",
+          "text": "The food is cooked by her grandmother, so she may not be objective."
+        },
+        {
+          "key": "C",
+          "text": "She works at the restaurant as a waitress."
+        },
+        {
+          "key": "D",
+          "text": "She grew up outside the city."
+        }
+      ],
+      "answer": "B",
+      "explain": "“biased” 指有偏见；Kayla 自己也承认因为是她祖母做的菜，评价未必客观。这是一道词义推断题。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l3-q3",
+      "kind": "single",
+      "stem": "What do they plan to do next week?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cook Ethiopian food at Kayla’s home."
+        },
+        {
+          "key": "B",
+          "text": "Try a restaurant serving food from one of their home countries."
+        },
+        {
+          "key": "C",
+          "text": "Visit another museum together."
+        },
+        {
+          "key": "D",
+          "text": "Invite Kayla to the dining hall."
+        }
+      ],
+      "answer": "B",
+      "explain": "Ajay 提议 “next week we try a different restaurant? One that serves food from one of our home countries”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l4-q1",
+      "kind": "single",
+      "stem": "What is the straw Akinyi is holding?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A reusable drinking straw made of metal."
+        },
+        {
+          "key": "B",
+          "text": "A portable water purifier."
+        },
+        {
+          "key": "C",
+          "text": "A device that measures water temperature."
+        },
+        {
+          "key": "D",
+          "text": "A sample product from a chemistry class."
+        }
+      ],
+      "answer": "B",
+      "explain": "Akinyi 说 “this straw is a portable water purifier”，它解决的是缺水地区的饮水安全问题。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l4-q2",
+      "kind": "single",
+      "stem": "How does a lack of clean water affect education?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Students may get sick and miss school."
+        },
+        {
+          "key": "B",
+          "text": "Schools cannot afford to build labs."
+        },
+        {
+          "key": "C",
+          "text": "Teachers refuse to work in those areas."
+        },
+        {
+          "key": "D",
+          "text": "Students have to walk further to buy books."
+        }
+      ],
+      "answer": "A",
+      "explain": "Akinyi 说 “students might get sick from drinking unsafe water and miss school”，这是教育与净水之间的直接联系。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l4-q3",
+      "kind": "single",
+      "stem": "What is inside the filter straw?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Salt and paper filters."
+        },
+        {
+          "key": "B",
+          "text": "Iodine, charcoal and filters."
+        },
+        {
+          "key": "C",
+          "text": "Sand, stones and cotton."
+        },
+        {
+          "key": "D",
+          "text": "Silver particles only."
+        }
+      ],
+      "answer": "B",
+      "explain": "Akinyi 说 “The straws have iodine, charcoal and filters”，它们共同减少有害颗粒并去除细菌，可用一年。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l5-q1",
+      "kind": "single",
+      "stem": "Why did Lee bring Jana to the parking lot?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To help him move some equipment."
+        },
+        {
+          "key": "B",
+          "text": "To show her an electric car."
+        },
+        {
+          "key": "C",
+          "text": "To meet a professor from his department."
+        },
+        {
+          "key": "D",
+          "text": "To buy a raffle ticket before class."
+        }
+      ],
+      "answer": "B",
+      "explain": "Lee 让她闭眼再睁开“Check it out”，展示的是 “The best electric car on the market”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l5-q2",
+      "kind": "single",
+      "stem": "Why is the car parked there?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It belongs to a student who won it last year."
+        },
+        {
+          "key": "B",
+          "text": "The department is holding an event and the car is a raffle prize."
+        },
+        {
+          "key": "C",
+          "text": "It is being tested by the environmental science department."
+        },
+        {
+          "key": "D",
+          "text": "It is for sale at a discount."
+        }
+      ],
+      "answer": "B",
+      "explain": "Lee 说全系在办活动提高人们对节能的兴趣，并说 “an alum donated the car as a raffle prize”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l5-q3",
+      "kind": "single",
+      "stem": "What does Jana decide to do at the end?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Buy a raffle ticket at the event."
+        },
+        {
+          "key": "B",
+          "text": "Ask her parents for money to buy the car."
+        },
+        {
+          "key": "C",
+          "text": "Join the environmental science department."
+        },
+        {
+          "key": "D",
+          "text": "Write an article about the event."
+        }
+      ],
+      "answer": "A",
+      "explain": "Jana 说 “I’m definitely going to come and buy a raffle ticket”，说明她被这个活动打动了。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l6-q1",
+      "kind": "single",
+      "stem": "Where does Jana want to go first?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The Burton Conference Hall."
+        },
+        {
+          "key": "B",
+          "text": "The Campus Center."
+        },
+        {
+          "key": "C",
+          "text": "The library."
+        },
+        {
+          "key": "D",
+          "text": "The student center."
+        }
+      ],
+      "answer": "B",
+      "explain": "Jana 开口就问 “Do you know how to get to the Campus Center”，会议厅是她接着问的第二个地点。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l6-q2",
+      "kind": "single",
+      "stem": "What does Lucía say about the Burton Conference Hall?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is closed for renovation."
+        },
+        {
+          "key": "B",
+          "text": "She is not exactly sure where it is."
+        },
+        {
+          "key": "C",
+          "text": "It is in a separate building across campus."
+        },
+        {
+          "key": "D",
+          "text": "It is on the left of the big brick building."
+        }
+      ],
+      "answer": "B",
+      "explain": "Lucía 说 “I’m not exactly sure”，但补充她和室友正要去那里，可以一起走。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l6-q3",
+      "kind": "single",
+      "stem": "What do we learn about Lucía and Akinyi?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They are exchange students for the fall semester."
+        },
+        {
+          "key": "B",
+          "text": "They are tour guides for new students."
+        },
+        {
+          "key": "C",
+          "text": "They work at the Burton Conference Hall."
+        },
+        {
+          "key": "D",
+          "text": "They are Jana’s roommates."
+        }
+      ],
+      "answer": "A",
+      "explain": "Lucía 自我介绍时说 “We’re exchange students for the fall semester”，Jana 也说自己同样是交换生。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l7-q1",
+      "kind": "single",
+      "stem": "What is Lee’s favourite place on campus?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The ice-skating rink."
+        },
+        {
+          "key": "B",
+          "text": "The fireplace in the student center."
+        },
+        {
+          "key": "C",
+          "text": "The hill behind the student center."
+        },
+        {
+          "key": "D",
+          "text": "The coffee shop near his dorm."
+        }
+      ],
+      "answer": "B",
+      "explain": "Lee 说 “My favorite place now may be the fireplace in the student center”，Peter 还打趣那是他午睡的地方。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l7-q2",
+      "kind": "single",
+      "stem": "What does Ajay suggest they do?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Stay inside and study together."
+        },
+        {
+          "key": "B",
+          "text": "Go ice skating or snowboarding."
+        },
+        {
+          "key": "C",
+          "text": "Build a snowman behind the student center."
+        },
+        {
+          "key": "D",
+          "text": "Take a trip to a warmer city."
+        }
+      ],
+      "answer": "B",
+      "explain": "Ajay 说 “let’s all go ice skating or snowboarding”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l7-q3",
+      "kind": "single",
+      "stem": "What does Peter point out as an easy option?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sledding on a hill behind the student center."
+        },
+        {
+          "key": "B",
+          "text": "Renting skates at the gym."
+        },
+        {
+          "key": "C",
+          "text": "Watching winter sports on television."
+        },
+        {
+          "key": "D",
+          "text": "Borrowing a snowboard from the department."
+        }
+      ],
+      "answer": "A",
+      "explain": "Peter 说 “It would be easy to go sledding. There’s a great hill behind the student center”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l8-q1",
+      "kind": "single",
+      "stem": "What is Lucía looking forward to?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Finishing her finals and flying home."
+        },
+        {
+          "key": "B",
+          "text": "Spending the break with Alan’s family."
+        },
+        {
+          "key": "C",
+          "text": "Cooking a holiday meal for her friends."
+        },
+        {
+          "key": "D",
+          "text": "Attending a New Year’s party on campus."
+        }
+      ],
+      "answer": "A",
+      "explain": "Lucía 说 “I can’t wait for finals to be over! In another week, I’ll be flying back home”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l8-q2",
+      "kind": "single",
+      "stem": "Why does Alan’s family celebrate both Hanukkah and Christmas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They live in a neighbourhood with two communities."
+        },
+        {
+          "key": "B",
+          "text": "His father is Jewish and his mother is Christian."
+        },
+        {
+          "key": "C",
+          "text": "They are studying different religions at school."
+        },
+        {
+          "key": "D",
+          "text": "They have relatives in two countries."
+        }
+      ],
+      "answer": "B",
+      "explain": "Ajay 说 “Alan’s dad is Jewish, and his mom is Christian, so they celebrate both”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l8-q3",
+      "kind": "single",
+      "stem": "What is the third holiday Ajay will spend with Alan’s family?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thanksgiving."
+        },
+        {
+          "key": "B",
+          "text": "New Year’s Day."
+        },
+        {
+          "key": "C",
+          "text": "Easter."
+        },
+        {
+          "key": "D",
+          "text": "The Fourth of July."
+        }
+      ],
+      "answer": "B",
+      "explain": "Lucía 追问第三个节日，Ajay 答 “New Year’s Day”，届时全家团聚，Alan 的妈妈还会下厨。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    }
+  ],
+  "meta": {
+    "author": "LexiVerse X",
+    "license": "对话与录音为美国政府作品（公有领域）；题目原创",
+    "version": "1.0",
+    "createdAt": "2026-11-13T00:00:00.000Z",
+    "provenance": "对话与录音：美国国务院 ShareAmerica「Everyday Conversations」系列（公有领域，原页面许可教育及商业用途再版，署名 share.america.gov）。题目、选项与解析：本项目原创。"
+  }
+}

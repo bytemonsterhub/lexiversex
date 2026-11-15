@@ -1,0 +1,403 @@
+{
+  "id": "elite-paper-3",
+  "title": "精练苍穹 · 卷三 · 揽星",
+  "subtitle": "双观点议论文 / 电台访谈 / 学术语篇填空 / 抽象长文阅读 / 文言意译 / 高阶语法，冲刺档",
+  "level": "C1",
+  "topic": "综合成套卷",
+  "skills": ["writing", "listening", "vocab", "reading", "translation", "grammar"],
+  "station": "elite",
+  "series": "精练苍穹",
+  "estimatedMinutes": 55,
+  "passages": [
+    {
+      "id": "e3-p1",
+      "kind": "article",
+      "title": "Part I · Writing（30 minutes）",
+      "blocks": [
+        {
+          "text": "Directions: Some people argue that AI writing tools will make the ability to write well less important; others say it will make it more important. Write an essay of 180–200 words that discusses both views and gives your own opinion."
+        }
+      ],
+      "questionIds": ["e3w1"]
+    },
+    {
+      "id": "e3-p2",
+      "kind": "dialog",
+      "title": "Part II · Listening Comprehension",
+      "blocks": [
+        { "speaker": "Host", "text": "Welcome back. You argue that boredom has been quietly removed from ordinary life. What do you mean by that?" },
+        { "speaker": "Guest", "text": "Think about the last time you waited for a bus without looking at a phone. Most of us can't remember. We have filled every gap. The problem isn't that we're busy — it's that we're never unoccupied." },
+        { "speaker": "Host", "text": "And why does that matter?" },
+        { "speaker": "Guest", "text": "Boredom is unpleasant, so we treat it as something to be eliminated. But in several experiments, people who were made to sit idle for a quarter of an hour before a creative task produced noticeably more original ideas than those allowed to browse. The idle group said they had hated the experience. They also did better." },
+        { "speaker": "Host", "text": "So should we schedule boredom into the day?" },
+        { "speaker": "Guest", "text": "Not exactly. Scheduling it turns it into one more task to complete, and then it stops working. My advice is much smaller: leave one gap a day unfilled. Walk somewhere without headphones. The first week feels like a waste of time." },
+        { "speaker": "Host", "text": "Critics say this is a luxury for people who can afford to do nothing." },
+        { "speaker": "Guest", "text": "That criticism is fair in one sense — a delivery rider genuinely cannot choose to sit idle. But notice which group most completely fills its few free minutes with a screen. It is rarely the one with the most time." }
+      ],
+      "translation": [
+        "欢迎回来。您认为「无聊」已经从日常生活中被悄悄移除了。这话怎么讲？",
+        "想想上一次等公交时没看手机是什么时候。我们大多数人想不起来。我们把每个空隙都填满了。问题不在于我们很忙，而在于我们从来没有「闲着」过。",
+        "这为什么重要？",
+        "无聊令人不适，所以我们把它当成需要消除的东西。但在若干实验中，先被迫静坐一刻钟再去做创造性任务的人，产出的原创想法明显多于被允许随意浏览的人。静坐组说自己很讨厌那段体验。可他们的表现也更好。",
+        "那我们应该把「无聊」排进日程吗？",
+        "不完全是。把它排进日程，它就变成又一件要完成的任务，也就不再起作用了。我的建议小得多：每天留一个空隙不填。出门走一段不戴耳机。第一周会觉得是在浪费时间。",
+        "批评者说，这是有空闲的人才享受得起的奢侈。",
+        "这个批评在某种意义上是对的——外卖骑手确实没法选择闲着。但不妨看看，究竟是哪一群人把仅有的一点空闲最彻底地用屏幕填满。那往往不是时间最多的那一群。"
+      ],
+      "questionIds": ["e3l1", "e3l2", "e3l3", "e3l4", "e3l5"]
+    },
+    {
+      "id": "e3-p3",
+      "kind": "cloze",
+      "title": "Part III · 选词填空（从词库中为 5 个空选出最恰当的词）",
+      "blocks": [
+        {
+          "text": "词库：A) abandon　B) accounts　C) cumulative　D) fragile　E) gradually　F) incentive　G) overstated　H) partly　I) reproduce　J) systematically"
+        },
+        {
+          "text": "A decade ago, a group of psychologists tried to (1) ______ the findings of one hundred well-known studies. Fewer than half of the results survived. The failure was not evidence of fraud; it was evidence of a system whose (2) ______ rewarded novelty. Journals published surprising results and ignored careful failures to repeat them, so the published record became a biased sample — a bias that was (3) ______ , because every later study built on it. Reformers have since pushed for pre-registration, so that negative results are recorded (4) ______ instead of disappearing into a drawer, and change has come (5) ______ : several fields now treat the practice as normal. The deeper lesson, however, is not about psychology. Any field that measures success by the number of striking findings it produces, rather than by the steady growth of knowledge, will drift in the same direction."
+        }
+      ],
+      "translation": [
+        "十年前，一群心理学家试图复现一百项知名研究的结果。最终存活下来的不到一半。这一失败并非造假之证，而是一个以「新颖」为奖赏的体制之证。期刊发表出人意料的结果，却忽视那些认真重复却没能成功的尝试，于是已发表的记录变成了一个有偏的样本——而这种偏差是累积性的，因为后来每一项研究都建立在它之上。此后改革者推动预注册，使阴性结果被系统地记录下来，而不是消失进抽屉；变化是逐渐到来的：若干领域如今已把这一做法视为常规。然而更深的教训并不只关乎心理学。任何以「产出了多少惊人发现」而非以「知识是否稳步增长」来衡量成功的领域，都会朝同一个方向漂移。"
+      ],
+      "questionIds": ["e3c1", "e3c2", "e3c3", "e3c4", "e3c5"]
+    },
+    {
+      "id": "e3-p4",
+      "kind": "article",
+      "title": "Part IV · Reading Comprehension（Passage One）",
+      "blocks": [
+        {
+          "text": "There is a word that appears in almost every product review written today, and it is meant as the highest praise: seamless. An app should be seamless. A checkout should be seamless. A museum ticket, a hotel booking, a tax return — all should involve as little friction as possible. Friction, in this vocabulary, is not a design constraint to be managed but a defect to be removed."
+        },
+        {
+          "text": "It is worth asking what friction actually does. In physical systems, friction is what allows you to walk; remove it entirely and you fall over. Something similar happens with interfaces. The effort of typing a password is also the moment at which you notice that you are about to do something. The wait at a checkout is the moment at which you can still change your mind. Strip these out and you do not get a faster version of the same act; you get a different act, performed more often and with less thought."
+        },
+        {
+          "text": "This is not nostalgia for inconvenience. Some friction is pure waste — a form that asks for information the company already holds, a page that reloads for no reason. Designers are right to hunt that down. But the industry has conflated two very different things: friction that serves nobody, and friction that serves the user by slowing them down. The first should go. The second is often the only thing standing between a person and a decision they would not have made deliberately."
+        },
+        {
+          "text": "The regulation now creeping into consumer law makes the same distinction badly. A confirmation screen before a purchase is treated as a burden on business, when it is better understood as a speed limit. Nobody argues that speed limits are friction added to driving for its own sake. They exist because the person at the wheel is not the only one affected by how fast the car goes — and because the driver, at speed, is a poor judge of what is safe. Interfaces deserve the same reasoning."
+        }
+      ],
+      "translation": [
+        "如今几乎每一篇产品评测里都会出现一个词，而且是用作最高级的赞美：无缝。应用要无缝，结账要无缝，博物馆门票、酒店预订、报税表——一切都应尽量少摩擦。在这套语汇里，摩擦不是需要管理的设计约束，而是需要清除的缺陷。",
+        "摩擦究竟起了什么作用，值得一问。在物理系统中，摩擦正是让你能走路的东西；彻底去掉它，你就会摔倒。界面也有类似的情形。输入密码的那点麻烦，同时也是你意识到自己「即将要做一件事」的时刻。结账时的那段等待，正是你还能改变主意的时刻。把这些去掉，你得到的并不是同一行为的更快版本，而是另一种行为——发生得更频繁，想得更少。",
+        "这并不是对不便的怀旧。有些摩擦纯属浪费——比如一张表格要你填公司早已掌握的信息，一个毫无理由就重新加载的页面。设计师把它们揪出来是对的。但整个行业把两件截然不同的事混为一谈了：不为任何人服务的摩擦，和通过让你慢下来而服务于你的摩擦。前者应当去掉。后者常常是人与其「不会深思熟虑就做出的决定」之间唯一的那道屏障。",
+        "如今渐渐渗入消费者法的监管，恰恰把这一区分做得很糟。购买前的确认页面被当成企业的负担，而它更应被理解为一种限速。没有人会说限速是「为了限速而给驾驶添加的摩擦」。限速之所以存在，是因为路上的人并不只有驾驶者，而车速影响着所有人；也因为司机在高速行驶时，判断何为安全的能力很差。界面值得同样的推理。"
+      ],
+      "questionIds": ["e3r1", "e3r2", "e3r3", "e3r4"]
+    },
+    {
+      "id": "e3-p5",
+      "kind": "article",
+      "title": "Part V · Translation（30 minutes）",
+      "blocks": [
+        { "text": "Directions: Translate the following paragraph into English. 把译文直接写在下面的答题框里。" },
+        {
+          "text": "把一部宋版书变成可以检索的数据，远不只是扫描。纸页上的虫蛀、水渍与后人批注，都要先被分辨、记录，再决定哪些进入文本、哪些保留为图像。参与这项工作的年轻人常常一天只能校完三页。有人说这样的速度太慢，可主持项目的学者认为，慢下来的部分恰恰是最有价值的部分：一旦把不确定的地方草率抹平，读者就再也看不到古书原本的样子。"
+        }
+      ],
+      "questionIds": ["e3t1"]
+    },
+    {
+      "id": "e3-p6",
+      "kind": "article",
+      "title": "Part VI · Grammar and Expression",
+      "blocks": [
+        {
+          "text": "下面四题互相独立，分别考过去虚拟的倒装、独立主格结构、平行结构、以及完成式分词作状语。"
+        }
+      ],
+      "questionIds": ["e3g1", "e3g2", "e3g3", "e3g4"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "e3w1",
+      "kind": "short",
+      "stem": "Write the essay in 180–200 words.",
+      "answer": "The arrival of machine writing tools has produced two opposite predictions, and both are worth taking seriously.\n\nThe first is that writing well will stop mattering. If a machine can produce a competent report in seconds, why spend years learning to produce one yourself? On this view the skill becomes like handwriting: still taught, rarely needed.\n\nThe second is that writing will matter more. A tool that can generate any text also generates a great deal of bad text, and the value of judging between versions rises sharply. Someone has to decide which paragraph is accurate, which argument is dishonest, and which sentence should be cut. That judgement cannot itself be delegated to the tool being judged.\n\nI find the second view more convincing, with one qualification. What becomes valuable is not the ability to produce fluent prose but the ability to recognise it — to read a page and see where it is vague, where it flatters, and where it has quietly changed the subject. That is harder to teach than grammar, and much harder to fake. The tool will not make writing unimportant. It will make careful reading the rarer half of the same skill.",
+      "explain": "评分要点（按 15 分制自评）：① 双观点题的关键是「两边都讲清楚再表态」——本文先立两个预测，再给出自己的立场，结构完整；② 立场要有条件限定（with one qualification），这是 C1 档与 B2 档的明显分界；③ 论证落点要具体（accurate / dishonest / should be cut 三个判断动作），避免空喊重要；④ 结尾用一句收束把两个概念（writing 与 reading）重新挂钩，是加分写法；⑤ 语言注意 On this view… / the value of judging between versions rises 这类学术化表达。字数偏离 180–200 超过十词扣 2 分。",
+      "difficulty": 5,
+      "skill": "writing",
+      "tags": ["议论文", "双观点", "条件限定"]
+    },
+    {
+      "id": "e3l1",
+      "kind": "single",
+      "stem": "What is the guest's central claim?",
+      "options": [
+        { "key": "A", "text": "People today are busier than in the past" },
+        { "key": "B", "text": "Modern life has removed the experience of being unoccupied" },
+        { "key": "C", "text": "Boredom is a symptom of poor mental health" },
+        { "key": "D", "text": "Screens make people more creative" }
+      ],
+      "answer": "B",
+      "explain": "嘉宾特意区分了两件事：The problem isn't that we're busy — it's that we're never unoccupied。所以 A（更忙）恰恰是她要否定的说法，正确答案是「从未闲着」。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": ["主旨", "否定式辨析"]
+    },
+    {
+      "id": "e3l2",
+      "kind": "single",
+      "stem": "What did the experiments find?",
+      "options": [
+        { "key": "A", "text": "Browsing made people more productive" },
+        { "key": "B", "text": "The idle group enjoyed the experience and therefore did better" },
+        { "key": "C", "text": "The idle group disliked the experience but produced more original ideas" },
+        { "key": "D", "text": "Neither group produced original ideas" }
+      ],
+      "answer": "C",
+      "explain": "The idle group said they had hated the experience. They also did better.——两组信息并列，且「讨厌」与「表现更好」方向相反，这正是本题的考点。B 把因果关系说反了。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": ["细节", "对比信息"]
+    },
+    {
+      "id": "e3l3",
+      "kind": "single",
+      "stem": "Why does the guest reject the idea of scheduling boredom?",
+      "options": [
+        { "key": "A", "text": "It would turn boredom into just another task" },
+        { "key": "B", "text": "There is not enough time in a day" },
+        { "key": "C", "text": "It is medically unsafe" },
+        { "key": "D", "text": "Only children benefit from it" }
+      ],
+      "answer": "A",
+      "explain": "Scheduling it turns it into one more task to complete, and then it stops working.——一旦排进日程，无聊就变成待办事项，机制随之失效。",
+      "difficulty": 2,
+      "skill": "listening",
+      "tags": ["因果", "细节"]
+    },
+    {
+      "id": "e3l4",
+      "kind": "single",
+      "stem": "How does the guest answer the criticism that her advice is a luxury?",
+      "options": [
+        { "key": "A", "text": "She denies that anyone is short of time" },
+        { "key": "B", "text": "She says the criticism is entirely wrong" },
+        { "key": "C", "text": "She agrees and withdraws the advice" },
+        { "key": "D", "text": "She accepts part of it, then points out who fills every spare minute" }
+      ],
+      "answer": "D",
+      "explain": "她说 That criticism is fair in one sense（部分接受），紧接着用 But notice which group most completely fills its few free minutes 转折。这种「先让一步再反驳」是访谈类听力常见的立场表达。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": ["态度", "让步转折"]
+    },
+    {
+      "id": "e3l5",
+      "kind": "single",
+      "stem": "What does the guest imply in her final remark?",
+      "options": [
+        { "key": "A", "text": "People with little free time have more of it than they think" },
+        { "key": "B", "text": "The habit of filling every gap is not confined to the busiest people" },
+        { "key": "C", "text": "Delivery riders should be studied separately" },
+        { "key": "D", "text": "Screens are the only cause of the problem" }
+      ],
+      "answer": "B",
+      "explain": "她说「最彻底地用屏幕填满仅有空闲的那群人，往往不是时间最多的那一群」——言下之意，填满空隙是一种普遍习惯，而不是忙碌者的专利，所以「这是奢侈」的批评并不成立。A 属于过度推断，D 的 only 也是绝对化错误。",
+      "difficulty": 4,
+      "skill": "listening",
+      "tags": ["推断", "隐含意义"]
+    },
+    {
+      "id": "e3c1",
+      "kind": "blank",
+      "stem": "空 1：…tried to ______ the findings of one hundred well-known studies.",
+      "answer": "reproduce",
+      "explain": "后文 Fewer than half of the results survived（不到一半的结果存活）提示这是「重复实验以检验能否重现」，reproduce 准确。abandon（放弃）与语境相反。",
+      "difficulty": 3,
+      "skill": "vocab",
+      "tags": ["选词填空", "动词", "语境推断"]
+    },
+    {
+      "id": "e3c2",
+      "kind": "blank",
+      "stem": "空 2：…it was evidence of a system whose ______ rewarded novelty.",
+      "answer": "incentive",
+      "explain": "whose 后需要名词，且要表达「机制中的激励」这一意思，incentive 合适。accounts（账目／叙述）与「奖励新颖」无逻辑关系。",
+      "difficulty": 3,
+      "skill": "vocab",
+      "tags": ["选词填空", "名词"]
+    },
+    {
+      "id": "e3c3",
+      "kind": "blank",
+      "stem": "空 3：…a bias that was ______ , because every later study built on it.",
+      "answer": "cumulative",
+      "explain": "because 从句给的理由是「后来每项研究都建立在它之上」，说明偏差会层层叠加，cumulative（累积的）正对。fragile（脆弱的）与「不断叠加」的语义相反。",
+      "difficulty": 4,
+      "skill": "vocab",
+      "tags": ["选词填空", "形容词", "因果线索"]
+    },
+    {
+      "id": "e3c4",
+      "kind": "blank",
+      "stem": "空 4：…so that negative results are recorded ______ instead of disappearing into a drawer.",
+      "answer": "systematically",
+      "explain": "与 instead of disappearing into a drawer（而不是消失进抽屉）形成对照，强调「被系统地、有制度地记录」，systematically 合适。gradually 说的是时间过程，对不上这一对照。",
+      "difficulty": 4,
+      "skill": "vocab",
+      "tags": ["选词填空", "副词", "对照关系"]
+    },
+    {
+      "id": "e3c5",
+      "kind": "blank",
+      "stem": "空 5：…and change has come ______ : several fields now treat the practice as normal.",
+      "answer": "gradually",
+      "explain": "冒号后的解释是「若干领域如今已视之为常规」，描述的是一个逐步普及的过程，gradually 对应。partly 表「部分地」，若用它，后面需要接 but 引出未完成的部分，与冒号解释的结构不符。",
+      "difficulty": 4,
+      "skill": "vocab",
+      "tags": ["选词填空", "副词", "标点线索"]
+    },
+    {
+      "id": "e3r1",
+      "kind": "single",
+      "stem": "What does the author suggest about the word \"seamless\"?",
+      "options": [
+        { "key": "A", "text": "It is used far too rarely in reviews" },
+        { "key": "B", "text": "It has become automatic praise that is no longer examined" },
+        { "key": "C", "text": "It describes museums better than apps" },
+        { "key": "D", "text": "It is a precise technical term" }
+      ],
+      "answer": "B",
+      "explain": "第一段刻意把 seamless 与一长串毫不相干的对象（应用、结账、门票、报税）并列，然后指出 friction 在这个词里被当成 defect to be removed——说明这个词已成了不经检验的套话。C 把举例误解成了比较。",
+      "difficulty": 3,
+      "skill": "reading",
+      "tags": ["语气", "推断"]
+    },
+    {
+      "id": "e3r2",
+      "kind": "single",
+      "stem": "Why does the author mention friction in physical systems?",
+      "options": [
+        { "key": "A", "text": "To show that walking is difficult" },
+        { "key": "B", "text": "To argue that friction enables movement rather than merely obstructing it" },
+        { "key": "C", "text": "To compare cars with apps" },
+        { "key": "D", "text": "To criticise the science of physics" }
+      ],
+      "answer": "B",
+      "explain": "friction is what allows you to walk; remove it entirely and you fall over——摩擦是行走的条件，不只是阻碍。作者借这个类比推出：删掉界面的「等待与确认」，得到的不是同一行为更快，而是另一种行为。",
+      "difficulty": 3,
+      "skill": "reading",
+      "tags": ["类比论证", "论点"]
+    },
+    {
+      "id": "e3r3",
+      "kind": "single",
+      "stem": "What distinction does the author say the industry has failed to make?",
+      "options": [
+        { "key": "A", "text": "Between waste and cost" },
+        { "key": "B", "text": "Between friction that serves nobody and friction that protects the user" },
+        { "key": "C", "text": "Between designers and users" },
+        { "key": "D", "text": "Between speed and efficiency" }
+      ],
+      "answer": "B",
+      "explain": "第三段明确写出 conflated two very different things: friction that serves nobody, and friction that serves the user by slowing them down。前半句还说「这不是对不便的怀旧」，说明作者并不主张保留全部摩擦。",
+      "difficulty": 2,
+      "skill": "reading",
+      "tags": ["核心区分", "细节"]
+    },
+    {
+      "id": "e3r4",
+      "kind": "single",
+      "stem": "What is the author's attitude towards the new consumer regulation?",
+      "options": [
+        { "key": "A", "text": "Wholehearted enthusiasm" },
+        { "key": "B", "text": "Outright opposition" },
+        { "key": "C", "text": "Approval of its aim but criticism of how it is justified" },
+        { "key": "D", "text": "Indifference, since it changes little" }
+      ],
+      "answer": "C",
+      "explain": "关键句是 The regulation now creeping into consumer law makes the same distinction badly——「区分做得糟」指的是论证方式（被当成 burden on business），而不是目的本身不好；作者随后用「限速」类比为它提供了更好的理由，说明他其实支持确认页面。",
+      "difficulty": 4,
+      "skill": "reading",
+      "tags": ["作者态度", "评价性语言"]
+    },
+    {
+      "id": "e3t1",
+      "kind": "short",
+      "stem": "把上面这段中文译成英文。",
+      "answer": "Turning a Song-dynasty edition into searchable data involves far more than scanning. Worm holes, water stains and later annotations on the pages must first be identified and recorded, and only then can it be decided which of them enter the text and which are kept as images. The young researchers involved often proofread no more than three pages a day. Some say the pace is too slow, but the scholar leading the project believes that the slow part is precisely the most valuable part: once uncertain readings are hastily smoothed over, readers can no longer see what the old book actually looked like.",
+      "explain": "对照要点：①「宋版书」译作 a Song-dynasty edition，不要直译成 Song book；②「分辨、记录」用 identify and record，两动作并列；③「哪些进入文本、哪些保留为图像」宜用 which of them enter the text and which are kept as images 的平行结构；④「一天只能校完三页」用 proofread no more than three pages a day；⑤「草率抹平」是意译难点，smooth over / paper over 均可，忌直译 flatten；⑥「古书原本的样子」用 what the old book actually looked like，比 the original appearance 更自然。",
+      "difficulty": 5,
+      "skill": "translation",
+      "tags": ["段落翻译", "意译", "文化专名"]
+    },
+    {
+      "id": "e3g1",
+      "kind": "single",
+      "stem": "______ for the traffic, we would have arrived on time.",
+      "options": [
+        { "key": "A", "text": "If it is not" },
+        { "key": "B", "text": "Had it not been" },
+        { "key": "C", "text": "Were it not" },
+        { "key": "D", "text": "Should it not be" }
+      ],
+      "answer": "B",
+      "explain": "主句 would have arrived 指向过去，所以 if 从句要用过去完成时；省略 if 后把 had 提前，得到 Had it not been for…。C 的 Were it not for 是对现在的虚拟，与「当时被堵」不符。",
+      "difficulty": 4,
+      "skill": "grammar",
+      "tags": ["虚拟语气", "省略 if 的倒装"]
+    },
+    {
+      "id": "e3g2",
+      "kind": "single",
+      "stem": "The weather ______ fine, we decided to hold the ceremony outdoors.",
+      "options": [
+        { "key": "A", "text": "being" },
+        { "key": "B", "text": "was" },
+        { "key": "C", "text": "is" },
+        { "key": "D", "text": "been" }
+      ],
+      "answer": "A",
+      "explain": "前后两部分没有连词连接，说明前一部分不是句子而是独立主格结构：名词 the weather + 现在分词 being + 形容词 fine。B、C 会造出两个完整句子而无连词，属于逗号粘连（comma splice）。",
+      "difficulty": 4,
+      "skill": "grammar",
+      "tags": ["独立主格", "逗号粘连"]
+    },
+    {
+      "id": "e3g3",
+      "kind": "single",
+      "stem": "The report recommends improving public transport, ______ cycling lanes, and reducing fares.",
+      "options": [
+        { "key": "A", "text": "to build" },
+        { "key": "B", "text": "building" },
+        { "key": "C", "text": "build" },
+        { "key": "D", "text": "built" }
+      ],
+      "answer": "B",
+      "explain": "recommend 后接动名词，且此处是三个并列成分 improving…, building…, and reducing…，必须保持形式平行。A 的不定式会破坏平行结构。",
+      "difficulty": 3,
+      "skill": "grammar",
+      "tags": ["平行结构", "动名词"]
+    },
+    {
+      "id": "e3g4",
+      "kind": "single",
+      "stem": "______ the manuscript three times, she finally sent it to the editor.",
+      "options": [
+        { "key": "A", "text": "Reading" },
+        { "key": "B", "text": "Having read" },
+        { "key": "C", "text": "To read" },
+        { "key": "D", "text": "Read" }
+      ],
+      "answer": "B",
+      "explain": "读三遍发生在寄出之前，两个动作有明确先后，用完成式分词 Having read 表示「先于主句动作完成」。A 的现在分词只表示同时或紧接，无法体现先后。",
+      "difficulty": 3,
+      "skill": "grammar",
+      "tags": ["非谓语", "完成式分词"]
+    }
+  ],
+  "meta": {
+    "author": "LexiVerse X",
+    "license": "原创内容，随本程序授权使用",
+    "version": "1.0",
+    "createdAt": "2026-11-20T00:00:00.000Z",
+    "provenance": "语料、题目与解析均由程序作者原创撰写，未改编自任何已出版试题。阅读文章关于「无缝设计」的论述为原创观点，未引用他人成段文字。"
+  }
+}

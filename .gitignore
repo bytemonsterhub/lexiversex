@@ -1,0 +1,16 @@
+node_modules/
+out/
+dist/
+release/
+*.log
+.DS_Store
+
+# 运行时数据（答题记录、铺开的题库、用户自备录音）
+data/
+shots/
+
+# 语料抓取的中间产物（原始 mp3 160MB，可由 tools/fetch-corpus.mjs 重建）
+_probe/
+
+# 打包时被 afterPack 移出的多余语言包（40MB，下次打包会重建）
+build/.locales-parked/

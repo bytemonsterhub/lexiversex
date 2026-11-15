@@ -1,0 +1,189 @@
+{
+  "id": "reading-b1-coffee",
+  "title": "一杯咖啡的三次浪潮",
+  "subtitle": "读懂一篇关于咖啡产业变迁的说明文，练习主旨、细节与推断",
+  "level": "B1",
+  "topic": "生活方式",
+  "skills": [
+    "reading",
+    "vocab"
+  ],
+  "station": "cet6",
+  "estimatedMinutes": 12,
+  "passages": [
+    {
+      "id": "p1",
+      "kind": "article",
+      "title": "The Three Waves of Coffee",
+      "blocks": [
+        {
+          "text": "For most of its history, coffee was simply a drink that helped people wake up. It was cheap, hot, and often burnt. Nobody asked where the beans came from, and nobody expected the cup to taste of anything in particular. That began to change in the second half of the twentieth century, and the change came in three broad movements that people in the industry now call waves."
+        },
+        {
+          "text": "The first wave arrived with instant coffee and tins sold in supermarkets. Its goal was convenience. A cup could be made in seconds, and the taste was secondary. The second wave, which started in the 1990s, brought coffee shops to every high street. Chains trained baristas, introduced milk-based drinks with Italian names, and taught customers to order something other than black coffee. Coffee became a place to sit rather than a powder to dissolve."
+        },
+        {
+          "text": "The third wave treats coffee less like a commodity and more like a product with a history. Roasters now talk about a bean's farm, altitude, and processing method the way wine sellers talk about a vineyard. Light roasting is preferred because it keeps the flavours of the origin visible. Menus list tasting notes such as peach, cocoa, or jasmine, and customers are encouraged to drink without milk so that those notes are not hidden."
+        },
+        {
+          "text": "Not everyone is convinced. Critics point out that a bag of third-wave beans can cost four times as much as a supermarket brand, and that the language around it can feel more like marketing than science. Others worry that the focus on rare, expensive coffee may push ordinary drinkers away from a product that was once available to almost everyone. Supporters answer that higher prices can reach farmers, and that paying attention to how something is made is not a bad habit."
+        }
+      ],
+      "translation": [
+        "在咖啡历史的大部分时间里，它只是一种能让人醒过来的饮料。便宜、滚烫，而且常常带着焦味。没人问豆子从哪来，也没人指望这杯咖啡能有什么特别的味道。二十世纪下半叶，这种情况开始改变，而变化以三次大的运动形式出现，业内现在把它们称为“浪潮”。",
+        "第一波浪潮随速溶咖啡和超市里的铁罐而来，目标是方便。几秒钟就能冲好一杯，味道是次要的。第二波浪潮始于二十世纪九十年代，把咖啡馆带到了每条商业街。连锁品牌培训咖啡师，推出带意大利名字的奶咖，教顾客点些别的而不是纯黑咖啡。咖啡从此变成了一个可以坐下来的地方，而不是一包用来冲开的粉末。",
+        "第三波浪潮不再把咖啡当作大宗商品，而是当作一件有来历的产品。烘焙师谈论豆子的农场、海拔和处理方式，就像卖酒的人谈论葡萄园。他们偏爱浅烘，因为这样能保留产地风味。菜单上会列出桃子、可可或茉莉这样的风味描述，并鼓励顾客不加奶饮用，以免盖住这些风味。",
+        "并非所有人都认同。批评者指出，一袋第三波咖啡豆的价格可能是超市品牌四倍，围绕它的那套说法感觉更像营销而非科学。也有人担心，对稀有昂贵咖啡的追捧会把普通饮者推离一个曾经几乎人人可得的产品。支持者则回应，更高的价格可以惠及农民，而关注一样东西是怎么做出来的，并不是坏习惯。"
+      ],
+      "questionIds": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "single",
+      "stem": "What is the passage mainly about?",
+      "options": [
+        {
+          "key": "A",
+          "text": "How coffee drinking spread from Europe to Asia."
+        },
+        {
+          "key": "B",
+          "text": "Three stages in the way coffee has been produced and sold."
+        },
+        {
+          "key": "C",
+          "text": "Why instant coffee is healthier than fresh coffee."
+        },
+        {
+          "key": "D",
+          "text": "The best way to choose a coffee shop."
+        }
+      ],
+      "answer": "B",
+      "explain": "全文按时间顺序介绍三次浪潮：速溶的便利、咖啡馆的体验、以及对产地风味的关注，讲的是咖啡生产与销售方式的三次演变。A 项文中未提及地域扩散；C 项未比较健康；D 项只是细节。",
+      "difficulty": 2,
+      "skill": "reading",
+      "tags": [
+        "主旨"
+      ]
+    },
+    {
+      "id": "q2",
+      "kind": "single",
+      "stem": "According to the passage, what was the main goal of the first wave?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To make coffee taste of its origin."
+        },
+        {
+          "key": "B",
+          "text": "To train professional baristas."
+        },
+        {
+          "key": "C",
+          "text": "To make a cup quickly and easily."
+        },
+        {
+          "key": "D",
+          "text": "To raise the price of coffee beans."
+        }
+      ],
+      "answer": "C",
+      "explain": "第二段直接给出：\"Its goal was convenience. A cup could be made in seconds, and the taste was secondary.\" 即第一波的目标是方便，几秒钟冲好，味道次要。",
+      "difficulty": 1,
+      "skill": "reading",
+      "tags": [
+        "细节"
+      ]
+    },
+    {
+      "id": "q3",
+      "kind": "single",
+      "stem": "The word \"commodity\" in paragraph 3 is closest in meaning to ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "an ordinary product traded in large amounts"
+        },
+        {
+          "key": "B",
+          "text": "a rare luxury item"
+        },
+        {
+          "key": "C",
+          "text": "a scientific instrument"
+        },
+        {
+          "key": "D",
+          "text": "a traditional ceremony"
+        }
+      ],
+      "answer": "A",
+      "explain": "第三段说第三波\"不再把咖啡当作大宗商品（commodity），而是当作一件有来历（with a history）的产品\"。与\"有来历的产品\"相对，commodity 指可大批量交易、不区分来源的普通商品，故选 A。",
+      "difficulty": 3,
+      "skill": "vocab",
+      "tags": [
+        "词义猜测"
+      ]
+    },
+    {
+      "id": "q4",
+      "kind": "single",
+      "stem": "What can be inferred about third-wave coffee from the last paragraph?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It has solved every problem in the coffee industry."
+        },
+        {
+          "key": "B",
+          "text": "Its high price and vocabulary have drawn some criticism."
+        },
+        {
+          "key": "C",
+          "text": "It is now cheaper than supermarket brands."
+        },
+        {
+          "key": "D",
+          "text": "Farmers strongly oppose it."
+        }
+      ],
+      "answer": "B",
+      "explain": "末段列举了批评：价格可达超市品牌四倍（four times as much），围绕它的说法更像营销（more like marketing than science），以及可能把普通饮者推远。B 项概括了这些批评，正确。A 项\"解决了所有问题\"过度；C 项与原文相反；D 项原文说支持者认为高价可使农民受益，未提农民强烈反对。",
+      "difficulty": 4,
+      "skill": "reading",
+      "tags": [
+        "推断"
+      ]
+    },
+    {
+      "id": "q5",
+      "kind": "blank",
+      "stem": "Complete the sentence with ONE word from the passage: Light roasting is preferred because it keeps the ______ of the origin visible.",
+      "answer": "flavours",
+      "explain": "第三段原句：\"Light roasting is preferred because it keeps the flavours of the origin visible.\" 也可写 flavours / flavors（美式拼写），判分时大小写不敏感。",
+      "difficulty": 2,
+      "skill": "vocab",
+      "tags": [
+        "细节",
+        "填空"
+      ]
+    }
+  ],
+  "meta": {
+    "author": "LexiVerse X",
+    "license": "原创内容，随本程序授权使用",
+    "version": "1.0",
+    "createdAt": "2026-11-13T00:00:00.000Z",
+    "provenance": "本篇为程序作者原创写作，未引用任何受版权保护的原文。"
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "id": "postgrad-cloze-1",
+  "title": "考研完形 · 语言的消失",
+  "subtitle": "20 空 · 词义辨析与逻辑衔接",
+  "level": "B2",
+  "topic": "语言与社会",
+  "skills": ["vocab", "reading"],
+  "station": "postgrad",
+  "series": "考研完形",
+  "estimatedMinutes": 20,
+  "passages": [
+    {
+      "id": "p1",
+      "kind": "cloze",
+      "title": "The Cost of Losing a Language",
+      "blocks": [
+        {
+          "text": "The disappearance of a language is rarely noticed by those who do not speak it. A community that gives up its mother tongue in favour of a dominant one usually does so for reasons that look entirely (1) ______ : better schooling, wider employment, easier access to public services. Few of those who make the switch (2) ______ it at the time. What is lost in the exchange is far harder to (3) ______."
+        },
+        {
+          "text": "Every language encodes a particular way of organising experience — how time is divided, which relationships demand respect, what counts as (4) ______. These categories are (5) ______ written down anywhere. When the last speakers die, they die with them. A dictionary may preserve the vocabulary, but it cannot (6) ______ the habits of thought that gave the words their meaning."
+        },
+        {
+          "text": "Linguists estimate that a language disappears roughly every two weeks. It would be a mistake to (7) ______ that this is simply part of a natural cycle. Languages have always come and gone, but the (8) ______ has changed. In the past, a language usually died when its speakers were scattered or conquered, a process that (9) ______ centuries. Today the pressure is largely economic, and it operates through schools, media and migration rather than (10) ______. It is also far harder to (11) ______, because it arrives not as a threat but as an opportunity."
+        },
+        {
+          "text": "Many communities have responded by trying to (12) ______ the decline through immersion schooling, in which children are taught entirely in the endangered language. The evidence is (13) ______ but encouraging: where such programmes are well (14) ______, children become fluent and, more (15) ______, pass the language on to their own children. The results depend heavily on whether parents (16) ______ to use the language at home."
+        },
+        {
+          "text": "Such efforts are neither cheap nor (17) ______. Reversing a decline that has continued for generations requires sustained (18) ______ from governments that rarely plan beyond the next election. It also requires a change of (19) ______ among speakers themselves, who have often been taught to regard their own language as a disadvantage. A world with fewer languages is not merely a world with fewer words; it is a world with (20) ______ ways of understanding itself."
+        }
+      ],
+      "questionIds": [
+        "postgrad-cloze-1-q1", "postgrad-cloze-1-q2", "postgrad-cloze-1-q3", "postgrad-cloze-1-q4", "postgrad-cloze-1-q5",
+        "postgrad-cloze-1-q6", "postgrad-cloze-1-q7", "postgrad-cloze-1-q8", "postgrad-cloze-1-q9", "postgrad-cloze-1-q10",
+        "postgrad-cloze-1-q11", "postgrad-cloze-1-q12", "postgrad-cloze-1-q13", "postgrad-cloze-1-q14", "postgrad-cloze-1-q15",
+        "postgrad-cloze-1-q16", "postgrad-cloze-1-q17", "postgrad-cloze-1-q18", "postgrad-cloze-1-q19", "postgrad-cloze-1-q20"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "postgrad-cloze-1-q1",
+      "kind": "single",
+      "stem": "空 1：reasons that look entirely ______ : better schooling, wider employment…",
+      "options": [
+        { "key": "A", "text": "rational" },
+        { "key": "B", "text": "generous" },
+        { "key": "C", "text": "temporary" },
+        { "key": "D", "text": "familiar" }
+      ],
+      "answer": "A",
+      "explain": "冒号后列举的是「更好的教育、更广的就业」——都是权衡利弊后的合理理由，rational 最贴切。generous 修饰理由不合逻辑，temporary 与「看起来」不搭。",
+      "difficulty": 2,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q2",
+      "kind": "single",
+      "stem": "空 2：Few of those who make the switch ______ it at the time.",
+      "options": [
+        { "key": "A", "text": "regret" },
+        { "key": "B", "text": "notice" },
+        { "key": "C", "text": "explain" },
+        { "key": "D", "text": "escape" }
+      ],
+      "answer": "A",
+      "explain": "前一句说转换语言的理由「看起来很合理」，本句用 Few…regret（很少有人当时就后悔）承接，与后文「失去的东西很难量化」形成转折。",
+      "difficulty": 3,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q3",
+      "kind": "single",
+      "stem": "空 3：What is lost in the exchange is far harder to ______.",
+      "options": [
+        { "key": "A", "text": "quantify" },
+        { "key": "B", "text": "avoid" },
+        { "key": "C", "text": "imagine" },
+        { "key": "D", "text": "repeat" }
+      ],
+      "answer": "A",
+      "explain": "「失去的东西更难被量化」——与前半句「理由看上去合理（可计算）」形成对照。quantify 与「衡量取舍」的语境一致。",
+      "difficulty": 3,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q4",
+      "kind": "single",
+      "stem": "空 4：how time is divided, which relationships demand respect, what counts as ______",
+      "options": [
+        { "key": "A", "text": "evidence" },
+        { "key": "B", "text": "progress" },
+        { "key": "C", "text": "beauty" },
+        { "key": "D", "text": "profit" }
+      ],
+      "answer": "A",
+      "explain": "三个并列项都是「一种语言如何组织经验」的例子：时间划分、人际尊重、什么算作证据。what counts as evidence 是学术语境固定搭配。",
+      "difficulty": 3,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q5",
+      "kind": "single",
+      "stem": "空 5：These categories are ______ written down anywhere.",
+      "options": [
+        { "key": "A", "text": "rarely" },
+        { "key": "B", "text": "deliberately" },
+        { "key": "C", "text": "recently" },
+        { "key": "D", "text": "carefully" }
+      ],
+      "answer": "A",
+      "explain": "后文「最后一位使用者去世时，它们随之消失」说明这些分类几乎不会被记录。rarely + anywhere 是常见搭配，表示「几乎无处可查」。",
+      "difficulty": 3,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q6",
+      "kind": "single",
+      "stem": "空 6：A dictionary may preserve the vocabulary, but it cannot ______ the habits of thought…",
+      "options": [
+        { "key": "A", "text": "reproduce" },
+        { "key": "B", "text": "translate" },
+        { "key": "C", "text": "shorten" },
+        { "key": "D", "text": "borrow" }
+      ],
+      "answer": "A",
+      "explain": "but 表转折：词典能保存词汇，却无法「再现」词汇背后的思维方式。reproduce 对应前文「categories die with them」。",
+      "difficulty": 3,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q7",
+      "kind": "single",
+      "stem": "空 7：It would be a mistake to ______ that this is simply part of a natural cycle.",
+      "options": [
+        { "key": "A", "text": "assume" },
+        { "key": "B", "text": "deny" },
+        { "key": "C", "text": "prove" },
+        { "key": "D", "text": "forget" }
+      ],
+      "answer": "A",
+      "explain": "「认为这只是自然循环的一部分，是个错误」——assume 引出作者要反驳的看法。deny 会反转逻辑（否认它是自然循环才是错误）。",
+      "difficulty": 3,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q8",
+      "kind": "single",
+      "stem": "空 8：Languages have always come and gone, but the ______ has changed.",
+      "options": [
+        { "key": "A", "text": "pace" },
+        { "key": "B", "text": "purpose" },
+        { "key": "C", "text": "method" },
+        { "key": "D", "text": "result" }
+      ],
+      "answer": "A",
+      "explain": "本段核心是对比「过去用几个世纪、现在每两周消失一种」——变化的是速度（pace）。",
+      "difficulty": 3,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q9",
+      "kind": "single",
+      "stem": "空 9：a process that ______ centuries",
+      "options": [
+        { "key": "A", "text": "took" },
+        { "key": "B", "text": "saved" },
+        { "key": "C", "text": "marked" },
+        { "key": "D", "text": "risked" }
+      ],
+      "answer": "A",
+      "explain": "take centuries 表示「历时数个世纪」，与后文「今天压力来自经济、通过学校媒体移民」形成时间尺度上的对照。",
+      "difficulty": 2,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q10",
+      "kind": "single",
+      "stem": "空 10：it operates through schools, media and migration rather than ______",
+      "options": [
+        { "key": "A", "text": "conquest" },
+        { "key": "B", "text": "trade" },
+        { "key": "C", "text": "education" },
+        { "key": "D", "text": "technology" }
+      ],
+      "answer": "A",
+      "explain": "rather than 与上文「过去是speakers were scattered or conquered」呼应：今天不再靠征服，而是靠经济压力。",
+      "difficulty": 3,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q11",
+      "kind": "single",
+      "stem": "空 11：It is also far harder to ______, because it arrives not as a threat but as an opportunity.",
+      "options": [
+        { "key": "A", "text": "resist" },
+        { "key": "B", "text": "describe" },
+        { "key": "C", "text": "predict" },
+        { "key": "D", "text": "welcome" }
+      ],
+      "answer": "A",
+      "explain": "not as a threat but as an opportunity 解释了为什么难以抵抗：诱惑比威胁更难拒绝。resist 与「难以对抗」对应。",
+      "difficulty": 4,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q12",
+      "kind": "single",
+      "stem": "空 12：trying to ______ the decline through immersion schooling",
+      "options": [
+        { "key": "A", "text": "halt" },
+        { "key": "B", "text": "accept" },
+        { "key": "C", "text": "measure" },
+        { "key": "D", "text": "record" }
+      ],
+      "answer": "A",
+      "explain": "社区采取沉浸式教学的目的显然是「阻止」语言衰退。halt the decline 是固定搭配。",
+      "difficulty": 2,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q13",
+      "kind": "single",
+      "stem": "空 13：The evidence is ______ but encouraging",
+      "options": [
+        { "key": "A", "text": "limited" },
+        { "key": "B", "text": "absent" },
+        { "key": "C", "text": "conclusive" },
+        { "key": "D", "text": "contradictory" }
+      ],
+      "answer": "A",
+      "explain": "but encouraging 要求前半句是让步性的负面评价：证据有限（limited）但令人鼓舞。conclusive 表示确凿，与 but 的转折冲突。",
+      "difficulty": 3,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q14",
+      "kind": "single",
+      "stem": "空 14：where such programmes are well ______, children become fluent",
+      "options": [
+        { "key": "A", "text": "funded" },
+        { "key": "B", "text": "hidden" },
+        { "key": "C", "text": "divided" },
+        { "key": "D", "text": "criticised" }
+      ],
+      "answer": "A",
+      "explain": "well funded（资金充足）是项目能见效的前提，也与末段「Such efforts are neither cheap…」呼应。",
+      "difficulty": 2,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q15",
+      "kind": "single",
+      "stem": "空 15：children become fluent and, more ______, pass the language on to their own children",
+      "options": [
+        { "key": "A", "text": "strikingly" },
+        { "key": "B", "text": "unfortunately" },
+        { "key": "C", "text": "obviously" },
+        { "key": "D", "text": "briefly" }
+      ],
+      "answer": "A",
+      "explain": "more strikingly 引出更出人意料的一点：不仅自己流利，还传给下一代。这是完形常见评价性副词。",
+      "difficulty": 4,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q16",
+      "kind": "single",
+      "stem": "空 16：results depend heavily on whether parents ______ to use the language at home",
+      "options": [
+        { "key": "A", "text": "continue" },
+        { "key": "B", "text": "refuse" },
+        { "key": "C", "text": "pretend" },
+        { "key": "D", "text": "hesitate" }
+      ],
+      "answer": "A",
+      "explain": "学校教得再好，也要看家长是否继续在家使用——continue to use 与「语言能否传下去」直接相关。",
+      "difficulty": 3,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q17",
+      "kind": "single",
+      "stem": "空 17：Such efforts are neither cheap nor ______.",
+      "options": [
+        { "key": "A", "text": "quick" },
+        { "key": "B", "text": "safe" },
+        { "key": "C", "text": "popular" },
+        { "key": "D", "text": "legal" }
+      ],
+      "answer": "A",
+      "explain": "neither…nor… 并列：既费钱也费时。后文「Reversing a decline…for generations」正是在说时间漫长。",
+      "difficulty": 3,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q18",
+      "kind": "single",
+      "stem": "空 18：requires sustained ______ from governments that rarely plan beyond the next election",
+      "options": [
+        { "key": "A", "text": "commitment" },
+        { "key": "B", "text": "criticism" },
+        { "key": "C", "text": "silence" },
+        { "key": "D", "text": "competition" }
+      ],
+      "answer": "A",
+      "explain": "sustained commitment（持续投入）与「只规划到下次选举的政府」形成反差，正是本句的讽刺点。",
+      "difficulty": 3,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q19",
+      "kind": "single",
+      "stem": "空 19：It also requires a change of ______ among speakers themselves",
+      "options": [
+        { "key": "A", "text": "attitude" },
+        { "key": "B", "text": "address" },
+        { "key": "C", "text": "climate" },
+        { "key": "D", "text": "budget" }
+      ],
+      "answer": "A",
+      "explain": "后文「他们常被教导把自己的语言看作缺点」——需要改变的是态度（attitude），不是地址或预算。",
+      "difficulty": 2,
+      "skill": "vocab"
+    },
+    {
+      "id": "postgrad-cloze-1-q20",
+      "kind": "single",
+      "stem": "空 20：it is a world with ______ ways of understanding itself",
+      "options": [
+        { "key": "A", "text": "fewer" },
+        { "key": "B", "text": "clearer" },
+        { "key": "C", "text": "older" },
+        { "key": "D", "text": "simpler" }
+      ],
+      "answer": "A",
+      "explain": "与前半句「not merely a world with fewer words」构成递进，仍用 fewer：理解世界的方式也随之减少。",
+      "difficulty": 3,
+      "skill": "vocab"
+    }
+  ],
+  "meta": {
+    "author": "语穹原创",
+    "license": "原创内容",
+    "version": "1.0",
+    "createdAt": "2026-11-13T00:00:00.000Z",
+    "provenance": "文章与全部 20 道题均为本项目原创撰写，未使用任何受版权保护的真题、外刊或教材原文。空数与考点分布对齐考研英语（一）完形填空（20 空、四选一），以词义辨析、逻辑衔接与固定搭配为主。"
+  }
+}

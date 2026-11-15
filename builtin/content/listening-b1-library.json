@@ -1,0 +1,209 @@
+{
+  "id": "listening-b1-library",
+  "title": "听力：预订研讨室",
+  "subtitle": "一段图书馆咨询电话，练习抓取时间、条件与限制信息",
+  "level": "B1",
+  "topic": "校园生活",
+  "skills": [
+    "listening"
+  ],
+  "station": "cet4",
+  "estimatedMinutes": 8,
+  "passages": [
+    {
+      "id": "p1",
+      "kind": "dialog",
+      "title": "A call to the library",
+      "blocks": [
+        {
+          "speaker": "Librarian",
+          "text": "Good afternoon, City Library. How can I help you?"
+        },
+        {
+          "speaker": "Student",
+          "text": "Hi, I'm trying to book one of the group study rooms for this Thursday. I'm working on a project with two classmates."
+        },
+        {
+          "speaker": "Librarian",
+          "text": "Sure. Rooms can be booked for up to two hours at a time, and you need at least three people in your group. How long do you need?"
+        },
+        {
+          "speaker": "Student",
+          "text": "Two hours should be enough. We're planning to start at four in the afternoon."
+        },
+        {
+          "speaker": "Librarian",
+          "text": "Let me check. Room four is free from four to six. But I should mention that the rooms don't have computers, so you'll need to bring your own laptops."
+        },
+        {
+          "speaker": "Student",
+          "text": "That's fine, we all have laptops. Do I need to pay anything?"
+        },
+        {
+          "speaker": "Librarian",
+          "text": "No, it's free for members. But if you don't arrive within fifteen minutes of your booking, the room is released to other people."
+        },
+        {
+          "speaker": "Student",
+          "text": "Understood. And can I bring coffee in?"
+        },
+        {
+          "speaker": "Librarian",
+          "text": "Drinks with a lid are allowed, but no food, I'm afraid. There's a café on the ground floor if you want a break."
+        },
+        {
+          "speaker": "Student",
+          "text": "Good to know. So, room four, Thursday, four to six. Thanks a lot."
+        }
+      ],
+      "translation": [
+        "下午好，城市图书馆。有什么可以帮您？",
+        "你好，我想订一间小组研讨室，这周四。我和两个同学一起做一个项目。",
+        "好的。每间房一次最多可订两小时，而且小组至少要三个人。您需要多长时间？",
+        "两小时应该够了。我们打算下午四点开始。",
+        "我查一下。四号房四点到六点空着。不过要提醒您，房间里没有电脑，需要自己带笔记本。",
+        "没问题，我们都有笔记本。需要付费吗？",
+        "不用，会员免费。但如果您在预订时间后十五分钟内没到，房间就会让给别人。",
+        "明白了。那可以带咖啡进去吗？",
+        "有盖的饮料可以，但食物不行。要是想休息，一楼有咖啡厅。",
+        "明白了。那就是四号房，周四，四点到六点。多谢。"
+      ],
+      "questionIds": [
+        "l1",
+        "l2",
+        "l3",
+        "l4"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "l1",
+      "kind": "single",
+      "stem": "Why is the student calling?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To return some borrowed books."
+        },
+        {
+          "key": "B",
+          "text": "To book a room for group work."
+        },
+        {
+          "key": "C",
+          "text": "To ask about the café on the ground floor."
+        },
+        {
+          "key": "D",
+          "text": "To apply for a library membership."
+        }
+      ],
+      "answer": "B",
+      "explain": "学生开门见山说 \"I'm trying to book one of the group study rooms for this Thursday.\"，目的是预订小组研讨室。",
+      "difficulty": 1,
+      "skill": "listening",
+      "tags": [
+        "主旨"
+      ]
+    },
+    {
+      "id": "l2",
+      "kind": "single",
+      "stem": "What is the maximum length of a single booking?",
+      "options": [
+        {
+          "key": "A",
+          "text": "One hour."
+        },
+        {
+          "key": "B",
+          "text": "Two hours."
+        },
+        {
+          "key": "C",
+          "text": "Three hours."
+        },
+        {
+          "key": "D",
+          "text": "Four hours."
+        }
+      ],
+      "answer": "B",
+      "explain": "馆员说 \"Rooms can be booked for up to two hours at a time\"，一次最多两小时。",
+      "difficulty": 1,
+      "skill": "listening",
+      "tags": [
+        "细节"
+      ]
+    },
+    {
+      "id": "l3",
+      "kind": "single",
+      "stem": "What must the students bring themselves?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A projector."
+        },
+        {
+          "key": "B",
+          "text": "Printed materials."
+        },
+        {
+          "key": "C",
+          "text": "Their own laptops."
+        },
+        {
+          "key": "D",
+          "text": "Their membership cards."
+        }
+      ],
+      "answer": "C",
+      "explain": "馆员提醒 \"the rooms don't have computers, so you'll need to bring your own laptops\"，房间没电脑，需自带笔记本。",
+      "difficulty": 2,
+      "skill": "listening",
+      "tags": [
+        "细节"
+      ]
+    },
+    {
+      "id": "l4",
+      "kind": "single",
+      "stem": "What happens if the group arrives more than fifteen minutes late?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They have to pay a small fee."
+        },
+        {
+          "key": "B",
+          "text": "They must book another day."
+        },
+        {
+          "key": "C",
+          "text": "The room may be given to someone else."
+        },
+        {
+          "key": "D",
+          "text": "Their membership is suspended."
+        }
+      ],
+      "answer": "C",
+      "explain": "\"if you don't arrive within fifteen minutes of your booking, the room is released to other people\"，超时十五分钟房间会让给别人。",
+      "difficulty": 2,
+      "skill": "listening",
+      "tags": [
+        "细节",
+        "条件"
+      ]
+    }
+  ],
+  "meta": {
+    "author": "LexiVerse X",
+    "license": "原创内容，随本程序授权使用",
+    "version": "1.0",
+    "createdAt": "2026-11-13T00:00:00.000Z",
+    "provenance": "对话文本为程序作者原创；音频由系统语音引擎在本地实时朗读，不含任何录音。"
+  }
+}

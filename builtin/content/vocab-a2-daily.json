@@ -1,0 +1,244 @@
+{
+  "id": "vocab-a2-daily",
+  "title": "高频词：日常生活 40 个",
+  "subtitle": "从租房、通勤到购物，先掌握最常出现的动词与形容词",
+  "level": "A2",
+  "topic": "词汇",
+  "skills": [
+    "vocab"
+  ],
+  "station": "cet4",
+  "estimatedMinutes": 9,
+  "passages": [],
+  "questions": [
+    {
+      "id": "v1",
+      "kind": "single",
+      "stem": "We need to ______ the flat before the landlord visits.",
+      "options": [
+        {
+          "key": "A",
+          "text": "tidy up"
+        },
+        {
+          "key": "B",
+          "text": "put off"
+        },
+        {
+          "key": "C",
+          "text": "give away"
+        },
+        {
+          "key": "D",
+          "text": "run out"
+        }
+      ],
+      "answer": "A",
+      "explain": "房东来访前要收拾房间，tidy up 意为整理、收拾。put off 推迟；give away 送人；run out 用完。",
+      "difficulty": 2,
+      "skill": "vocab",
+      "tags": [
+        "动词短语"
+      ]
+    },
+    {
+      "id": "v2",
+      "kind": "single",
+      "stem": "The train was so ______ that I couldn't find a seat.",
+      "options": [
+        {
+          "key": "A",
+          "text": "empty"
+        },
+        {
+          "key": "B",
+          "text": "crowded"
+        },
+        {
+          "key": "C",
+          "text": "quiet"
+        },
+        {
+          "key": "D",
+          "text": "cheap"
+        }
+      ],
+      "answer": "B",
+      "explain": "找不到座位说明车厢拥挤，crowded 拥挤的。",
+      "difficulty": 1,
+      "skill": "vocab",
+      "tags": [
+        "形容词"
+      ]
+    },
+    {
+      "id": "v3",
+      "kind": "single",
+      "stem": "Choose the word closest in meaning to \"purchase\".",
+      "options": [
+        {
+          "key": "A",
+          "text": "buy"
+        },
+        {
+          "key": "B",
+          "text": "borrow"
+        },
+        {
+          "key": "C",
+          "text": "repair"
+        },
+        {
+          "key": "D",
+          "text": "return"
+        }
+      ],
+      "answer": "A",
+      "explain": "purchase = buy，购买。purchase 更正式，常见于书面语与商业语境。",
+      "difficulty": 1,
+      "skill": "vocab",
+      "tags": [
+        "近义词"
+      ]
+    },
+    {
+      "id": "v4",
+      "kind": "single",
+      "stem": "I forgot to bring my umbrella, so I got completely ______ on the way home.",
+      "options": [
+        {
+          "key": "A",
+          "text": "burnt"
+        },
+        {
+          "key": "B",
+          "text": "soaked"
+        },
+        {
+          "key": "C",
+          "text": "frozen"
+        },
+        {
+          "key": "D",
+          "text": "lost"
+        }
+      ],
+      "answer": "B",
+      "explain": "忘带伞，回家路上被淋透，soaked 湿透的。burnt 烤焦；frozen 冻僵；lost 迷路。",
+      "difficulty": 2,
+      "skill": "vocab",
+      "tags": [
+        "形容词"
+      ]
+    },
+    {
+      "id": "v5",
+      "kind": "single",
+      "stem": "Could you ______ me a favour and post this letter?",
+      "options": [
+        {
+          "key": "A",
+          "text": "make"
+        },
+        {
+          "key": "B",
+          "text": "do"
+        },
+        {
+          "key": "C",
+          "text": "take"
+        },
+        {
+          "key": "D",
+          "text": "give"
+        }
+      ],
+      "answer": "B",
+      "explain": "固定搭配 do sb a favour（帮某人一个忙）。注意不要说 make a favour。",
+      "difficulty": 2,
+      "skill": "vocab",
+      "tags": [
+        "固定搭配"
+      ]
+    },
+    {
+      "id": "v6",
+      "kind": "single",
+      "stem": "The shop ______ a discount on everything during the holiday.",
+      "options": [
+        {
+          "key": "A",
+          "text": "offers"
+        },
+        {
+          "key": "B",
+          "text": "gives up"
+        },
+        {
+          "key": "C",
+          "text": "takes off"
+        },
+        {
+          "key": "D",
+          "text": "looks after"
+        }
+      ],
+      "answer": "A",
+      "explain": "商店\"提供折扣\"用 offer a discount。gives up 放弃；takes off 起飞/脱下；looks after 照顾。",
+      "difficulty": 2,
+      "skill": "vocab",
+      "tags": [
+        "动词"
+      ]
+    },
+    {
+      "id": "v7",
+      "kind": "single",
+      "stem": "He is very ______: he always arrives five minutes before the meeting starts.",
+      "options": [
+        {
+          "key": "A",
+          "text": "lazy"
+        },
+        {
+          "key": "B",
+          "text": "punctual"
+        },
+        {
+          "key": "C",
+          "text": "curious"
+        },
+        {
+          "key": "D",
+          "text": "generous"
+        }
+      ],
+      "answer": "B",
+      "explain": "总提前五分钟到，说明守时，punctual 准时的。",
+      "difficulty": 2,
+      "skill": "vocab",
+      "tags": [
+        "形容词"
+      ]
+    },
+    {
+      "id": "v8",
+      "kind": "blank",
+      "stem": "Complete with ONE word: I'm sorry, but I have to ______ the meeting — something urgent came up.",
+      "answer": "cancel",
+      "explain": "有急事需要\"取消\"会议，填 cancel。也可用 postpone（推迟），但语义更贴近 cancel。",
+      "difficulty": 2,
+      "skill": "vocab",
+      "tags": [
+        "填空"
+      ]
+    }
+  ],
+  "meta": {
+    "author": "LexiVerse X",
+    "license": "原创内容，随本程序授权使用",
+    "version": "1.0",
+    "createdAt": "2026-11-13T00:00:00.000Z",
+    "provenance": "题目为程序作者原创编写。"
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "author": "语穹",
+    "license": "原创内容",
+    "version": "1.0",
+    "provenance": "词条、释义与例句均由本项目原创撰写，未复制任何词典条目。音标按通用英式发音标注，仅供朗读参考。",
+    "createdAt": "2026-11-13"
+  },
+  "themes": [
+    { "id": "argument", "name": "学术与论证", "color": "#6f8cff" },
+    { "id": "city", "name": "环境与城市", "color": "#4ec9a0" },
+    { "id": "tech", "name": "科技与媒介", "color": "#58d5e8" },
+    { "id": "work", "name": "经济与工作", "color": "#f0b44c" },
+    { "id": "people", "name": "情绪与人际", "color": "#ff9ec4" },
+    { "id": "morph", "name": "构词线索", "color": "#a98bff" }
+  ],
+  "words": [
+    {
+      "word": "hypothesis",
+      "phonetic": "/haɪˈpɒθəsɪs/",
+      "pos": "n.",
+      "meaning": "假设；有待验证的命题",
+      "example": "The hypothesis held up in three separate trials.",
+      "exampleZh": "这个假设在三次独立试验中都站住了。",
+      "theme": "argument",
+      "level": "B2",
+      "root": "hypo-（下）+ thesis（放置）→ 放在下面作为前提的东西"
+    },
+    {
+      "word": "plausible",
+      "phonetic": "/ˈplɔːzəbl/",
+      "pos": "adj.",
+      "meaning": "听起来合理的，未必为真",
+      "example": "It is a plausible story, but the dates do not match.",
+      "exampleZh": "这说法听着合理，只是日期对不上。",
+      "theme": "argument",
+      "level": "B2",
+      "root": "plaus-（鼓掌）→ 值得鼓掌的说法"
+    },
+    {
+      "word": "contradict",
+      "phonetic": "/ˌkɒntrəˈdɪkt/",
+      "pos": "v.",
+      "meaning": "与……相矛盾；反驳",
+      "example": "The second witness contradicted the first on almost every point.",
+      "exampleZh": "第二个证人在几乎每一点上都与第一个相矛盾。",
+      "theme": "argument",
+      "level": "B1",
+      "root": "contra-（相反）+ dict（说）"
+    },
+    {
+      "word": "infer",
+      "phonetic": "/ɪnˈfɜː(r)/",
+      "pos": "v.",
+      "meaning": "推断，由证据推出结论",
+      "example": "From the footnotes we can infer that the author disagreed.",
+      "exampleZh": "从脚注可以推断作者并不同意。",
+      "theme": "argument",
+      "level": "B2",
+      "root": "in-（向内）+ fer（带来）→ 把结论带进来"
+    },
+    {
+      "word": "substantial",
+      "phonetic": "/səbˈstænʃl/",
+      "pos": "adj.",
+      "meaning": "可观的；实质性的",
+      "example": "A substantial share of the budget went to maintenance.",
+      "exampleZh": "预算中相当可观的一部分用在了维护上。",
+      "theme": "argument",
+      "level": "B2",
+      "root": "sub-（在下）+ stant（站立）→ 站得住的分量"
+    },
+    {
+      "word": "ambiguous",
+      "phonetic": "/æmˈbɪɡjuəs/",
+      "pos": "adj.",
+      "meaning": "歧义的，可作两种解释",
+      "example": "The closing line is deliberately ambiguous.",
+      "exampleZh": "结尾那句是刻意写得含混的。",
+      "theme": "argument",
+      "level": "B2",
+      "root": "ambi-（两边）+ ag（驱动）→ 往两边都能走"
+    },
+
+    {
+      "word": "sustain",
+      "phonetic": "/səˈsteɪn/",
+      "pos": "v.",
+      "meaning": "维持；承受住",
+      "example": "The city cannot sustain that rate of growth for long.",
+      "exampleZh": "这座城市无法长期维持那样的增速。",
+      "theme": "city",
+      "level": "B1",
+      "root": "sus-（在下）+ tain（握住）"
+    },
+    {
+      "word": "emission",
+      "phonetic": "/ɪˈmɪʃn/",
+      "pos": "n.",
+      "meaning": "排放物；排放行为",
+      "example": "Vehicle emissions fell sharply after the new toll.",
+      "exampleZh": "新收费政策实施后，车辆排放明显下降。",
+      "theme": "city",
+      "level": "B1",
+      "root": "e-（向外）+ miss（送出）"
+    },
+    {
+      "word": "congestion",
+      "phonetic": "/kənˈdʒestʃən/",
+      "pos": "n.",
+      "meaning": "拥堵；堵塞",
+      "example": "Congestion peaks between eight and nine in the morning.",
+      "exampleZh": "拥堵在早上八点到九点之间达到高峰。",
+      "theme": "city",
+      "level": "B1",
+      "root": "con-（共同）+ gest（堆积）"
+    },
+    {
+      "word": "renovate",
+      "phonetic": "/ˈrenəveɪt/",
+      "pos": "v.",
+      "meaning": "翻新，修整旧建筑",
+      "example": "They renovated the old library instead of tearing it down.",
+      "exampleZh": "他们没有拆掉旧图书馆，而是把它翻新了。",
+      "theme": "city",
+      "level": "B1",
+      "root": "re-（再）+ nov（新）"
+    },
+    {
+      "word": "resilient",
+      "phonetic": "/rɪˈzɪliənt/",
+      "pos": "adj.",
+      "meaning": "有韧性的，能恢复的",
+      "example": "A resilient neighbourhood recovers faster after a flood.",
+      "exampleZh": "有韧性的社区在洪灾后恢复得更快。",
+      "theme": "city",
+      "level": "B2",
+      "root": "re-（回）+ sil（跳）→ 弹得回来"
+    },
+    {
+      "word": "sprawl",
+      "phonetic": "/sprɔːl/",
+      "pos": "n./v.",
+      "meaning": "（城市）无序扩张；摊开",
+      "example": "Decades of sprawl left the centre half empty at night.",
+      "exampleZh": "几十年的无序扩张让市中心到了夜里半空着。",
+      "theme": "city",
+      "level": "B2"
+    },
+
+    {
+      "word": "algorithm",
+      "phonetic": "/ˈælɡərɪðəm/",
+      "pos": "n.",
+      "meaning": "算法，解决问题的固定步骤",
+      "example": "The algorithm ranks posts by how long you linger.",
+      "exampleZh": "算法按照你停留多久来给帖子排序。",
+      "theme": "tech",
+      "level": "B1"
+    },
+    {
+      "word": "automate",
+      "phonetic": "/ˈɔːtəmeɪt/",
+      "pos": "v.",
+      "meaning": "使自动化",
+      "example": "They automated the returns desk and cut a whole shift.",
+      "exampleZh": "他们把退货台自动化了，直接省掉一个班次。",
+      "theme": "tech",
+      "level": "B1",
+      "root": "auto-（自动）+ mate（运作）"
+    },
+    {
+      "word": "surveillance",
+      "phonetic": "/sɜːˈveɪləns/",
+      "pos": "n.",
+      "meaning": "监视，监控",
+      "example": "Constant surveillance changes how people behave in public.",
+      "exampleZh": "持续监控会改变人们在公共场合的行为方式。",
+      "theme": "tech",
+      "level": "B2",
+      "root": "sur-（在上）+ veill（守夜）"
+    },
+    {
+      "word": "obsolete",
+      "phonetic": "/ˈɒbsəliːt/",
+      "pos": "adj.",
+      "meaning": "过时的，被淘汰的",
+      "example": "The format became obsolete within five years.",
+      "exampleZh": "这种格式五年内就过时了。",
+      "theme": "tech",
+      "level": "B2"
+    },
+    {
+      "word": "integrate",
+      "phonetic": "/ˈɪntɪɡreɪt/",
+      "pos": "v.",
+      "meaning": "整合；使融入",
+      "example": "The new module integrates with the old billing system.",
+      "exampleZh": "新模块能与旧的计费系统整合。",
+      "theme": "tech",
+      "level": "B1",
+      "root": "integr（完整）→ 使之成为整体"
+    },
+    {
+      "word": "prototype",
+      "phonetic": "/ˈprəʊtətaɪp/",
+      "pos": "n.",
+      "meaning": "原型，样机",
+      "example": "The prototype was ugly but it proved the idea worked.",
+      "exampleZh": "样机很丑，但它证明了思路可行。",
+      "theme": "tech",
+      "level": "B1",
+      "root": "proto-（最初）+ type（类型）"
+    },
+
+    {
+      "word": "incentive",
+      "phonetic": "/ɪnˈsentɪv/",
+      "pos": "n.",
+      "meaning": "激励，诱因",
+      "example": "Without an incentive, nobody volunteers for the night shift.",
+      "exampleZh": "没有激励，没人愿意上夜班。",
+      "theme": "work",
+      "level": "B2"
+    },
+    {
+      "word": "productivity",
+      "phonetic": "/ˌprɒdʌkˈtɪvəti/",
+      "pos": "n.",
+      "meaning": "生产率",
+      "example": "Productivity rose once meetings were cut in half.",
+      "exampleZh": "会议砍掉一半之后，生产率就上去了。",
+      "theme": "work",
+      "level": "B1"
+    },
+    {
+      "word": "outsource",
+      "phonetic": "/ˈaʊtsɔːs/",
+      "pos": "v.",
+      "meaning": "外包",
+      "example": "They outsourced support and lost the complaints in translation.",
+      "exampleZh": "他们把客服外包出去，结果投诉在转述中丢了。",
+      "theme": "work",
+      "level": "B2",
+      "root": "out（外）+ source（来源）"
+    },
+    {
+      "word": "negotiate",
+      "phonetic": "/nɪˈɡəʊʃieɪt/",
+      "pos": "v.",
+      "meaning": "谈判；商定",
+      "example": "She negotiated a shorter notice period before signing.",
+      "exampleZh": "签字之前她谈下了更短的通知期。",
+      "theme": "work",
+      "level": "B1"
+    },
+    {
+      "word": "compensate",
+      "phonetic": "/ˈkɒmpenseɪt/",
+      "pos": "v.",
+      "meaning": "补偿；抵消",
+      "example": "Higher pay does not always compensate for a long commute.",
+      "exampleZh": "高一点的薪水并不总能抵消长途通勤。",
+      "theme": "work",
+      "level": "B2",
+      "root": "com-（共同）+ pens（称量）→ 把差额补平"
+    },
+    {
+      "word": "leverage",
+      "phonetic": "/ˈliːvərɪdʒ/",
+      "pos": "v./n.",
+      "meaning": "利用（优势）；杠杆作用",
+      "example": "They leveraged a single hit product into a whole line.",
+      "exampleZh": "他们用一个爆款撬动了一整条产品线。",
+      "theme": "work",
+      "level": "C1"
+    },
+
+    {
+      "word": "empathy",
+      "phonetic": "/ˈempəθi/",
+      "pos": "n.",
+      "meaning": "共情，设身处地理解",
+      "example": "Empathy is not the same as agreeing with someone.",
+      "exampleZh": "共情不等于同意对方。",
+      "theme": "people",
+      "level": "B2",
+      "root": "em-（进入）+ pathy（感受）"
+    },
+    {
+      "word": "reluctant",
+      "phonetic": "/rɪˈlʌktənt/",
+      "pos": "adj.",
+      "meaning": "不情愿的",
+      "example": "He was reluctant to admit that the plan had failed.",
+      "exampleZh": "他不愿承认那个计划已经失败。",
+      "theme": "people",
+      "level": "B1"
+    },
+    {
+      "word": "reassure",
+      "phonetic": "/ˌriːəˈʃʊə(r)/",
+      "pos": "v.",
+      "meaning": "使安心，打消疑虑",
+      "example": "The doctor reassured her that the scan was clean.",
+      "exampleZh": "医生让她安心，说扫描结果很干净。",
+      "theme": "people",
+      "level": "B1",
+      "root": "re-（再）+ assure（保证）"
+    },
+    {
+      "word": "resent",
+      "phonetic": "/rɪˈzent/",
+      "pos": "v.",
+      "meaning": "怨恨，对……不满",
+      "example": "She resented being thanked only in the footnotes.",
+      "exampleZh": "只在脚注里被感谢，她心里不痛快。",
+      "theme": "people",
+      "level": "B2",
+      "root": "re-（反复）+ sent（感觉）→ 反复咀嚼的怨气"
+    },
+    {
+      "word": "awkward",
+      "phonetic": "/ˈɔːkwəd/",
+      "pos": "adj.",
+      "meaning": "尴尬的；不便的",
+      "example": "There was an awkward pause before anyone answered.",
+      "exampleZh": "有人开口之前，有一段尴尬的沉默。",
+      "theme": "people",
+      "level": "B1"
+    },
+    {
+      "word": "gratitude",
+      "phonetic": "/ˈɡrætɪtjuːd/",
+      "pos": "n.",
+      "meaning": "感激",
+      "example": "He wrote a short note of gratitude to the night staff.",
+      "exampleZh": "他给夜班同事写了一张简短的感谢条。",
+      "theme": "people",
+      "level": "B1"
+    },
+
+    {
+      "word": "unprecedented",
+      "phonetic": "/ʌnˈpresɪdentɪd/",
+      "pos": "adj.",
+      "meaning": "史无前例的",
+      "example": "The heatwave was unprecedented for early April.",
+      "exampleZh": "对四月初来说，这轮热浪是史无前例的。",
+      "theme": "morph",
+      "level": "C1",
+      "root": "un-（否定）+ pre-（在前）+ ced（走）+ -ed → 前人没走过的"
+    },
+    {
+      "word": "counterintuitive",
+      "phonetic": "/ˌkaʊntərɪnˈtjuːɪtɪv/",
+      "pos": "adj.",
+      "meaning": "反直觉的",
+      "example": "It is counterintuitive but true: longer deadlines slow work down.",
+      "exampleZh": "反直觉但确实如此：期限放宽反而拖慢工作。",
+      "theme": "morph",
+      "level": "C1",
+      "root": "counter-（相反）+ intuitive（直觉的）"
+    },
+    {
+      "word": "underestimate",
+      "phonetic": "/ˌʌndərˈestɪmeɪt/",
+      "pos": "v.",
+      "meaning": "低估",
+      "example": "Never underestimate how long a licence review takes.",
+      "exampleZh": "千万别低估一次授权审查要多久。",
+      "theme": "morph",
+      "level": "B2",
+      "root": "under-（不足）+ estimate（估计）"
+    },
+    {
+      "word": "mismanagement",
+      "phonetic": "/ˌmɪsˈmænɪdʒmənt/",
+      "pos": "n.",
+      "meaning": "管理不善",
+      "example": "The report blamed mismanagement, not the market.",
+      "exampleZh": "报告把责任归给管理不善，而不是市场。",
+      "theme": "morph",
+      "level": "B2",
+      "root": "mis-（错误）+ manage + -ment（名词后缀）"
+    },
+    {
+      "word": "sustainable",
+      "phonetic": "/səˈsteɪnəbl/",
+      "pos": "adj.",
+      "meaning": "可持续的",
+      "example": "A sustainable schedule leaves room for bad weeks.",
+      "exampleZh": "可持续的日程会为糟糕的日子留出余地。",
+      "theme": "morph",
+      "level": "B2",
+      "root": "sus-（在下）+ tain（握住）+ -able（能够）"
+    },
+    {
+      "word": "interpersonal",
+      "phonetic": "/ˌɪntəˈpɜːsənl/",
+      "pos": "adj.",
+      "meaning": "人际之间的",
+      "example": "Most of the job is interpersonal, not technical.",
+      "exampleZh": "这份工作大半是人际层面的事，不是技术问题。",
+      "theme": "morph",
+      "level": "B2",
+      "root": "inter-（之间）+ person + -al（形容词后缀）"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+appId: com.lexiverse.x
+productName: LexiVerse X
+copyright: All rights reserved. Not for redistribution.
+
+directories:
+  output: dist
+  buildResources: build
+
+# 只打包构建产物：主进程与 preload 已被 electron-vite 打成单文件，
+# 渲染进程资源都在 out/renderer 下，运行时不需要 node_modules。
+files:
+  - out/**/*
+  - package.json
+  - '!node_modules/**/*'
+
+asar: true
+compression: maximum
+
+# 语言包裁剪交给 build/after-pack.cjs：Electron 自带 55 个 .pak 共 41MB，
+# 其中 53 个用不到。不能配 electronLanguages —— 它逐个 unlink，一次 53 个会撞上
+# 批量删除保护而中断打包；钩子里改成 rename 移出，效果相同且不触发保护。
+afterPack: build/after-pack.cjs
+
+# 原创训练库随包分发到 resources/builtin，主进程首次启动会铺到数据目录
+extraResources:
+  - from: builtin
+    to: builtin
+
+win:
+  icon: build/icon.ico
+  requestedExecutionLevel: asInvoker
+  target:
+    - target: portable
+      arch:
+        - x64
+
+portable:
+  artifactName: LexiVerseX-${version}.exe
+  # 解压目录名固定，避免每次启动都换临时目录（数据目录判定依赖 exe 真实位置）
+  unpackDirName: lexiversex

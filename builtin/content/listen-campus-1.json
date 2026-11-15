@@ -1,0 +1,1175 @@
+{
+  "id": "listen-campus-1",
+  "title": "听力 · 校园生活八段",
+  "subtitle": "入学第一学期：想家、选课、申请与志愿活动",
+  "level": "B1",
+  "topic": "听力",
+  "skills": [
+    "listening"
+  ],
+  "station": "cet4",
+  "estimatedMinutes": 22,
+  "passages": [
+    {
+      "id": "l1",
+      "kind": "dialog",
+      "title": "Long conversation 1: Are you homesick?",
+      "blocks": [
+        {
+          "speaker": "Peter",
+          "text": "Hi Jana. Long time no see. What’ve you been up to?"
+        },
+        {
+          "speaker": "Jana",
+          "text": "Just studying a lot."
+        },
+        {
+          "speaker": "Peter",
+          "text": "You seem a little down. Is everything okay?"
+        },
+        {
+          "speaker": "Jana",
+          "text": "Yeah, everything is okay. Thanks for asking. Sometimes I get a little homesick and miss my family and my language. I didn’t realize how important my home language is to me. It’s really part of who I am."
+        },
+        {
+          "speaker": "Peter",
+          "text": "I definitely understand that. Even though my parents and sisters are multilingual, we usually only speak our first language with one another."
+        },
+        {
+          "speaker": "Jana",
+          "text": "But you don’t seem to ever miss your home language."
+        },
+        {
+          "speaker": "Peter",
+          "text": "Of course I do! But this is a very multicultural campus and city. There are people here who speak your home language. It has helped me to find people who speak my first language. We get together every couple of weeks to talk."
+        },
+        {
+          "speaker": "Jana",
+          "text": "I’m glad you understand. Part of me thinks I am a failure or I’m not acclimating to the U.S. if I don’t speak English all the time."
+        },
+        {
+          "speaker": "Peter",
+          "text": "Nonsense! All of our languages are part of who we are and part of our identities. We can’t ignore that."
+        }
+      ],
+      "audio": "are-you-homesick.mp3",
+      "questionIds": [
+        "l1-q1",
+        "l1-q2",
+        "l1-q3"
+      ]
+    },
+    {
+      "id": "l2",
+      "kind": "dialog",
+      "title": "Long conversation 2: Taking a study break",
+      "blocks": [
+        {
+          "speaker": "Lucía",
+          "text": "This is a great study break for me. I’ve never been to a pumpkin patch before."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "I needed the break too. Just think of this as part of your U.S. cultural experience!"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Carving pumpkins to make jack-o’-lanterns seems like a very American thing to do. Too bad this isn’t going to be on my history exam tomorrow."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "You’ll do fine. You’ve been studying all week, and it won’t take long to pick out a pumpkin. Plus, we can stop at the general store on the way back to campus. They’re selling seasonal treats like candy apples and pumpkin pie."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "A sugar rush is exactly what I need before studying again."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "If you have a sweet tooth, I recommend candy corn. It’s only sold around this time of year, and it’s a super sweet candy."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "We’ll have to get some. But first, let’s pick out the perfect pumpkin."
+        }
+      ],
+      "audio": "taking-study-break.mp3",
+      "questionIds": [
+        "l2-q1",
+        "l2-q2",
+        "l2-q3"
+      ]
+    },
+    {
+      "id": "l3",
+      "kind": "dialog",
+      "title": "Long conversation 3: The college interview",
+      "blocks": [
+        {
+          "speaker": "Ajay",
+          "text": "I can’t believe this, but now one of my cousins is applying to college in the U.S. Actually, most of his application is completed, and he’s starting to set up interviews with a few colleges."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "That’s awesome! By the time the semester is over, all of us will have family members coming here to study."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "That would be really funny. Did you have a college interview before you were accepted here? I didn’t, and I’d like to give my cousin some interview tips."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "I did. I know some people find them nerve-wracking, but I didn’t. I practiced a lot beforehand though."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "So my cousin should role-play the interview scenario with someone else?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "It definitely helps. Also, before the interview, your cousin should know a lot about the college and be prepared to ask a couple of questions about the college."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "That’s good advice. He’s pretty curious, so I’m sure he’ll have no trouble coming up with some good questions."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Oh, and don’t forget that you never get a second chance to make a first impression. He should dress appropriately."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "Right. I’ll let him know not to dress like a slob."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Most importantly, tell him to be himself during the interview. He shouldn’t just give answers that he thinks the interviewer wants to hear."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "Thanks, Lucía. This is really helpful."
+        }
+      ],
+      "audio": "college-interview.mp3",
+      "questionIds": [
+        "l3-q1",
+        "l3-q2",
+        "l3-q3"
+      ]
+    },
+    {
+      "id": "l4",
+      "kind": "dialog",
+      "title": "Long conversation 4: Writing a college essay",
+      "blocks": [
+        {
+          "speaker": "Akinyi",
+          "text": "Hi, Ajay. Thanks for meeting me to talk about your college essay writing experience. Jana and Lucía told me you wrote a fantastic college essay."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "Well, it wasn’t that great. Is this for your cousin who’s applying to college in the U.S?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Yes, it is. Is there any advice you can give my cousin about writing her college essay?"
+        },
+        {
+          "speaker": "Ajay",
+          "text": "Sure. The first thing is to start early. She should plan on revising the essay many times. And that takes time. Her essay won’t be a masterpiece the first time. And if she pressures herself to write perfectly the first time, she might end up with bad writer’s block."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "I think that may have happened to me when I tried to write my essay."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "It’s not uncommon, especially if you put pressure on yourself. Another great tip is to be concise. Her essay shouldn’t ramble on. She should avoid purple prose."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Only a writer would use the phrase “purple prose.” I haven’t heard that in a while."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "Well, journalists like being succinct!"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "It’s a great skill to have as a writer. We have to write succinct memos in my business classes. It can be really hard. So, any other advice for my cousin?"
+        },
+        {
+          "speaker": "Ajay",
+          "text": "I think it’s really important for her to be genuine and write about herself and show her personality in her essay."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "That’s good advice. Thank you! I’m going to call her now and tell her all of your advice."
+        }
+      ],
+      "audio": "writing-college-essay.mp3",
+      "questionIds": [
+        "l4-q1",
+        "l4-q2",
+        "l4-q3"
+      ]
+    },
+    {
+      "id": "l5",
+      "kind": "dialog",
+      "title": "Long conversation 5: Applying to U.S. colleges",
+      "blocks": [
+        {
+          "speaker": "Akinyi",
+          "text": "Hey, I’m so glad you’re here. I need your help."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "You look really stressed out."
+        },
+        {
+          "speaker": "Jana",
+          "text": "Yeah, what’s going on?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Well, I have a huge paper due for one of my business classes, plus my cousin wants to apply to college in the U.S., and her family is asking me all about the application process. Even though I went through a similar process not too long ago, I can’t remember everything I was required to do."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "We can help with that!"
+        },
+        {
+          "speaker": "Jana",
+          "text": "The actual application isn’t so bad. It’s the college essay and standardized tests that are awful!"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "I agree. How about we make a list of all of the steps in the application process for your cousin?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "That would be great."
+        },
+        {
+          "speaker": "Jana",
+          "text": "Take the standardized tests — that would be the SAT and TOEFL for her. Get recommendation letters. Fill out the application form."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Oh, don’t forget to mention the Common App. That can save a lot of time."
+        },
+        {
+          "speaker": "Jana",
+          "text": "Right. Oh, and write the college essay."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "And I remember paying all of those application fees too."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "This is a good list. Ajay wrote a great college essay. Maybe he can help your cousin with that part of the application process?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Yes, that’d be great. And thanks! I wouldn’t have remembered all of this without you."
+        }
+      ],
+      "audio": "apply-to-u-s-college.mp3",
+      "questionIds": [
+        "l5-q1",
+        "l5-q2",
+        "l5-q3"
+      ]
+    },
+    {
+      "id": "l6",
+      "kind": "dialog",
+      "title": "Long conversation 6: Tell me about your internship",
+      "blocks": [
+        {
+          "speaker": "Lucía",
+          "text": "Akinyi, do you wanna watch a movie tonight?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "I’d love to, but I can’t. I have work to do for my virtual internship."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Do you have a new project this week?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "I do. I’m working with a company that helps provide access to clean energy."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "What kind of things do they do?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "They create and donate clean cookstoves. I’m helping them with a marketing campaign. They want more people to understand the importance of clean energy, especially clean cookstoves."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "I guess I don’t really know the difference between a clean cookstove and a … dirty cookstove?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "They’re usually called traditional cookstoves, but yeah, they’re definitely dirty. The smoke from them contains hazardous pollutants and causes health problems, especially for the people who use them. Plus, they are a source of black carbon emissions, which contributes to climate change."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Lee has talked about black carbon before. I had no idea a simple stove could impact the environment so much. But people need to cook!"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Exactly. You can’t tell people not to cook. And some people don’t have the money needed to buy a new stove. That’s the reason this company donates clean cookstoves."
+        }
+      ],
+      "audio": "tell-internship.mp3",
+      "questionIds": [
+        "l6-q1",
+        "l6-q2",
+        "l6-q3"
+      ]
+    },
+    {
+      "id": "l7",
+      "kind": "dialog",
+      "title": "Long conversation 7: Thanks for volunteering",
+      "blocks": [
+        {
+          "speaker": "Peter",
+          "text": "I thought we were all meeting up here this morning. Where are Lucía, Ajay and Jana?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Ajay and Jana are helping Lucía with a huge midterm project for one of her classes. You’re stuck with us."
+        },
+        {
+          "speaker": "Lee",
+          "text": "But we’re ready to help!"
+        },
+        {
+          "speaker": "Peter",
+          "text": "Well, thanks for volunteering to help out at the fall festival. It’ll be a lot of fun, and all the money goes to the children’s hospital in town."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Could you explain one thing to me first? What exactly is a fall festival? I volunteered without knowing what I was getting myself into."
+        },
+        {
+          "speaker": "Lee",
+          "text": "Me too!"
+        },
+        {
+          "speaker": "Peter",
+          "text": "Now I really appreciate that you volunteered! A fall festival is like an outdoor fair with a fall theme. There’s food and music, as well as games for children. This one is an off-campus event near a farm, so there’s even going to be a corn maze."
+        },
+        {
+          "speaker": "Lee",
+          "text": "A corn maze? Like a maze made of corn?"
+        },
+        {
+          "speaker": "Peter",
+          "text": "Exactly. You have to walk through tall cornstalks trying to find your way out of the maze. Just when you think you’re finding your way, suddenly you come to a dead end, and you have to turn around and try a different path."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "And what happens if you can’t find your way out?"
+        },
+        {
+          "speaker": "Peter",
+          "text": "There are people who will help you. You won’t be stuck in the maze forever."
+        }
+      ],
+      "audio": "lets-volunteer.mp3",
+      "questionIds": [
+        "l7-q1",
+        "l7-q2",
+        "l7-q3"
+      ]
+    },
+    {
+      "id": "l8",
+      "kind": "dialog",
+      "title": "Long conversation 8: Communities in the U.S.",
+      "blocks": [
+        {
+          "speaker": "Lucía",
+          "text": "Hey, Ajay. Akinyi and I are going to an event about diasporas at the Campus Center tonight at 8. Do you want to come with us?"
+        },
+        {
+          "speaker": "Ajay",
+          "text": "I was already planning to go, but let’s all go together. I have an assignment for one of my classes. I need to choose and write about a diaspora community in the U.S., and I think tonight’s event will give me good background information."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "It definitely will. There are a lot of different diaspora communities in the U.S."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Yeah, we’ve been studying this in one of my classes. The U.S. has more global diaspora members than any other country in the world."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "I knew it was a multicultural country, but I had no idea just how multicultural until I got here."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "Well, which diaspora community do you think I should write about?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "I think you should choose a diaspora community that is prominent in this city."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "Yeah, I could interview people in the community and talk to them about their experiences here in the U.S. and even see how their experiences are different from ours as exchange students. I really want to know what the community is like."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "You should talk with Kayla. She lives in our dorm. Her family is part of the Ethiopian diaspora, and they own a really popular restaurant downtown. We should all go there for dinner one night."
+        }
+      ],
+      "audio": "cultural-communities.mp3",
+      "questionIds": [
+        "l8-q1",
+        "l8-q2",
+        "l8-q3"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "l1-q1",
+      "kind": "single",
+      "stem": "Why does Jana seem a little down?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She failed an important exam."
+        },
+        {
+          "key": "B",
+          "text": "She misses her family and her home language."
+        },
+        {
+          "key": "C",
+          "text": "She had an argument with her roommate."
+        },
+        {
+          "key": "D",
+          "text": "She is worried about paying her tuition."
+        }
+      ],
+      "answer": "B",
+      "explain": "Jana 自己说 “Sometimes I get a little homesick and miss my family and my language”，想家与想念母语是她情绪低落的直接原因。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l1-q2",
+      "kind": "single",
+      "stem": "How does Peter keep in touch with his first language?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He reads newspapers from his home country every day."
+        },
+        {
+          "key": "B",
+          "text": "He calls his parents before each exam."
+        },
+        {
+          "key": "C",
+          "text": "He meets people who speak the same language every couple of weeks."
+        },
+        {
+          "key": "D",
+          "text": "He takes a weekly class in his first language."
+        }
+      ],
+      "answer": "C",
+      "explain": "Peter 说 “We get together every couple of weeks to talk”，即定期与说同一种语言的人聚会，而不是每天读报或上课。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l1-q3",
+      "kind": "single",
+      "stem": "What does Peter mean by saying “Nonsense!”?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He thinks Jana is joking about her English level."
+        },
+        {
+          "key": "B",
+          "text": "He disagrees that not speaking English all the time is a failure."
+        },
+        {
+          "key": "C",
+          "text": "He does not understand what Jana is talking about."
+        },
+        {
+          "key": "D",
+          "text": "He thinks Jana should stop worrying about her grades."
+        }
+      ],
+      "answer": "B",
+      "explain": "Jana 担心“不一直说英语就是失败”，Peter 用 “Nonsense!” 直接否定这个想法，并补充“所有语言都是我们身份的一部分”。这是态度题，要听出否定语气。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l2-q1",
+      "kind": "single",
+      "stem": "Why is the trip to the pumpkin patch special for Lucía?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She has never been to a pumpkin patch before."
+        },
+        {
+          "key": "B",
+          "text": "She is going there to buy a gift for her host family."
+        },
+        {
+          "key": "C",
+          "text": "She has to write a report about it for her history class."
+        },
+        {
+          "key": "D",
+          "text": "She wants to meet her classmates there."
+        }
+      ],
+      "answer": "A",
+      "explain": "Lucía 一开头就说 “I’ve never been to a pumpkin patch before”，这是她认为这次休息难得的原因。注意她同时提到 history exam 只是为了抱怨，并不是目的。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l2-q2",
+      "kind": "single",
+      "stem": "What will they buy at the general store on the way back?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pumpkins and carving tools."
+        },
+        {
+          "key": "B",
+          "text": "Textbooks for the coming exam."
+        },
+        {
+          "key": "C",
+          "text": "Seasonal treats such as candy apples and pumpkin pie."
+        },
+        {
+          "key": "D",
+          "text": "Tickets for a fall festival."
+        }
+      ],
+      "answer": "C",
+      "explain": "Ajay 说店里有 “seasonal treats like candy apples and pumpkin pie”，Lucía 立刻表示正需要一点糖分再回去学习。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l2-q3",
+      "kind": "single",
+      "stem": "What can be inferred about candy corn from the conversation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is sold all year round but tastes better in autumn."
+        },
+        {
+          "key": "B",
+          "text": "It is only available around this time of year."
+        },
+        {
+          "key": "C",
+          "text": "It is healthier than candy apples."
+        },
+        {
+          "key": "D",
+          "text": "It is Lucía’s favourite candy from home."
+        }
+      ],
+      "answer": "B",
+      "explain": "Ajay 说 candy corn “is only sold around this time of year”，即季节限定；并没有说它更健康，也不是 Lucía 家乡的糖果。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l3-q1",
+      "kind": "single",
+      "stem": "Why is Ajay asking Lucía about college interviews?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He is preparing for his own interview next week."
+        },
+        {
+          "key": "B",
+          "text": "His cousin is applying to colleges in the U.S. and will have interviews."
+        },
+        {
+          "key": "C",
+          "text": "He wants to become an interviewer at his college."
+        },
+        {
+          "key": "D",
+          "text": "He is writing an article about the admission process."
+        }
+      ],
+      "answer": "B",
+      "explain": "Ajay 说表弟 “is starting to set up interviews with a few colleges”，所以他想给表弟一些面试建议。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l3-q2",
+      "kind": "single",
+      "stem": "How did Lucía prepare for her college interview?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She asked a teacher to write her a reference letter."
+        },
+        {
+          "key": "B",
+          "text": "She watched videos of successful interviews."
+        },
+        {
+          "key": "C",
+          "text": "She practised a lot beforehand."
+        },
+        {
+          "key": "D",
+          "text": "She talked to former interviewers at the college."
+        }
+      ],
+      "answer": "C",
+      "explain": "Lucía 说 “I practiced a lot beforehand though”，并建议表弟找人做角色扮演练习。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l3-q3",
+      "kind": "single",
+      "stem": "According to Lucía, what is the most important thing during the interview?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dressing in the latest fashion."
+        },
+        {
+          "key": "B",
+          "text": "Preparing a list of questions about the college."
+        },
+        {
+          "key": "C",
+          "text": "Being yourself instead of guessing what the interviewer wants."
+        },
+        {
+          "key": "D",
+          "text": "Mentioning every award you have won."
+        }
+      ],
+      "answer": "C",
+      "explain": "Lucía 强调 “Most importantly, tell him to be himself”，不要只回答“认为面试官想听的答案”。dress appropriately 是次要建议。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l4-q1",
+      "kind": "single",
+      "stem": "Why did Akinyi want to meet Ajay?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She needs help with her own business essay."
+        },
+        {
+          "key": "B",
+          "text": "She wants advice for her cousin who is applying to college."
+        },
+        {
+          "key": "C",
+          "text": "She is writing a story about Ajay for the school paper."
+        },
+        {
+          "key": "D",
+          "text": "She wants to join the journalism programme."
+        }
+      ],
+      "answer": "B",
+      "explain": "Akinyi 说 “Is this for your cousin who’s applying to college”，确认她是在为表妹收集写作建议。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l4-q2",
+      "kind": "single",
+      "stem": "What does Ajay say can happen if you try to write perfectly the first time?",
+      "options": [
+        {
+          "key": "A",
+          "text": "You may end up with writer’s block."
+        },
+        {
+          "key": "B",
+          "text": "You may forget the deadline."
+        },
+        {
+          "key": "C",
+          "text": "You may copy someone else’s ideas."
+        },
+        {
+          "key": "D",
+          "text": "You may write an essay that is too short."
+        }
+      ],
+      "answer": "A",
+      "explain": "Ajay 说 “if she pressures herself to write perfectly the first time, she might end up with bad writer’s block”，即容易卡住写不出来。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l4-q3",
+      "kind": "single",
+      "stem": "What kind of writing does Ajay recommend?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Long essays full of descriptive language."
+        },
+        {
+          "key": "B",
+          "text": "Concise writing that avoids rambling."
+        },
+        {
+          "key": "C",
+          "text": "Formal writing with many technical terms."
+        },
+        {
+          "key": "D",
+          "text": "Creative writing with a surprising ending."
+        }
+      ],
+      "answer": "B",
+      "explain": "Ajay 建议 “be concise”，不要 ramble on，也避免 purple prose（堆砌辞藻），这些都指向简洁。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l5-q1",
+      "kind": "single",
+      "stem": "Why is Akinyi stressed out?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She has a paper due and her cousin’s family keeps asking about applications."
+        },
+        {
+          "key": "B",
+          "text": "She lost her passport and cannot apply for a visa."
+        },
+        {
+          "key": "C",
+          "text": "She missed the deadline for her favourite college."
+        },
+        {
+          "key": "D",
+          "text": "She has to take the SAT again next month."
+        }
+      ],
+      "answer": "A",
+      "explain": "Akinyi 说 “I have a huge paper due … plus my cousin wants to apply to college in the U.S., and her family is asking me all about the application process”，两件事叠加。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l5-q2",
+      "kind": "single",
+      "stem": "According to Jana, which parts of the application are the worst?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The application form and the fees."
+        },
+        {
+          "key": "B",
+          "text": "The recommendation letters and the interview."
+        },
+        {
+          "key": "C",
+          "text": "The college essay and the standardized tests."
+        },
+        {
+          "key": "D",
+          "text": "Choosing a major and finding housing."
+        }
+      ],
+      "answer": "C",
+      "explain": "Jana 说 “It’s the college essay and standardized tests that are awful”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l5-q3",
+      "kind": "single",
+      "stem": "What is the advantage of the Common App mentioned by Lucía?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It allows students to apply to many colleges at once and saves time."
+        },
+        {
+          "key": "B",
+          "text": "It waives the application fees for international students."
+        },
+        {
+          "key": "C",
+          "text": "It guarantees an interview with every college."
+        },
+        {
+          "key": "D",
+          "text": "It replaces the TOEFL for some applicants."
+        }
+      ],
+      "answer": "A",
+      "explain": "Lucía 说 “don’t forget to mention the Common App. That can save a lot of time”，它是一个统一申请平台，能省时间。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l6-q1",
+      "kind": "single",
+      "stem": "Why can’t Akinyi go to the movie?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She has to work on a project for her virtual internship."
+        },
+        {
+          "key": "B",
+          "text": "She has a class that starts at eight."
+        },
+        {
+          "key": "C",
+          "text": "She is meeting her cousin at the airport."
+        },
+        {
+          "key": "D",
+          "text": "She does not like the movie Lucía chose."
+        }
+      ],
+      "answer": "A",
+      "explain": "Akinyi 说 “I have work to do for my virtual internship”，这是她拒绝看电影的原因。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l6-q2",
+      "kind": "single",
+      "stem": "What does the company Akinyi works with do?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It sells electricity to rural families."
+        },
+        {
+          "key": "B",
+          "text": "It creates and donates clean cookstoves."
+        },
+        {
+          "key": "C",
+          "text": "It builds solar panels for schools."
+        },
+        {
+          "key": "D",
+          "text": "It provides free cooking classes."
+        }
+      ],
+      "answer": "B",
+      "explain": "Akinyi 说 “They create and donate clean cookstoves”，她负责的是营销活动。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l6-q3",
+      "kind": "single",
+      "stem": "Why are traditional cookstoves harmful according to Akinyi?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They are expensive to repair."
+        },
+        {
+          "key": "B",
+          "text": "They use too much electricity."
+        },
+        {
+          "key": "C",
+          "text": "Their smoke contains pollutants and they emit black carbon."
+        },
+        {
+          "key": "D",
+          "text": "They are made of materials that cannot be recycled."
+        }
+      ],
+      "answer": "C",
+      "explain": "Akinyi 说烟雾 “contains hazardous pollutants and causes health problems”，同时是 “a source of black carbon emissions”。两层危害都要听到。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l7-q1",
+      "kind": "single",
+      "stem": "Why are Lucía, Ajay and Jana absent?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They are helping Lucía with a big midterm project."
+        },
+        {
+          "key": "B",
+          "text": "They are visiting the children’s hospital."
+        },
+        {
+          "key": "C",
+          "text": "They have gone to a farm to buy pumpkins."
+        },
+        {
+          "key": "D",
+          "text": "They forgot about the meeting."
+        }
+      ],
+      "answer": "A",
+      "explain": "Akinyi 说 “Ajay and Jana are helping Lucía with a huge midterm project for one of her classes”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l7-q2",
+      "kind": "single",
+      "stem": "What is a fall festival?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A school exam held at the end of autumn."
+        },
+        {
+          "key": "B",
+          "text": "An outdoor fair with food, music and games for children."
+        },
+        {
+          "key": "C",
+          "text": "A competition to grow the largest pumpkin."
+        },
+        {
+          "key": "D",
+          "text": "A concert organized by the children’s hospital."
+        }
+      ],
+      "answer": "B",
+      "explain": "Peter 解释 “A fall festival is like an outdoor fair with a fall theme. There’s food and music, as well as games for children”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l7-q3",
+      "kind": "single",
+      "stem": "What does Peter say will happen if people cannot find their way out of the corn maze?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They will have to wait until the festival closes."
+        },
+        {
+          "key": "B",
+          "text": "Someone will come and help them."
+        },
+        {
+          "key": "C",
+          "text": "They can call a phone number on the map."
+        },
+        {
+          "key": "D",
+          "text": "They will be led out by the children."
+        }
+      ],
+      "answer": "B",
+      "explain": "Akinyi 问迷路怎么办，Peter 答 “There are people who will help you. You won’t be stuck in the maze forever”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l8-q1",
+      "kind": "single",
+      "stem": "What event are the speakers planning to attend?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A dinner at an Ethiopian restaurant."
+        },
+        {
+          "key": "B",
+          "text": "An event about diasporas at the Campus Center."
+        },
+        {
+          "key": "C",
+          "text": "A meeting for exchange students in their dorm."
+        },
+        {
+          "key": "D",
+          "text": "A lecture on American multicultural history."
+        }
+      ],
+      "answer": "B",
+      "explain": "Lucía 一开头说 “we’re going to an event about diasporas at the Campus Center tonight at 8”。餐厅是后面提到的另一个计划。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l8-q2",
+      "kind": "single",
+      "stem": "Why does Ajay want to go to the event?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He has an assignment to write about a diaspora community."
+        },
+        {
+          "key": "B",
+          "text": "He is organizing the event with his professor."
+        },
+        {
+          "key": "C",
+          "text": "He wants to meet Kayla there."
+        },
+        {
+          "key": "D",
+          "text": "He is looking for a part-time job at the restaurant."
+        }
+      ],
+      "answer": "A",
+      "explain": "Ajay 说 “I have an assignment for one of my classes. I need to choose and write about a diaspora community in the U.S.”，所以想去找背景资料。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l8-q3",
+      "kind": "single",
+      "stem": "Why does Lucía suggest talking with Kayla?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kayla is organizing the event."
+        },
+        {
+          "key": "B",
+          "text": "Kayla’s family belongs to the Ethiopian diaspora and owns a restaurant downtown."
+        },
+        {
+          "key": "C",
+          "text": "Kayla has written several articles about diasporas."
+        },
+        {
+          "key": "D",
+          "text": "Kayla is from the same country as Ajay."
+        }
+      ],
+      "answer": "B",
+      "explain": "Lucía 说 “Her family is part of the Ethiopian diaspora, and they own a really popular restaurant downtown”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    }
+  ],
+  "meta": {
+    "author": "LexiVerse X",
+    "license": "对话与录音为美国政府作品（公有领域）；题目原创",
+    "version": "1.0",
+    "createdAt": "2026-11-13T00:00:00.000Z",
+    "provenance": "对话与录音：美国国务院 ShareAmerica「Everyday Conversations」系列（公有领域，原页面许可教育及商业用途再版，署名 share.america.gov）。题目、选项与解析：本项目原创。"
+  }
+}

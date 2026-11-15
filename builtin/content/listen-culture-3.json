@@ -1,0 +1,1123 @@
+{
+  "id": "listen-culture-3",
+  "title": "听力 · 文化旅行八段",
+  "subtitle": "博物馆、球赛、手工艺与节日",
+  "level": "B2",
+  "topic": "听力",
+  "skills": [
+    "listening"
+  ],
+  "station": "cet6",
+  "estimatedMinutes": 24,
+  "passages": [
+    {
+      "id": "l1",
+      "kind": "dialog",
+      "title": "Long conversation 1: Let’s go to a museum",
+      "blocks": [
+        {
+          "speaker": "Lucía",
+          "text": "Thanks for coming with me to this museum today."
+        },
+        {
+          "speaker": "Jana",
+          "text": "Thanks for inviting us! I’m really excited to be here. This museum has a large collection of artifacts from indigenous cultures around the world."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Yes, and such relics can teach us so much about the customs of people from the past. They’re like storybooks."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "I didn’t know you both were so interested in this."
+        },
+        {
+          "speaker": "Jana",
+          "text": "My father is an anthropologist, so I grew up learning about ancient civilizations from him."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "I didn’t know that about your father. And he’s okay with you choosing to study engineering?"
+        },
+        {
+          "speaker": "Jana",
+          "text": "Sure. My parents want me to do what I love. And although this sort of stuff interests me, I’m an engineer at heart."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "I wish I knew exactly what I wanted to do with the rest of my life. But instead of worrying about that, let’s just decide what cool artifacts we’re going to see today."
+        }
+      ],
+      "audio": "lets-go-to-museum.mp3",
+      "questionIds": [
+        "l1-q1",
+        "l1-q2",
+        "l1-q3"
+      ]
+    },
+    {
+      "id": "l2",
+      "kind": "dialog",
+      "title": "Long conversation 2: Going to a soccer game",
+      "blocks": [
+        {
+          "speaker": "Ajay",
+          "text": "I can’t believe you’re calling it soccer now!"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "When in Rome …"
+        },
+        {
+          "speaker": "Jana",
+          "text": "I’m with Ajay. At the start of the semester, you were adamant about calling it football."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Yes, well, that was before I made the team!"
+        },
+        {
+          "speaker": "Jana",
+          "text": "I’m really excited to see you play. I haven’t been to a soccer game yet. And you know I’ve never played soccer before in my life."
+        },
+        {
+          "speaker": "Ajay",
+          "text": "I went to a game last week. It was pretty intense!"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "We take athletics very seriously on my team. By the way, after the game, we’re having a bonfire party. You both will come to that too, right?"
+        },
+        {
+          "speaker": "Jana",
+          "text": "Of course!"
+        },
+        {
+          "speaker": "Ajay",
+          "text": "I can’t wait."
+        }
+      ],
+      "audio": "going-soccer-game.mp3",
+      "questionIds": [
+        "l2-q1",
+        "l2-q2",
+        "l2-q3"
+      ]
+    },
+    {
+      "id": "l3",
+      "kind": "dialog",
+      "title": "Long conversation 3: Take a class, learn a culture",
+      "blocks": [
+        {
+          "speaker": "Lucía",
+          "text": "Why do you have this misshapen vase, Jana?"
+        },
+        {
+          "speaker": "Jana",
+          "text": "That’s the first vase I made in my glassblowing class."
+        },
+        {
+          "speaker": "Lee",
+          "text": "You’re taking a glassblowing class?"
+        },
+        {
+          "speaker": "Jana",
+          "text": "Not for credit. I’m taking it because I’m interested in culture and traditional crafts. Maybe my dad is rubbing off on me after all."
+        },
+        {
+          "speaker": "Lee",
+          "text": "Your dad?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Jana’s dad is an anthropologist."
+        },
+        {
+          "speaker": "Lee",
+          "text": "Oh, cool. And glassblowing is a traditional craft?"
+        },
+        {
+          "speaker": "Jana",
+          "text": "It is in many countries, including the U.S. It was one of the first crafts brought here. I like to think I am helping to preserve the cultural heritage of the country. And I study traditional crafts of my own country too, of course."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "That’s really cool. This vase seems much more beautiful now."
+        },
+        {
+          "speaker": "Lee",
+          "text": "I think it’s fantastic. I have never learned a traditional craft."
+        },
+        {
+          "speaker": "Jana",
+          "text": "You should try! You could always come to my glassblowing class."
+        }
+      ],
+      "audio": "take-class-learn-culture.mp3",
+      "questionIds": [
+        "l3-q1",
+        "l3-q2",
+        "l3-q3"
+      ]
+    },
+    {
+      "id": "l4",
+      "kind": "dialog",
+      "title": "Long conversation 4: Christmas traditions",
+      "blocks": [
+        {
+          "speaker": "Peter",
+          "text": "Lee, what are your plans for the winter break?"
+        },
+        {
+          "speaker": "Lee",
+          "text": "Ajay and I were invited to Alan’s house for the break. How about you? You’re going to volunteer at a school, right?"
+        },
+        {
+          "speaker": "Peter",
+          "text": "That’s right. But first I’m going to go home and spend Christmas with my family. It’s an important holiday for my family. We have lots of Christmas traditions."
+        },
+        {
+          "speaker": "Lee",
+          "text": "Interesting. Like what?"
+        },
+        {
+          "speaker": "Peter",
+          "text": "Well, one of our traditions is also a tradition for some families in the U.S. — the Advent calendar."
+        },
+        {
+          "speaker": "Lee",
+          "text": "What’s that?"
+        },
+        {
+          "speaker": "Peter",
+          "text": "It’s like a large card, with a picture on it. There’s also a small opening with a door for each day in December, up until Christmas. And each day, you open one of the doors. The best part is that behind the door is a piece of chocolate."
+        },
+        {
+          "speaker": "Lee",
+          "text": "It’s a calendar with chocolate? That’s the best kind of calendar."
+        },
+        {
+          "speaker": "Peter",
+          "text": "Some of them only have pictures, but my family gets the ones with chocolate. Another tradition is the Christmas market. In the local squares, there’s a market that sells food, drinks and local crafts."
+        },
+        {
+          "speaker": "Lee",
+          "text": "That sounds great. I think there are some places in the U.S. that have Christmas markets too."
+        },
+        {
+          "speaker": "Peter",
+          "text": "One different tradition is that we open presents on Christmas Eve. In the U.S., people usually open presents on Christmas."
+        }
+      ],
+      "audio": "christmas-traditions.mp3",
+      "questionIds": [
+        "l4-q1",
+        "l4-q2",
+        "l4-q3"
+      ]
+    },
+    {
+      "id": "l5",
+      "kind": "dialog",
+      "title": "Long conversation 5: Teaching young learners about the ocean",
+      "blocks": [
+        {
+          "speaker": "Peter",
+          "text": "I’m really glad you dragged me to that lecture, Lee. That was great. Now I want to make a lesson plan about this topic for young learners."
+        },
+        {
+          "speaker": "Lee",
+          "text": "Wow, that’d be hard. Ocean acidification isn’t an easy topic to simplify for kids. Do you think you could do it?"
+        },
+        {
+          "speaker": "Peter",
+          "text": "I think so. It helps to get kids interested first. Start with things they already know about. For example, ask them, “Do you like corals, crabs, clams and fish?” Then, explain the process that is harming these things."
+        },
+        {
+          "speaker": "Lee",
+          "text": "The process seems like it would be the hard part to explain to kids."
+        },
+        {
+          "speaker": "Peter",
+          "text": "Maybe a little. Let’s see, how would I start? First, there are fossil fuel emissions. This produces carbon dioxide in our atmosphere. Over time, the oceans take in the carbon dioxide."
+        },
+        {
+          "speaker": "Lee",
+          "text": "You really learned a lot today! I’m impressed. Okay, so now the oceans have a lot of carbon dioxide. Then what?"
+        },
+        {
+          "speaker": "Peter",
+          "text": "The increased carbon dioxide changes the chemistry — or, more simply, the structure — of the water. And that can have a bad effect on the marine ecosystem, such as harming corals, crabs, clams and fish."
+        },
+        {
+          "speaker": "Lee",
+          "text": "That was pretty straightforward. Your future students are going to be lucky to have you as a teacher."
+        }
+      ],
+      "audio": "about-ocean.mp3",
+      "questionIds": [
+        "l5-q1",
+        "l5-q2",
+        "l5-q3"
+      ]
+    },
+    {
+      "id": "l6",
+      "kind": "dialog",
+      "title": "Long conversation 6: Find diamonds in a park",
+      "blocks": [
+        {
+          "speaker": "Gina",
+          "text": "We’ll spend the day here, so keep your eyes peeled for diamonds."
+        },
+        {
+          "speaker": "Claudine",
+          "text": "Is it really likely that we’ll find something?"
+        },
+        {
+          "speaker": "Paul",
+          "text": "The park opened 45 years ago, and since then, visitors have found more than 30,000 diamonds."
+        },
+        {
+          "speaker": "Claudine",
+          "text": "Wow! That’s a lot. I’ve never looked for diamonds in volcanic soil before, so maybe I’ll have beginner’s luck and find one. And we don’t have to give diamonds we find to the park?"
+        },
+        {
+          "speaker": "Paul",
+          "text": "No, it’s finders keepers."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Why are there diamonds here? I didn’t know there were diamonds in the U.S. — except at the store, of course."
+        },
+        {
+          "speaker": "Gina",
+          "text": "There was a volcanic eruption about 100 million years ago. Because of the eruption, rocks and minerals were brought to the surface. Over time, erosion has removed a lot of the soil, and the heavier stuff — like diamonds — remains."
+        },
+        {
+          "speaker": "Sam",
+          "text": "That’s lucky for us! Now let’s start looking."
+        }
+      ],
+      "audio": "diamonds-in-arkansas.mp3",
+      "questionIds": [
+        "l6-q1",
+        "l6-q2",
+        "l6-q3"
+      ]
+    },
+    {
+      "id": "l7",
+      "kind": "dialog",
+      "title": "Long conversation 7: Thanksgiving in the U.S.",
+      "blocks": [
+        {
+          "speaker": "Jana",
+          "text": "It was so nice of Professor Palmer to invite us all over for Thanksgiving."
+        },
+        {
+          "speaker": "Lee",
+          "text": "And it’s the first Thanksgiving in the U.S. for all of us."
+        },
+        {
+          "speaker": "Lucía",
+          "text": "I’m glad he invited us to that too, and not just to his family’s Thanksgiving feast."
+        },
+        {
+          "speaker": "Lee",
+          "text": "Agreed! Hey, what do you think the food will be at the Palmers’?"
+        },
+        {
+          "speaker": "Lucía",
+          "text": "Dr. Palmer told me he was planning to have a turkey with all the trimmings and three kinds of pie."
+        },
+        {
+          "speaker": "Jana",
+          "text": "Well, we’d better get a move on if we’re going to get there on time."
+        }
+      ],
+      "audio": "thanksgiving-u-s.mp3",
+      "questionIds": [
+        "l7-q1",
+        "l7-q2",
+        "l7-q3"
+      ]
+    },
+    {
+      "id": "l8",
+      "kind": "dialog",
+      "title": "Long conversation 8: The business of seafood",
+      "blocks": [
+        {
+          "speaker": "Akinyi",
+          "text": "Thanks for coming with me to this symposium on sustainable fishing."
+        },
+        {
+          "speaker": "Lee",
+          "text": "It’s my pleasure! As an environmental science major, this is something I’m very interested in. But I’m surprised a business major is interested in this topic."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Well, marine life in my country is being destroyed because of unsustainable fishing."
+        },
+        {
+          "speaker": "Lee",
+          "text": "Why? Is there overfishing in your country?"
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Yes, it’s a problem everywhere in the world, I think. But it can change. People can choose to buy only sustainable seafood. Consumer demand makes a difference!"
+        },
+        {
+          "speaker": "Lee",
+          "text": "Now you’re sounding like a business major."
+        },
+        {
+          "speaker": "Akinyi",
+          "text": "Well, business, environment, food, our health — they’re all connected."
+        },
+        {
+          "speaker": "Lee",
+          "text": "That’s a really good point. We need to think about all of those. Otherwise, we’ll keep destroying our marine ecosystems until there are no more fish in the sea!"
+        }
+      ],
+      "audio": "business-of-seafood.mp3",
+      "questionIds": [
+        "l8-q1",
+        "l8-q2",
+        "l8-q3"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "l1-q1",
+      "kind": "single",
+      "stem": "What kind of collection does the museum have?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Modern paintings by American artists."
+        },
+        {
+          "key": "B",
+          "text": "Artifacts from indigenous cultures around the world."
+        },
+        {
+          "key": "C",
+          "text": "Ancient coins from European empires."
+        },
+        {
+          "key": "D",
+          "text": "Tools used in traditional glassblowing."
+        }
+      ],
+      "answer": "B",
+      "explain": "Jana 说 “This museum has a large collection of artifacts from indigenous cultures around the world”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l1-q2",
+      "kind": "single",
+      "stem": "Why does Jana know so much about ancient civilizations?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She took several history courses last year."
+        },
+        {
+          "key": "B",
+          "text": "Her father is an anthropologist."
+        },
+        {
+          "key": "C",
+          "text": "She works part-time at the museum."
+        },
+        {
+          "key": "D",
+          "text": "She is writing a paper on ancient tools."
+        }
+      ],
+      "answer": "B",
+      "explain": "Jana 说 “My father is an anthropologist, so I grew up learning about ancient civilizations from him”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l1-q3",
+      "kind": "single",
+      "stem": "How does Jana describe her attitude toward her own field of study?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She regrets choosing engineering."
+        },
+        {
+          "key": "B",
+          "text": "She is an engineer at heart, though other subjects interest her."
+        },
+        {
+          "key": "C",
+          "text": "She plans to change her major to anthropology."
+        },
+        {
+          "key": "D",
+          "text": "She studies engineering only to please her parents."
+        }
+      ],
+      "answer": "B",
+      "explain": "Jana 说 “although this sort of stuff interests me, I’m an engineer at heart”，兴趣与专业并不矛盾。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l2-q1",
+      "kind": "single",
+      "stem": "Why does Lucía now call the sport “soccer”?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She has started playing on a team."
+        },
+        {
+          "key": "B",
+          "text": "Her professor asked the class to use American terms."
+        },
+        {
+          "key": "C",
+          "text": "She has forgotten the word “football”."
+        },
+        {
+          "key": "D",
+          "text": "Jana and Ajay convinced her it was wrong."
+        }
+      ],
+      "answer": "A",
+      "explain": "Lucía 说 “that was before I made the team”，进了球队之后才改口叫 soccer，并用 “When in Rome…” 自嘲入乡随俗。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l2-q2",
+      "kind": "single",
+      "stem": "What does Ajay say about the game he went to last week?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It was boring because nobody scored."
+        },
+        {
+          "key": "B",
+          "text": "It was pretty intense."
+        },
+        {
+          "key": "C",
+          "text": "It was cancelled because of rain."
+        },
+        {
+          "key": "D",
+          "text": "It was his first soccer game ever."
+        }
+      ],
+      "answer": "B",
+      "explain": "Ajay 说 “I went to a game last week. It was pretty intense”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l2-q3",
+      "kind": "single",
+      "stem": "What will happen after the game?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The team will have a training session."
+        },
+        {
+          "key": "B",
+          "text": "They will have a bonfire party."
+        },
+        {
+          "key": "C",
+          "text": "They will watch a film at Jana’s dorm."
+        },
+        {
+          "key": "D",
+          "text": "They will go to a restaurant downtown."
+        }
+      ],
+      "answer": "B",
+      "explain": "Lucía 说 “after the game, we’re having a bonfire party”，并邀请两人一起来。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l3-q1",
+      "kind": "single",
+      "stem": "What is the misshapen vase?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A gift Jana bought at a market."
+        },
+        {
+          "key": "B",
+          "text": "The first vase Jana made in her glassblowing class."
+        },
+        {
+          "key": "C",
+          "text": "An artifact borrowed from the museum."
+        },
+        {
+          "key": "D",
+          "text": "A project Jana made for her engineering course."
+        }
+      ],
+      "answer": "B",
+      "explain": "Jana 说 “That’s the first vase I made in my glassblowing class”，形状不好看正因为是第一次做。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l3-q2",
+      "kind": "single",
+      "stem": "Why is Jana taking the glassblowing class?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is required for her major."
+        },
+        {
+          "key": "B",
+          "text": "She needs extra credits to graduate."
+        },
+        {
+          "key": "C",
+          "text": "She is interested in culture and traditional crafts, not for credit."
+        },
+        {
+          "key": "D",
+          "text": "Her father asked her to learn a craft."
+        }
+      ],
+      "answer": "C",
+      "explain": "Jana 明确说 “Not for credit. I’m taking it because I’m interested in culture and traditional crafts”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l3-q3",
+      "kind": "single",
+      "stem": "How does Jana view her glassblowing?",
+      "options": [
+        {
+          "key": "A",
+          "text": "As a way to earn money after graduation."
+        },
+        {
+          "key": "B",
+          "text": "As a way to help preserve the country’s cultural heritage."
+        },
+        {
+          "key": "C",
+          "text": "As a break from her engineering studies."
+        },
+        {
+          "key": "D",
+          "text": "As a family tradition she must continue."
+        }
+      ],
+      "answer": "B",
+      "explain": "Jana 说 “I like to think I am helping to preserve the cultural heritage of the country”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l4-q1",
+      "kind": "single",
+      "stem": "What is an Advent calendar according to Peter?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A calendar that counts down the days to New Year."
+        },
+        {
+          "key": "B",
+          "text": "A card with a door for each day in December, often hiding chocolate."
+        },
+        {
+          "key": "C",
+          "text": "A list of presents the family plans to buy."
+        },
+        {
+          "key": "D",
+          "text": "A chart showing the dates of Christmas markets."
+        }
+      ],
+      "answer": "B",
+      "explain": "Peter 说它像一张大卡片，12 月每天开一扇小门，他家买的是门后有巧克力的那种。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l4-q2",
+      "kind": "single",
+      "stem": "What can people do at a Christmas market?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Buy food, drinks and local crafts in the town squares."
+        },
+        {
+          "key": "B",
+          "text": "Watch a Christmas parade every evening."
+        },
+        {
+          "key": "C",
+          "text": "Rent a Christmas tree for the holiday."
+        },
+        {
+          "key": "D",
+          "text": "Take part in a chocolate-making contest."
+        }
+      ],
+      "answer": "A",
+      "explain": "Peter 说 “In the local squares, there’s a market that sells food, drinks and local crafts”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l4-q3",
+      "kind": "single",
+      "stem": "How is Peter’s family tradition different from the usual U.S. custom?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They do not celebrate Christmas at all."
+        },
+        {
+          "key": "B",
+          "text": "They open presents on Christmas Eve instead of Christmas Day."
+        },
+        {
+          "key": "C",
+          "text": "They give presents only to children."
+        },
+        {
+          "key": "D",
+          "text": "They have their main meal on New Year’s Day."
+        }
+      ],
+      "answer": "B",
+      "explain": "Peter 说 “One different tradition is that we open presents on Christmas Eve. In the U.S., people usually open presents on Christmas”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l5-q1",
+      "kind": "single",
+      "stem": "What does Peter want to do after the lecture?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Write an article for a science magazine."
+        },
+        {
+          "key": "B",
+          "text": "Make a lesson plan about ocean acidification for young learners."
+        },
+        {
+          "key": "C",
+          "text": "Organize another lecture for the department."
+        },
+        {
+          "key": "D",
+          "text": "Start a research project on corals."
+        }
+      ],
+      "answer": "B",
+      "explain": "Peter 说 “I want to make a lesson plan about this topic for young learners”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l5-q2",
+      "kind": "single",
+      "stem": "Why does Lee think the topic is difficult?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The lecture was too short to cover it."
+        },
+        {
+          "key": "B",
+          "text": "Ocean acidification is not easy to simplify for children."
+        },
+        {
+          "key": "C",
+          "text": "There is no research on the topic yet."
+        },
+        {
+          "key": "D",
+          "text": "Children are not interested in the ocean."
+        }
+      ],
+      "answer": "B",
+      "explain": "Lee 说 “Ocean acidification isn’t an easy topic to simplify for kids”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l5-q3",
+      "kind": "single",
+      "stem": "How does Peter explain the harm caused by ocean acidification?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Warmer water makes fish migrate to other oceans."
+        },
+        {
+          "key": "B",
+          "text": "Increased carbon dioxide changes the chemistry of the water and harms the marine ecosystem."
+        },
+        {
+          "key": "C",
+          "text": "Plastic waste blocks sunlight from reaching corals."
+        },
+        {
+          "key": "D",
+          "text": "Ships disturb the animals living near the coast."
+        }
+      ],
+      "answer": "B",
+      "explain": "Peter 说二氧化碳增加改变了水的化学结构，“that can have a bad effect on the marine ecosystem”，具体是伤害珊瑚、蟹、蛤和鱼。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l6-q1",
+      "kind": "single",
+      "stem": "How many diamonds have visitors found in the park since it opened?",
+      "options": [
+        {
+          "key": "A",
+          "text": "About 3,000."
+        },
+        {
+          "key": "B",
+          "text": "More than 30,000."
+        },
+        {
+          "key": "C",
+          "text": "Around 45,000."
+        },
+        {
+          "key": "D",
+          "text": "Exactly 100 million."
+        }
+      ],
+      "answer": "B",
+      "explain": "Paul 说公园开了 45 年（“opened 45 years ago”是时间，不是数量），期间游客找到 “more than 30,000 diamonds”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l6-q2",
+      "kind": "single",
+      "stem": "What does “finders keepers” mean in this conversation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Visitors must sell what they find to the park."
+        },
+        {
+          "key": "B",
+          "text": "Visitors can keep the diamonds they find."
+        },
+        {
+          "key": "C",
+          "text": "Only the first person to arrive may search."
+        },
+        {
+          "key": "D",
+          "text": "The park keeps half of every diamond found."
+        }
+      ],
+      "answer": "B",
+      "explain": "Claudine 问要不要上交，Paul 答 “No, it’s finders keepers”，即谁找到归谁。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l6-q3",
+      "kind": "single",
+      "stem": "Why are there diamonds in the park?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A river carried them from the mountains."
+        },
+        {
+          "key": "B",
+          "text": "A volcanic eruption brought rocks and minerals to the surface long ago."
+        },
+        {
+          "key": "C",
+          "text": "Workers buried them there to attract tourists."
+        },
+        {
+          "key": "D",
+          "text": "They were left behind by an old diamond mine."
+        }
+      ],
+      "answer": "B",
+      "explain": "Gina 解释大约一亿年前的火山喷发把岩石和矿物带到地表，侵蚀去掉土壤后较重的钻石留了下来。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l7-q1",
+      "kind": "single",
+      "stem": "Who invited the speakers for Thanksgiving?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Professor Palmer."
+        },
+        {
+          "key": "B",
+          "text": "Alan’s mother."
+        },
+        {
+          "key": "C",
+          "text": "Their host family."
+        },
+        {
+          "key": "D",
+          "text": "A classmate from the dining hall."
+        }
+      ],
+      "answer": "A",
+      "explain": "Jana 说 “It was so nice of Professor Palmer to invite us all over for Thanksgiving”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l7-q2",
+      "kind": "single",
+      "stem": "What food does Dr. Palmer plan to serve?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only pies and coffee."
+        },
+        {
+          "key": "B",
+          "text": "A turkey with all the trimmings and three kinds of pie."
+        },
+        {
+          "key": "C",
+          "text": "A traditional dish from each student’s country."
+        },
+        {
+          "key": "D",
+          "text": "Seafood and salads."
+        }
+      ],
+      "answer": "B",
+      "explain": "Lucía 说 “he was planning to have a turkey with all the trimmings and three kinds of pie”。要注意 “trimmings” 指配菜。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l7-q3",
+      "kind": "single",
+      "stem": "What does Jana suggest at the end of the conversation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They should buy a gift for the professor."
+        },
+        {
+          "key": "B",
+          "text": "They should leave now so as not to be late."
+        },
+        {
+          "key": "C",
+          "text": "They should bring a dish of their own."
+        },
+        {
+          "key": "D",
+          "text": "They should invite more friends to join."
+        }
+      ],
+      "answer": "B",
+      "explain": "Jana 说 “we’d better get a move on if we’re going to get there on time”，get a move on 意为赶快。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l8-q1",
+      "kind": "single",
+      "stem": "Why is Akinyi interested in sustainable fishing?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She plans to work for a fishing company."
+        },
+        {
+          "key": "B",
+          "text": "Marine life in her country is being destroyed by unsustainable fishing."
+        },
+        {
+          "key": "C",
+          "text": "She is writing a report for her economics class."
+        },
+        {
+          "key": "D",
+          "text": "Her family owns a seafood restaurant."
+        }
+      ],
+      "answer": "B",
+      "explain": "Akinyi 说 “marine life in my country is being destroyed because of unsustainable fishing”，这解释了她这个商科生为什么关心。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l8-q2",
+      "kind": "single",
+      "stem": "What does Akinyi believe can make a difference?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Government bans on all fishing."
+        },
+        {
+          "key": "B",
+          "text": "Consumers choosing to buy only sustainable seafood."
+        },
+        {
+          "key": "C",
+          "text": "Scientists developing new fishing methods."
+        },
+        {
+          "key": "D",
+          "text": "Restaurants raising their prices."
+        }
+      ],
+      "answer": "B",
+      "explain": "Akinyi 说 “People can choose to buy only sustainable seafood. Consumer demand makes a difference!”。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    },
+    {
+      "id": "l8-q3",
+      "kind": "single",
+      "stem": "What does Akinyi mean by saying business, environment, food and health are all connected?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Businesses should ignore environmental problems."
+        },
+        {
+          "key": "B",
+          "text": "These areas affect one another and must be considered together."
+        },
+        {
+          "key": "C",
+          "text": "Only the food industry needs to protect the ocean."
+        },
+        {
+          "key": "D",
+          "text": "Health problems are caused mainly by seafood."
+        }
+      ],
+      "answer": "B",
+      "explain": "Akinyi 强调各领域相互关联，Lee 也认同“要把这些放在一起考虑”，否则海洋生态会持续被破坏。",
+      "difficulty": 3,
+      "skill": "listening",
+      "tags": [
+        "对话理解"
+      ]
+    }
+  ],
+  "meta": {
+    "author": "LexiVerse X",
+    "license": "对话与录音为美国政府作品（公有领域）；题目原创",
+    "version": "1.0",
+    "createdAt": "2026-11-13T00:00:00.000Z",
+    "provenance": "对话与录音：美国国务院 ShareAmerica「Everyday Conversations」系列（公有领域，原页面许可教育及商业用途再版，署名 share.america.gov）。题目、选项与解析：本项目原创。"
+  }
+}
