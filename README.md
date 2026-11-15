@@ -84,7 +84,12 @@ npm run pack       # → dist/LexiVerseX-0.1.0.exe（约 81 MB）
 cd website && npm run build:docs            # 构建 → 同步到 docs/（含 .nojekyll）
 GITHUB_TOKEN=ghp_xxx node scripts/publish.mjs   # 推源码 + docs → Pages 发布 main:/docs
 GITHUB_TOKEN=ghp_xxx node tools/upload-release.mjs   # 覆盖 Release 里的 exe（--tag/--file 可改）
+GITHUB_TOKEN=ghp_xxx node tools/push-code.mjs   # 应用源码 → 私有仓库 bytemonsterhub/lexiversex
 ```
+
+`tools/push-code.mjs` 按 `.gitignore` 的口径收集文件（排除 `node_modules/ out/ dist/ release/ data/ shots/ _probe/` 与任意层级的 `dist/`），
+`--dry` 只列清单不推送，`--private` 建私有仓库。官网仓库和应用仓库是分开的两个：
+前者公开、放成品站与安装包；后者私有、只放代码。
 
 两个脚本都只走 `api.github.com`，因为这台机器上 `github.com` 的 CONNECT 被代理拒绝（502），
 `npm run publish` 内部用的是 Git Database API（blob → tree → commit → ref），不是 `git push`。
